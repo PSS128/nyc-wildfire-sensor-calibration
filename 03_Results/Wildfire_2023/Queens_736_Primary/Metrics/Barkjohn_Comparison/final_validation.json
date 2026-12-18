@@ -1,0 +1,62 @@
+{
+  "event_checks": [
+    {
+      "event": "Fire 1",
+      "paired_hours": 96,
+      "Barkjohn_predictions_checked": 192,
+      "branch_counts": {
+        "linear": 95,
+        "transition": 1,
+        "quadratic": 0
+      },
+      "same_EPA_736_and_hours_as_both_original_reports": true
+    },
+    {
+      "event": "Fire 2",
+      "paired_hours": 72,
+      "Barkjohn_predictions_checked": 144,
+      "branch_counts": {
+        "linear": 72,
+        "transition": 0,
+        "quadratic": 0
+      },
+      "same_EPA_736_and_hours_as_both_original_reports": true
+    }
+  ],
+  "synthetic_equation_boundary_cases": 24,
+  "pdf_checks": [
+    {
+      "family": "ambient",
+      "file": "PurpleAir_ambient_calibrations_F1_F2_with_Barkjohn_one_page.pdf",
+      "pages": 1,
+      "rows_verified": 26,
+      "sha256": "468c272a10a0d255a142c9cd622d9eb55aa6ea24eaf0e0cd755e97a5c2b33300"
+    },
+    {
+      "family": "smoke",
+      "file": "PurpleAir_atmospheric_wildfire_with_Barkjohn_one_page.pdf",
+      "pages": 2,
+      "rows_verified": 39,
+      "sha256": "407ffba7e277cc1659fd272c63e3845a24521fdee6c0a6173f038992e0aae719"
+    }
+  ],
+  "all_52_comparison_metric_sets_independently_verified": true,
+  "ambient_RH_proxy_and_hourly_application_disclosed": true,
+  "Barkjohn_rows_identical_across_Holder_families": true,
+  "coefficient_fitting": "none",
+  "combined_smoke_section": {
+    "n_F1": 96,
+    "n_F2": 72,
+    "n_combined": 168,
+    "unique_timestamps": 168,
+    "methods": 13,
+    "existing_F1_F2_page_text_and_pixels_preserved": true,
+    "combined_metrics_independently_verified": true,
+    "existing_event_scores_verified": true,
+    "input_files_unchanged": true,
+    "no_model_fitting": true,
+    "all_text_within_page_margins": true
+  },
+  "original_predictions_metrics_and_sources_unchanged": true,
+  "report_update": "Smoke PDF now includes a second page with combined F1 + F2 metrics; original page preserved."
+}

@@ -1,0 +1,16 @@
+{
+  "first_parallel_tree_matches_independent_single_thread_fit": true,
+  "tree_fields": {
+    "children_left": true,
+    "children_right": true,
+    "feature": true,
+    "threshold": true,
+    "value": true,
+    "impurity": true,
+    "weighted_n_node_samples": true,
+    "n_node_samples": true
+  },
+  "source_n": 18082,
+  "source_sha256": "cbab98b1e348dbb410f43a8b411e4dc637840811442a9c95a5578912ae0d2c47",
+  "model_sha256": "66a6b91c4d649ac30b4e4f39e09deb10a4203a51c5d20393a540f1427b7e4c60"
+}

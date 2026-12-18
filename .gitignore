@@ -1,0 +1,28 @@
+# Kept locally, not published
+05_Report/
+06_Archive/
+
+# Raw downloads (links in README.md); keep the folder READMEs
+01_Source_Data/**
+!01_Source_Data/**/
+!01_Source_Data/**/README.md
+
+# Local Python environments and caches
+04_Code/Environments/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model binaries: only the three final random forests used in the paper are kept (stored with Git LFS);
+# CV-fold and duplicate models are not. NN weights are kept as portable JSON.
+*.joblib
+!03_Results/RF_NN_Notebook_Outputs/baseline/models/RF_3_sites.joblib
+!03_Results/Trained_Models/15_Sites/RF/RF_All_smoke_Full_data_refit.joblib
+!03_Results/Trained_Models/Full_Release/RF/RF_full_release.joblib
+*.pt
+
+# Office lock files and leftovers waiting to be archived
+~$*
+03_Results/Final graphs for paper and presentation/
+03_Results/RF_NN_Notebook_Outputs/validation_metrics.csv

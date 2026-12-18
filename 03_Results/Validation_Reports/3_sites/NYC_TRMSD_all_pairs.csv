@@ -1,0 +1,433 @@
+event,series_1,series_2,TRMSD_ug_m3
+F1,Raw ATM,Raw ATM,0.0
+F1,Raw ATM,Holder smoke CF1 + T,37.54214514876301
+F1,Raw ATM,Barkjohn 2022,28.591666502762788
+F1,Raw ATM,Hojeily hybrid,50.832776153804815
+F1,Raw ATM,"RF (CA + MT, 3 sites)",24.18426141085426
+F1,Raw ATM,"NN (CA + MT, 3 sites)",26.54854871132176
+F1,Raw ATM,"RF (all smoke, 15 sites)",28.17243221616986
+F1,Raw ATM,"NN (all smoke, 15 sites)",26.510903835439986
+F1,Raw ATM,RF (full Barkjohn release),27.79247086547528
+F1,Raw ATM,NN (full Barkjohn release),24.092305339522646
+F1,Raw ATM,Queens College (736),10.903371084077763
+F1,Raw ATM,Elizabeth BAM (183),46.94863754202345
+F1,Holder smoke CF1 + T,Raw ATM,37.54214514876301
+F1,Holder smoke CF1 + T,Holder smoke CF1 + T,0.0
+F1,Holder smoke CF1 + T,Barkjohn 2022,11.020274932010084
+F1,Holder smoke CF1 + T,Hojeily hybrid,14.71127820838328
+F1,Holder smoke CF1 + T,"RF (CA + MT, 3 sites)",15.844526069038643
+F1,Holder smoke CF1 + T,"NN (CA + MT, 3 sites)",15.240440641151235
+F1,Holder smoke CF1 + T,"RF (all smoke, 15 sites)",13.067029669838613
+F1,Holder smoke CF1 + T,"NN (all smoke, 15 sites)",15.759126482637301
+F1,Holder smoke CF1 + T,RF (full Barkjohn release),13.084954337282392
+F1,Holder smoke CF1 + T,NN (full Barkjohn release),17.227431732702005
+F1,Holder smoke CF1 + T,Queens College (736),31.19503127596951
+F1,Holder smoke CF1 + T,Elizabeth BAM (183),23.173539809152206
+F1,Barkjohn 2022,Raw ATM,28.591666502762788
+F1,Barkjohn 2022,Holder smoke CF1 + T,11.020274932010084
+F1,Barkjohn 2022,Barkjohn 2022,0.0
+F1,Barkjohn 2022,Hojeily hybrid,23.81242341933161
+F1,Barkjohn 2022,"RF (CA + MT, 3 sites)",9.856445557033608
+F1,Barkjohn 2022,"NN (CA + MT, 3 sites)",9.586380035966922
+F1,Barkjohn 2022,"RF (all smoke, 15 sites)",8.698173144603803
+F1,Barkjohn 2022,"NN (all smoke, 15 sites)",10.286665251741256
+F1,Barkjohn 2022,RF (full Barkjohn release),7.702876426336633
+F1,Barkjohn 2022,NN (full Barkjohn release),10.542347635141596
+F1,Barkjohn 2022,Queens College (736),22.399379682796553
+F1,Barkjohn 2022,Elizabeth BAM (183),27.623155754311668
+F1,Hojeily hybrid,Raw ATM,50.832776153804815
+F1,Hojeily hybrid,Holder smoke CF1 + T,14.71127820838328
+F1,Hojeily hybrid,Barkjohn 2022,23.81242341933161
+F1,Hojeily hybrid,Hojeily hybrid,0.0
+F1,Hojeily hybrid,"RF (CA + MT, 3 sites)",29.486468132306488
+F1,Hojeily hybrid,"NN (CA + MT, 3 sites)",28.561480950763894
+F1,Hojeily hybrid,"RF (all smoke, 15 sites)",26.202883580828612
+F1,Hojeily hybrid,"NN (all smoke, 15 sites)",28.79187470826668
+F1,Hojeily hybrid,RF (full Barkjohn release),26.444665899370523
+F1,Hojeily hybrid,NN (full Barkjohn release),30.559675468517696
+F1,Hojeily hybrid,Queens College (736),44.88939482756161
+F1,Hojeily hybrid,Elizabeth BAM (183),24.014865149552122
+F1,"RF (CA + MT, 3 sites)",Raw ATM,24.18426141085426
+F1,"RF (CA + MT, 3 sites)",Holder smoke CF1 + T,15.844526069038643
+F1,"RF (CA + MT, 3 sites)",Barkjohn 2022,9.856445557033608
+F1,"RF (CA + MT, 3 sites)",Hojeily hybrid,29.486468132306488
+F1,"RF (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",0.0
+F1,"RF (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",7.872860689594129
+F1,"RF (CA + MT, 3 sites)","RF (all smoke, 15 sites)",8.550197094900014
+F1,"RF (CA + MT, 3 sites)","NN (all smoke, 15 sites)",7.934691571935288
+F1,"RF (CA + MT, 3 sites)",RF (full Barkjohn release),7.717466193806602
+F1,"RF (CA + MT, 3 sites)",NN (full Barkjohn release),7.775298568381217
+F1,"RF (CA + MT, 3 sites)",Queens College (736),18.013155147369467
+F1,"RF (CA + MT, 3 sites)",Elizabeth BAM (183),30.707436439368685
+F1,"NN (CA + MT, 3 sites)",Raw ATM,26.54854871132176
+F1,"NN (CA + MT, 3 sites)",Holder smoke CF1 + T,15.240440641151235
+F1,"NN (CA + MT, 3 sites)",Barkjohn 2022,9.586380035966922
+F1,"NN (CA + MT, 3 sites)",Hojeily hybrid,28.561480950763894
+F1,"NN (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",7.872860689594129
+F1,"NN (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",0.0
+F1,"NN (CA + MT, 3 sites)","RF (all smoke, 15 sites)",4.662952081195531
+F1,"NN (CA + MT, 3 sites)","NN (all smoke, 15 sites)",3.8045070287548755
+F1,"NN (CA + MT, 3 sites)",RF (full Barkjohn release),4.4044814034593625
+F1,"NN (CA + MT, 3 sites)",NN (full Barkjohn release),4.729196790965202
+F1,"NN (CA + MT, 3 sites)",Queens College (736),18.552025243748574
+F1,"NN (CA + MT, 3 sites)",Elizabeth BAM (183),31.468810928496612
+F1,"RF (all smoke, 15 sites)",Raw ATM,28.17243221616986
+F1,"RF (all smoke, 15 sites)",Holder smoke CF1 + T,13.067029669838613
+F1,"RF (all smoke, 15 sites)",Barkjohn 2022,8.698173144603803
+F1,"RF (all smoke, 15 sites)",Hojeily hybrid,26.202883580828612
+F1,"RF (all smoke, 15 sites)","RF (CA + MT, 3 sites)",8.550197094900014
+F1,"RF (all smoke, 15 sites)","NN (CA + MT, 3 sites)",4.662952081195531
+F1,"RF (all smoke, 15 sites)","RF (all smoke, 15 sites)",0.0
+F1,"RF (all smoke, 15 sites)","NN (all smoke, 15 sites)",5.0586150442854105
+F1,"RF (all smoke, 15 sites)",RF (full Barkjohn release),4.141907736242496
+F1,"RF (all smoke, 15 sites)",NN (full Barkjohn release),6.690876694810114
+F1,"RF (all smoke, 15 sites)",Queens College (736),20.68602056523879
+F1,"RF (all smoke, 15 sites)",Elizabeth BAM (183),29.03278828378981
+F1,"NN (all smoke, 15 sites)",Raw ATM,26.510903835439986
+F1,"NN (all smoke, 15 sites)",Holder smoke CF1 + T,15.759126482637301
+F1,"NN (all smoke, 15 sites)",Barkjohn 2022,10.286665251741256
+F1,"NN (all smoke, 15 sites)",Hojeily hybrid,28.79187470826668
+F1,"NN (all smoke, 15 sites)","RF (CA + MT, 3 sites)",7.934691571935288
+F1,"NN (all smoke, 15 sites)","NN (CA + MT, 3 sites)",3.8045070287548755
+F1,"NN (all smoke, 15 sites)","RF (all smoke, 15 sites)",5.0586150442854105
+F1,"NN (all smoke, 15 sites)","NN (all smoke, 15 sites)",0.0
+F1,"NN (all smoke, 15 sites)",RF (full Barkjohn release),4.5133243199748465
+F1,"NN (all smoke, 15 sites)",NN (full Barkjohn release),4.109235880411258
+F1,"NN (all smoke, 15 sites)",Queens College (736),18.8007989522688
+F1,"NN (all smoke, 15 sites)",Elizabeth BAM (183),31.83750048746194
+F1,RF (full Barkjohn release),Raw ATM,27.79247086547528
+F1,RF (full Barkjohn release),Holder smoke CF1 + T,13.084954337282392
+F1,RF (full Barkjohn release),Barkjohn 2022,7.702876426336633
+F1,RF (full Barkjohn release),Hojeily hybrid,26.444665899370523
+F1,RF (full Barkjohn release),"RF (CA + MT, 3 sites)",7.717466193806602
+F1,RF (full Barkjohn release),"NN (CA + MT, 3 sites)",4.4044814034593625
+F1,RF (full Barkjohn release),"RF (all smoke, 15 sites)",4.141907736242496
+F1,RF (full Barkjohn release),"NN (all smoke, 15 sites)",4.5133243199748465
+F1,RF (full Barkjohn release),RF (full Barkjohn release),0.0
+F1,RF (full Barkjohn release),NN (full Barkjohn release),6.419833255167628
+F1,RF (full Barkjohn release),Queens College (736),20.605363412955978
+F1,RF (full Barkjohn release),Elizabeth BAM (183),29.18488807662375
+F1,NN (full Barkjohn release),Raw ATM,24.092305339522646
+F1,NN (full Barkjohn release),Holder smoke CF1 + T,17.227431732702005
+F1,NN (full Barkjohn release),Barkjohn 2022,10.542347635141596
+F1,NN (full Barkjohn release),Hojeily hybrid,30.559675468517696
+F1,NN (full Barkjohn release),"RF (CA + MT, 3 sites)",7.775298568381217
+F1,NN (full Barkjohn release),"NN (CA + MT, 3 sites)",4.729196790965202
+F1,NN (full Barkjohn release),"RF (all smoke, 15 sites)",6.690876694810114
+F1,NN (full Barkjohn release),"NN (all smoke, 15 sites)",4.109235880411258
+F1,NN (full Barkjohn release),RF (full Barkjohn release),6.419833255167628
+F1,NN (full Barkjohn release),NN (full Barkjohn release),0.0
+F1,NN (full Barkjohn release),Queens College (736),16.369436449509763
+F1,NN (full Barkjohn release),Elizabeth BAM (183),32.88513544617078
+F1,Queens College (736),Raw ATM,10.903371084077763
+F1,Queens College (736),Holder smoke CF1 + T,31.19503127596951
+F1,Queens College (736),Barkjohn 2022,22.399379682796553
+F1,Queens College (736),Hojeily hybrid,44.88939482756161
+F1,Queens College (736),"RF (CA + MT, 3 sites)",18.013155147369467
+F1,Queens College (736),"NN (CA + MT, 3 sites)",18.552025243748574
+F1,Queens College (736),"RF (all smoke, 15 sites)",20.68602056523879
+F1,Queens College (736),"NN (all smoke, 15 sites)",18.8007989522688
+F1,Queens College (736),RF (full Barkjohn release),20.605363412955978
+F1,Queens College (736),NN (full Barkjohn release),16.369436449509763
+F1,Queens College (736),Queens College (736),0.0
+F1,Queens College (736),Elizabeth BAM (183),42.40863832011902
+F1,Elizabeth BAM (183),Raw ATM,46.94863754202345
+F1,Elizabeth BAM (183),Holder smoke CF1 + T,23.173539809152206
+F1,Elizabeth BAM (183),Barkjohn 2022,27.623155754311668
+F1,Elizabeth BAM (183),Hojeily hybrid,24.014865149552122
+F1,Elizabeth BAM (183),"RF (CA + MT, 3 sites)",30.707436439368685
+F1,Elizabeth BAM (183),"NN (CA + MT, 3 sites)",31.468810928496612
+F1,Elizabeth BAM (183),"RF (all smoke, 15 sites)",29.03278828378981
+F1,Elizabeth BAM (183),"NN (all smoke, 15 sites)",31.83750048746194
+F1,Elizabeth BAM (183),RF (full Barkjohn release),29.18488807662375
+F1,Elizabeth BAM (183),NN (full Barkjohn release),32.88513544617078
+F1,Elizabeth BAM (183),Queens College (736),42.40863832011902
+F1,Elizabeth BAM (183),Elizabeth BAM (183),0.0
+F2,Raw ATM,Raw ATM,0.0
+F2,Raw ATM,Holder smoke CF1 + T,17.311695190242364
+F2,Raw ATM,Barkjohn 2022,13.699532906969367
+F2,Raw ATM,Hojeily hybrid,18.338521668674062
+F2,Raw ATM,"RF (CA + MT, 3 sites)",16.311518833685703
+F2,Raw ATM,"NN (CA + MT, 3 sites)",17.91996422961592
+F2,Raw ATM,"RF (all smoke, 15 sites)",17.012885608985034
+F2,Raw ATM,"NN (all smoke, 15 sites)",15.112478229645465
+F2,Raw ATM,RF (full Barkjohn release),17.11894132168164
+F2,Raw ATM,NN (full Barkjohn release),17.55306831534397
+F2,Raw ATM,Queens College (736),10.92706744430675
+F2,Raw ATM,Elizabeth BAM (183),12.254763892162941
+F2,Holder smoke CF1 + T,Raw ATM,17.311695190242364
+F2,Holder smoke CF1 + T,Holder smoke CF1 + T,0.0
+F2,Holder smoke CF1 + T,Barkjohn 2022,3.6796225110025635
+F2,Holder smoke CF1 + T,Hojeily hybrid,4.571588713084012
+F2,Holder smoke CF1 + T,"RF (CA + MT, 3 sites)",4.53750688364898
+F2,Holder smoke CF1 + T,"NN (CA + MT, 3 sites)",2.8671696712013226
+F2,Holder smoke CF1 + T,"RF (all smoke, 15 sites)",3.4693030241147023
+F2,Holder smoke CF1 + T,"NN (all smoke, 15 sites)",4.055921568092666
+F2,Holder smoke CF1 + T,RF (full Barkjohn release),2.207899486110209
+F2,Holder smoke CF1 + T,NN (full Barkjohn release),4.239755821482859
+F2,Holder smoke CF1 + T,Queens College (736),9.526920277713492
+F2,Holder smoke CF1 + T,Elizabeth BAM (183),11.843153721805466
+F2,Barkjohn 2022,Raw ATM,13.699532906969367
+F2,Barkjohn 2022,Holder smoke CF1 + T,3.6796225110025635
+F2,Barkjohn 2022,Barkjohn 2022,0.0
+F2,Barkjohn 2022,Hojeily hybrid,6.050097926648969
+F2,Barkjohn 2022,"RF (CA + MT, 3 sites)",4.807602346483072
+F2,Barkjohn 2022,"NN (CA + MT, 3 sites)",4.789083412858248
+F2,Barkjohn 2022,"RF (all smoke, 15 sites)",4.571365150248124
+F2,Barkjohn 2022,"NN (all smoke, 15 sites)",3.5069448660455405
+F2,Barkjohn 2022,RF (full Barkjohn release),3.9171888458107635
+F2,Barkjohn 2022,NN (full Barkjohn release),5.104631125648632
+F2,Barkjohn 2022,Queens College (736),6.577373505366686
+F2,Barkjohn 2022,Elizabeth BAM (183),9.457038136432384
+F2,Hojeily hybrid,Raw ATM,18.338521668674062
+F2,Hojeily hybrid,Holder smoke CF1 + T,4.571588713084012
+F2,Hojeily hybrid,Barkjohn 2022,6.050097926648969
+F2,Hojeily hybrid,Hojeily hybrid,0.0
+F2,Hojeily hybrid,"RF (CA + MT, 3 sites)",5.257931340318677
+F2,Hojeily hybrid,"NN (CA + MT, 3 sites)",3.321572950292554
+F2,Hojeily hybrid,"RF (all smoke, 15 sites)",3.714902340127913
+F2,Hojeily hybrid,"NN (all smoke, 15 sites)",4.277617421833013
+F2,Hojeily hybrid,RF (full Barkjohn release),3.1618136688964973
+F2,Hojeily hybrid,NN (full Barkjohn release),4.7773850679678915
+F2,Hojeily hybrid,Queens College (736),11.571415959888643
+F2,Hojeily hybrid,Elizabeth BAM (183),13.384887044625778
+F2,"RF (CA + MT, 3 sites)",Raw ATM,16.311518833685703
+F2,"RF (CA + MT, 3 sites)",Holder smoke CF1 + T,4.53750688364898
+F2,"RF (CA + MT, 3 sites)",Barkjohn 2022,4.807602346483072
+F2,"RF (CA + MT, 3 sites)",Hojeily hybrid,5.257931340318677
+F2,"RF (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",0.0
+F2,"RF (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",4.327940437135133
+F2,"RF (CA + MT, 3 sites)","RF (all smoke, 15 sites)",3.479624627899645
+F2,"RF (CA + MT, 3 sites)","NN (all smoke, 15 sites)",4.160383866448331
+F2,"RF (CA + MT, 3 sites)",RF (full Barkjohn release),4.2276698104798385
+F2,"RF (CA + MT, 3 sites)",NN (full Barkjohn release),5.137811216228855
+F2,"RF (CA + MT, 3 sites)",Queens College (736),9.704521508486499
+F2,"RF (CA + MT, 3 sites)",Elizabeth BAM (183),13.286674918717074
+F2,"NN (CA + MT, 3 sites)",Raw ATM,17.91996422961592
+F2,"NN (CA + MT, 3 sites)",Holder smoke CF1 + T,2.8671696712013226
+F2,"NN (CA + MT, 3 sites)",Barkjohn 2022,4.789083412858248
+F2,"NN (CA + MT, 3 sites)",Hojeily hybrid,3.321572950292554
+F2,"NN (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",4.327940437135133
+F2,"NN (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",0.0
+F2,"NN (CA + MT, 3 sites)","RF (all smoke, 15 sites)",3.018305605719111
+F2,"NN (CA + MT, 3 sites)","NN (all smoke, 15 sites)",4.024586822644552
+F2,"NN (CA + MT, 3 sites)",RF (full Barkjohn release),2.136805226202867
+F2,"NN (CA + MT, 3 sites)",NN (full Barkjohn release),2.3698531660667874
+F2,"NN (CA + MT, 3 sites)",Queens College (736),9.853631992408713
+F2,"NN (CA + MT, 3 sites)",Elizabeth BAM (183),12.743726235501033
+F2,"RF (all smoke, 15 sites)",Raw ATM,17.012885608985034
+F2,"RF (all smoke, 15 sites)",Holder smoke CF1 + T,3.4693030241147023
+F2,"RF (all smoke, 15 sites)",Barkjohn 2022,4.571365150248124
+F2,"RF (all smoke, 15 sites)",Hojeily hybrid,3.714902340127913
+F2,"RF (all smoke, 15 sites)","RF (CA + MT, 3 sites)",3.479624627899645
+F2,"RF (all smoke, 15 sites)","NN (CA + MT, 3 sites)",3.018305605719111
+F2,"RF (all smoke, 15 sites)","RF (all smoke, 15 sites)",0.0
+F2,"RF (all smoke, 15 sites)","NN (all smoke, 15 sites)",3.482811902944956
+F2,"RF (all smoke, 15 sites)",RF (full Barkjohn release),2.2707034371117367
+F2,"RF (all smoke, 15 sites)",NN (full Barkjohn release),4.057455208546379
+F2,"RF (all smoke, 15 sites)",Queens College (736),10.063178106724902
+F2,"RF (all smoke, 15 sites)",Elizabeth BAM (183),12.757593637953072
+F2,"NN (all smoke, 15 sites)",Raw ATM,15.112478229645465
+F2,"NN (all smoke, 15 sites)",Holder smoke CF1 + T,4.055921568092666
+F2,"NN (all smoke, 15 sites)",Barkjohn 2022,3.5069448660455405
+F2,"NN (all smoke, 15 sites)",Hojeily hybrid,4.277617421833013
+F2,"NN (all smoke, 15 sites)","RF (CA + MT, 3 sites)",4.160383866448331
+F2,"NN (all smoke, 15 sites)","NN (CA + MT, 3 sites)",4.024586822644552
+F2,"NN (all smoke, 15 sites)","RF (all smoke, 15 sites)",3.482811902944956
+F2,"NN (all smoke, 15 sites)","NN (all smoke, 15 sites)",0.0
+F2,"NN (all smoke, 15 sites)",RF (full Barkjohn release),3.0589608058077857
+F2,"NN (all smoke, 15 sites)",NN (full Barkjohn release),5.297244697448794
+F2,"NN (all smoke, 15 sites)",Queens College (736),9.063769083626614
+F2,"NN (all smoke, 15 sites)",Elizabeth BAM (183),11.27053663687438
+F2,RF (full Barkjohn release),Raw ATM,17.11894132168164
+F2,RF (full Barkjohn release),Holder smoke CF1 + T,2.207899486110209
+F2,RF (full Barkjohn release),Barkjohn 2022,3.9171888458107635
+F2,RF (full Barkjohn release),Hojeily hybrid,3.1618136688964973
+F2,RF (full Barkjohn release),"RF (CA + MT, 3 sites)",4.2276698104798385
+F2,RF (full Barkjohn release),"NN (CA + MT, 3 sites)",2.136805226202867
+F2,RF (full Barkjohn release),"RF (all smoke, 15 sites)",2.2707034371117367
+F2,RF (full Barkjohn release),"NN (all smoke, 15 sites)",3.0589608058077857
+F2,RF (full Barkjohn release),RF (full Barkjohn release),0.0
+F2,RF (full Barkjohn release),NN (full Barkjohn release),3.5505461546295605
+F2,RF (full Barkjohn release),Queens College (736),9.698081422460733
+F2,RF (full Barkjohn release),Elizabeth BAM (183),11.899498458768766
+F2,NN (full Barkjohn release),Raw ATM,17.55306831534397
+F2,NN (full Barkjohn release),Holder smoke CF1 + T,4.239755821482859
+F2,NN (full Barkjohn release),Barkjohn 2022,5.104631125648632
+F2,NN (full Barkjohn release),Hojeily hybrid,4.7773850679678915
+F2,NN (full Barkjohn release),"RF (CA + MT, 3 sites)",5.137811216228855
+F2,NN (full Barkjohn release),"NN (CA + MT, 3 sites)",2.3698531660667874
+F2,NN (full Barkjohn release),"RF (all smoke, 15 sites)",4.057455208546379
+F2,NN (full Barkjohn release),"NN (all smoke, 15 sites)",5.297244697448794
+F2,NN (full Barkjohn release),RF (full Barkjohn release),3.5505461546295605
+F2,NN (full Barkjohn release),NN (full Barkjohn release),0.0
+F2,NN (full Barkjohn release),Queens College (736),8.893578772040005
+F2,NN (full Barkjohn release),Elizabeth BAM (183),12.398465547357594
+F2,Queens College (736),Raw ATM,10.92706744430675
+F2,Queens College (736),Holder smoke CF1 + T,9.526920277713492
+F2,Queens College (736),Barkjohn 2022,6.577373505366686
+F2,Queens College (736),Hojeily hybrid,11.571415959888643
+F2,Queens College (736),"RF (CA + MT, 3 sites)",9.704521508486499
+F2,Queens College (736),"NN (CA + MT, 3 sites)",9.853631992408713
+F2,Queens College (736),"RF (all smoke, 15 sites)",10.063178106724902
+F2,Queens College (736),"NN (all smoke, 15 sites)",9.063769083626614
+F2,Queens College (736),RF (full Barkjohn release),9.698081422460733
+F2,Queens College (736),NN (full Barkjohn release),8.893578772040005
+F2,Queens College (736),Queens College (736),0.0
+F2,Queens College (736),Elizabeth BAM (183),8.331091365081368
+F2,Elizabeth BAM (183),Raw ATM,12.254763892162941
+F2,Elizabeth BAM (183),Holder smoke CF1 + T,11.843153721805466
+F2,Elizabeth BAM (183),Barkjohn 2022,9.457038136432384
+F2,Elizabeth BAM (183),Hojeily hybrid,13.384887044625778
+F2,Elizabeth BAM (183),"RF (CA + MT, 3 sites)",13.286674918717074
+F2,Elizabeth BAM (183),"NN (CA + MT, 3 sites)",12.743726235501033
+F2,Elizabeth BAM (183),"RF (all smoke, 15 sites)",12.757593637953072
+F2,Elizabeth BAM (183),"NN (all smoke, 15 sites)",11.27053663687438
+F2,Elizabeth BAM (183),RF (full Barkjohn release),11.899498458768766
+F2,Elizabeth BAM (183),NN (full Barkjohn release),12.398465547357594
+F2,Elizabeth BAM (183),Queens College (736),8.331091365081368
+F2,Elizabeth BAM (183),Elizabeth BAM (183),0.0
+F1 + F2,Raw ATM,Raw ATM,0.0
+F1 + F2,Raw ATM,Holder smoke CF1 + T,30.558456908879094
+F1 + F2,Raw ATM,Barkjohn 2022,23.400137909325725
+F1 + F2,Raw ATM,Hojeily hybrid,40.25772092227171
+F1 + F2,Raw ATM,"RF (CA + MT, 3 sites)",21.171783580778275
+F1 + F2,Raw ATM,"NN (CA + MT, 3 sites)",23.246127507552856
+F1 + F2,Raw ATM,"RF (all smoke, 15 sites)",24.032889898553524
+F1 + F2,Raw ATM,"NN (all smoke, 15 sites)",22.349410613552816
+F1 + F2,Raw ATM,RF (full Barkjohn release),23.811342444781907
+F1 + F2,Raw ATM,NN (full Barkjohn release),21.534315897258903
+F1 + F2,Raw ATM,Queens College (736),10.913532967216815
+F1 + F2,Raw ATM,Elizabeth BAM (183),36.38531097330184
+F1 + F2,Holder smoke CF1 + T,Raw ATM,30.558456908879094
+F1 + F2,Holder smoke CF1 + T,Holder smoke CF1 + T,0.0
+F1 + F2,Holder smoke CF1 + T,Barkjohn 2022,8.671832099873622
+F1 + F2,Holder smoke CF1 + T,Hojeily hybrid,11.516355426600915
+F1 + F2,Holder smoke CF1 + T,"RF (CA + MT, 3 sites)",12.340195249481418
+F1 + F2,Holder smoke CF1 + T,"NN (CA + MT, 3 sites)",11.672593722759231
+F1 + F2,Holder smoke CF1 + T,"RF (all smoke, 15 sites)",10.135491023338059
+F1 + F2,Holder smoke CF1 + T,"NN (all smoke, 15 sites)",12.205102968387555
+F1 + F2,Holder smoke CF1 + T,RF (full Barkjohn release),9.996346335803741
+F1 + F2,Holder smoke CF1 + T,NN (full Barkjohn release),13.315212592568297
+F1 + F2,Holder smoke CF1 + T,Queens College (736),24.392055308377383
+F1 + F2,Holder smoke CF1 + T,Elizabeth BAM (183),19.15662011413284
+F1 + F2,Barkjohn 2022,Raw ATM,23.400137909325725
+F1 + F2,Barkjohn 2022,Holder smoke CF1 + T,8.671832099873622
+F1 + F2,Barkjohn 2022,Barkjohn 2022,0.0
+F1 + F2,Barkjohn 2022,Hojeily hybrid,18.431095972266373
+F1 + F2,Barkjohn 2022,"RF (CA + MT, 3 sites)",8.08823834819777
+F1 + F2,Barkjohn 2022,"NN (CA + MT, 3 sites)",7.895755537736558
+F1 + F2,Barkjohn 2022,"RF (all smoke, 15 sites)",7.224215253721695
+F1 + F2,Barkjohn 2022,"NN (all smoke, 15 sites)",8.107826156480572
+F1 + F2,Barkjohn 2022,RF (full Barkjohn release),6.362505417554621
+F1 + F2,Barkjohn 2022,NN (full Barkjohn release),8.641561957254892
+F1 + F2,Barkjohn 2022,Queens College (736),17.471259531763323
+F1 + F2,Barkjohn 2022,Elizabeth BAM (183),21.779615785177455
+F1 + F2,Hojeily hybrid,Raw ATM,40.25772092227171
+F1 + F2,Hojeily hybrid,Holder smoke CF1 + T,11.516355426600915
+F1 + F2,Hojeily hybrid,Barkjohn 2022,18.431095972266373
+F1 + F2,Hojeily hybrid,Hojeily hybrid,0.0
+F1 + F2,Hojeily hybrid,"RF (CA + MT, 3 sites)",22.55388701883501
+F1 + F2,Hojeily hybrid,"NN (CA + MT, 3 sites)",21.699675168719992
+F1 + F2,Hojeily hybrid,"RF (all smoke, 15 sites)",19.956259061084765
+F1 + F2,Hojeily hybrid,"NN (all smoke, 15 sites)",21.94402694287971
+F1 + F2,Hojeily hybrid,RF (full Barkjohn release),20.09716616536408
+F1 + F2,Hojeily hybrid,NN (full Barkjohn release),23.31169321308642
+F1 + F2,Hojeily hybrid,Queens College (736),34.76846698187712
+F1 + F2,Hojeily hybrid,Elizabeth BAM (183),20.157666376404023
+F1 + F2,"RF (CA + MT, 3 sites)",Raw ATM,21.171783580778275
+F1 + F2,"RF (CA + MT, 3 sites)",Holder smoke CF1 + T,12.340195249481418
+F1 + F2,"RF (CA + MT, 3 sites)",Barkjohn 2022,8.08823834819777
+F1 + F2,"RF (CA + MT, 3 sites)",Hojeily hybrid,22.55388701883501
+F1 + F2,"RF (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",0.0
+F1 + F2,"RF (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",6.591346567748554
+F1 + F2,"RF (CA + MT, 3 sites)","RF (all smoke, 15 sites)",6.853016479726321
+F1 + F2,"RF (CA + MT, 3 sites)","NN (all smoke, 15 sites)",6.5874740781878085
+F1 + F2,"RF (CA + MT, 3 sites)",RF (full Barkjohn release),6.457074900443023
+F1 + F2,"RF (CA + MT, 3 sites)",NN (full Barkjohn release),6.771920845781446
+F1 + F2,"RF (CA + MT, 3 sites)",Queens College (736),15.02582655952669
+F1 + F2,"RF (CA + MT, 3 sites)",Elizabeth BAM (183),24.78880450612006
+F1 + F2,"NN (CA + MT, 3 sites)",Raw ATM,23.246127507552856
+F1 + F2,"NN (CA + MT, 3 sites)",Holder smoke CF1 + T,11.672593722759231
+F1 + F2,"NN (CA + MT, 3 sites)",Barkjohn 2022,7.895755537736558
+F1 + F2,"NN (CA + MT, 3 sites)",Hojeily hybrid,21.699675168719992
+F1 + F2,"NN (CA + MT, 3 sites)","RF (CA + MT, 3 sites)",6.591346567748554
+F1 + F2,"NN (CA + MT, 3 sites)","NN (CA + MT, 3 sites)",0.0
+F1 + F2,"NN (CA + MT, 3 sites)","RF (all smoke, 15 sites)",4.040915642960306
+F1 + F2,"NN (CA + MT, 3 sites)","NN (all smoke, 15 sites)",3.9003478270972103
+F1 + F2,"NN (CA + MT, 3 sites)",RF (full Barkjohn release),3.611403278067585
+F1 + F2,"NN (CA + MT, 3 sites)",NN (full Barkjohn release),3.8970652187961092
+F1 + F2,"NN (CA + MT, 3 sites)",Queens College (736),15.436472362114152
+F1 + F2,"NN (CA + MT, 3 sites)",Elizabeth BAM (183),25.20870575277535
+F1 + F2,"RF (all smoke, 15 sites)",Raw ATM,24.032889898553524
+F1 + F2,"RF (all smoke, 15 sites)",Holder smoke CF1 + T,10.135491023338059
+F1 + F2,"RF (all smoke, 15 sites)",Barkjohn 2022,7.224215253721695
+F1 + F2,"RF (all smoke, 15 sites)",Hojeily hybrid,19.956259061084765
+F1 + F2,"RF (all smoke, 15 sites)","RF (CA + MT, 3 sites)",6.853016479726321
+F1 + F2,"RF (all smoke, 15 sites)","NN (CA + MT, 3 sites)",4.040915642960306
+F1 + F2,"RF (all smoke, 15 sites)","RF (all smoke, 15 sites)",0.0
+F1 + F2,"RF (all smoke, 15 sites)","NN (all smoke, 15 sites)",4.452098717281996
+F1 + F2,"RF (all smoke, 15 sites)",RF (full Barkjohn release),3.465954436270352
+F1 + F2,"RF (all smoke, 15 sites)",NN (full Barkjohn release),5.712894588918912
+F1 + F2,"RF (all smoke, 15 sites)",Queens College (736),16.968241124966074
+F1 + F2,"RF (all smoke, 15 sites)",Elizabeth BAM (183),23.482150572049623
+F1 + F2,"NN (all smoke, 15 sites)",Raw ATM,22.349410613552816
+F1 + F2,"NN (all smoke, 15 sites)",Holder smoke CF1 + T,12.205102968387555
+F1 + F2,"NN (all smoke, 15 sites)",Barkjohn 2022,8.107826156480572
+F1 + F2,"NN (all smoke, 15 sites)",Hojeily hybrid,21.94402694287971
+F1 + F2,"NN (all smoke, 15 sites)","RF (CA + MT, 3 sites)",6.5874740781878085
+F1 + F2,"NN (all smoke, 15 sites)","NN (CA + MT, 3 sites)",3.9003478270972103
+F1 + F2,"NN (all smoke, 15 sites)","RF (all smoke, 15 sites)",4.452098717281996
+F1 + F2,"NN (all smoke, 15 sites)","NN (all smoke, 15 sites)",0.0
+F1 + F2,"NN (all smoke, 15 sites)",RF (full Barkjohn release),3.956046173779181
+F1 + F2,"NN (all smoke, 15 sites)",NN (full Barkjohn release),4.655652205919553
+F1 + F2,"NN (all smoke, 15 sites)",Queens College (736),15.401001335620277
+F1 + F2,"NN (all smoke, 15 sites)",Elizabeth BAM (183),25.17249274620993
+F1 + F2,RF (full Barkjohn release),Raw ATM,23.811342444781907
+F1 + F2,RF (full Barkjohn release),Holder smoke CF1 + T,9.996346335803741
+F1 + F2,RF (full Barkjohn release),Barkjohn 2022,6.362505417554621
+F1 + F2,RF (full Barkjohn release),Hojeily hybrid,20.09716616536408
+F1 + F2,RF (full Barkjohn release),"RF (CA + MT, 3 sites)",6.457074900443023
+F1 + F2,RF (full Barkjohn release),"NN (CA + MT, 3 sites)",3.611403278067585
+F1 + F2,RF (full Barkjohn release),"RF (all smoke, 15 sites)",3.465954436270352
+F1 + F2,RF (full Barkjohn release),"NN (all smoke, 15 sites)",3.956046173779181
+F1 + F2,RF (full Barkjohn release),RF (full Barkjohn release),0.0
+F1 + F2,RF (full Barkjohn release),NN (full Barkjohn release),5.380867828109526
+F1 + F2,RF (full Barkjohn release),Queens College (736),16.82040578476875
+F1 + F2,RF (full Barkjohn release),Elizabeth BAM (183),23.39665714489676
+F1 + F2,NN (full Barkjohn release),Raw ATM,21.534315897258903
+F1 + F2,NN (full Barkjohn release),Holder smoke CF1 + T,13.315212592568297
+F1 + F2,NN (full Barkjohn release),Barkjohn 2022,8.641561957254892
+F1 + F2,NN (full Barkjohn release),Hojeily hybrid,23.31169321308642
+F1 + F2,NN (full Barkjohn release),"RF (CA + MT, 3 sites)",6.771920845781446
+F1 + F2,NN (full Barkjohn release),"NN (CA + MT, 3 sites)",3.8970652187961092
+F1 + F2,NN (full Barkjohn release),"RF (all smoke, 15 sites)",5.712894588918912
+F1 + F2,NN (full Barkjohn release),"NN (all smoke, 15 sites)",4.655652205919553
+F1 + F2,NN (full Barkjohn release),RF (full Barkjohn release),5.380867828109526
+F1 + F2,NN (full Barkjohn release),NN (full Barkjohn release),0.0
+F1 + F2,NN (full Barkjohn release),Queens College (736),13.675426495420783
+F1 + F2,NN (full Barkjohn release),Elizabeth BAM (183),26.15037387615555
+F1 + F2,Queens College (736),Raw ATM,10.913532967216815
+F1 + F2,Queens College (736),Holder smoke CF1 + T,24.392055308377383
+F1 + F2,Queens College (736),Barkjohn 2022,17.471259531763323
+F1 + F2,Queens College (736),Hojeily hybrid,34.76846698187712
+F1 + F2,Queens College (736),"RF (CA + MT, 3 sites)",15.02582655952669
+F1 + F2,Queens College (736),"NN (CA + MT, 3 sites)",15.436472362114152
+F1 + F2,Queens College (736),"RF (all smoke, 15 sites)",16.968241124966074
+F1 + F2,Queens College (736),"NN (all smoke, 15 sites)",15.401001335620277
+F1 + F2,Queens College (736),RF (full Barkjohn release),16.82040578476875
+F1 + F2,Queens College (736),NN (full Barkjohn release),13.675426495420783
+F1 + F2,Queens College (736),Queens College (736),0.0
+F1 + F2,Queens College (736),Elizabeth BAM (183),32.51854782091218
+F1 + F2,Elizabeth BAM (183),Raw ATM,36.38531097330184
+F1 + F2,Elizabeth BAM (183),Holder smoke CF1 + T,19.15662011413284
+F1 + F2,Elizabeth BAM (183),Barkjohn 2022,21.779615785177455
+F1 + F2,Elizabeth BAM (183),Hojeily hybrid,20.157666376404023
+F1 + F2,Elizabeth BAM (183),"RF (CA + MT, 3 sites)",24.78880450612006
+F1 + F2,Elizabeth BAM (183),"NN (CA + MT, 3 sites)",25.20870575277535
+F1 + F2,Elizabeth BAM (183),"RF (all smoke, 15 sites)",23.482150572049623
+F1 + F2,Elizabeth BAM (183),"NN (all smoke, 15 sites)",25.17249274620993
+F1 + F2,Elizabeth BAM (183),RF (full Barkjohn release),23.39665714489676
+F1 + F2,Elizabeth BAM (183),NN (full Barkjohn release),26.15037387615555
+F1 + F2,Elizabeth BAM (183),Queens College (736),32.51854782091218
+F1 + F2,Elizabeth BAM (183),Elizabeth BAM (183),0.0

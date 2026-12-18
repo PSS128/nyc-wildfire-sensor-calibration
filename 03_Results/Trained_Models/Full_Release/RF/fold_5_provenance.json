@@ -1,0 +1,59 @@
+{
+  "family": "RF",
+  "fold": 5,
+  "source_file": "02_Prepared_Datasets/Barkjohn_All_Released_Hours/Barkjohn_all_release_unique_hourly.csv",
+  "source_sha256": "780af99f10488be51f61c83237dd74bf104c485d7a72eae482f9a0b17b471481",
+  "training_rows": 101346,
+  "validation_rows": 24254,
+  "embargoed_rows": 548,
+  "settings": {
+    "params": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "absolute_error",
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": 6000,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 10,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 500,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 0,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "bootstrap_rows_per_tree": 6000,
+    "source_rows_seen": 101346,
+    "features": [
+      "pilot MLR",
+      "RH",
+      "CF1"
+    ]
+  },
+  "model_file": "03_Results/Barkjohn_Smoke_2018_2020/Full_Release_Calibrations/RF/RF_fold_5.joblib",
+  "model_sha256": "d9f22b68578517203867bc83d4c748630a193b875705b9362d296c1159d9dd55",
+  "training_uses_queens_or_elizabeth": false,
+  "elapsed_seconds": 626.41,
+  "validation_metrics": {
+    "n": 24254,
+    "reference_mean": 12.856454024667817,
+    "predicted_mean": 12.252358532666669,
+    "MAE": 2.6182174770684528,
+    "RMSE": 4.807107326806789,
+    "MBE": -0.6040954920011481,
+    "NMAE": 0.20365004783160665,
+    "NRMSE": 0.3739061577619568,
+    "NMBE": -0.04698772234101748,
+    "percent_bias": -4.698772234101748,
+    "NRMSE_percent": 37.39061577619568,
+    "regression_slope": 0.9739629394209676,
+    "regression_intercept": -0.26935121972932663,
+    "negative_hours": 1,
+    "Pearson_r_squared": 0.9842899912316284,
+    "coefficient_of_determination_R_squared": 0.9839278255204523
+  }
+}

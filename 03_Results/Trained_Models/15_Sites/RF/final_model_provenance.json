@@ -1,0 +1,27 @@
+{
+  "source": {
+    "file": "02_Prepared_Datasets/Barkjohn_All_Smoke_Table2/Barkjohn_all_smoke_Table2_hourly_raw_CF1_RH_reference.csv",
+    "sha256": "cbab98b1e348dbb410f43a8b411e4dc637840811442a9c95a5578912ae0d2c47",
+    "n": 18082,
+    "sites": 15
+  },
+  "settings": {
+    "n_estimators": 500,
+    "min_samples_split": 10,
+    "criterion": "absolute_error",
+    "n_jobs": 1,
+    "random_state": 0,
+    "max_features": 1.0,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "bootstrap": true
+  },
+  "training_on_Hojeily": false,
+  "target_tuning": false,
+  "final_model": {
+    "file": "03_Results/Barkjohn_Smoke_2018_2020/All_Smoke_Table2_RF_NN/RF/RF_All_smoke_Full_data_refit.joblib",
+    "sha256": "66a6b91c4d649ac30b4e4f39e09deb10a4203a51c5d20393a540f1427b7e4c60"
+  },
+  "split_file_sha256": "7b61f7bb10f01025b83a13fc300b8bc32fd711c5a819a18d5afbaa19cc2db25e",
+  "scope": "Final full-source model only; source validation results are recorded separately."
+}

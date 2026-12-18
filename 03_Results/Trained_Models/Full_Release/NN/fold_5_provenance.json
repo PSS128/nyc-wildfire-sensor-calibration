@@ -1,0 +1,68 @@
+{
+  "family": "NN",
+  "fold": 5,
+  "source_file": "02_Prepared_Datasets/Barkjohn_All_Released_Hours/Barkjohn_all_release_unique_hourly.csv",
+  "source_sha256": "780af99f10488be51f61c83237dd74bf104c485d7a72eae482f9a0b17b471481",
+  "training_rows": 101346,
+  "validation_rows": 24254,
+  "embargoed_rows": 548,
+  "settings": {
+    "hidden_layers": [
+      64,
+      32,
+      16
+    ],
+    "inputs": [
+      "PA_CF1_ug_m3",
+      "PurpleAir_internal_RH_percent"
+    ],
+    "output": "Reference_PM25_ug_m3",
+    "hidden_activation": "ReLU",
+    "output_activation": "linear",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-07,
+    "loss": "MSE_in_ug_m3_squared",
+    "epochs": 100,
+    "batch_size": 32,
+    "random_seed": 42,
+    "initialization": "Glorot_uniform_weights_zero_bias",
+    "weight_decay": 0.0,
+    "input_scaling": "StandardScaler_fit_on_each_training_partition_only",
+    "target_scaling": "none",
+    "dropout": "none",
+    "early_stopping": false,
+    "negative_predictions": "retained",
+    "dtype": "float32",
+    "device": "CPU",
+    "threads": 1,
+    "location_ID": "omitted_for_transfer_to_unseen_Queens_site",
+    "temperature": "not_used"
+  },
+  "model_file": "03_Results/Barkjohn_Smoke_2018_2020/Full_Release_Calibrations/NN/NN_fold_5_portable.json",
+  "model_sha256": "09055c4fe4457a93ec1c6afbc76d0489d2e3b086afdab1b738d92d52b67cbe15",
+  "training_uses_queens_or_elizabeth": false,
+  "elapsed_seconds": 1231.14,
+  "validation_metrics": {
+    "n": 24254,
+    "reference_mean": 12.856454024667817,
+    "predicted_mean": 11.397009479954368,
+    "MAE": 2.8895214786949532,
+    "RMSE": 5.209553581198721,
+    "MBE": -1.459444544713446,
+    "NMAE": 0.22475260076773868,
+    "NRMSE": 0.40520921019148004,
+    "NMBE": -0.11351843532541664,
+    "percent_bias": -11.351843532541665,
+    "NRMSE_percent": 40.520921019148005,
+    "regression_slope": 0.9562763683011921,
+    "regression_intercept": -0.8973136839862175,
+    "negative_hours": 0,
+    "Pearson_r_squared": 0.983350962940883,
+    "coefficient_of_determination_R_squared": 0.981124084711359
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "station": "34-039-0004",
+  "parameter": "88101",
+  "method_code": "183",
+  "POC": "3",
+  "study_period_rows": 9410,
+  "study_period_expected_hours": 11712,
+  "all_raw_Hojeily_timestamps_preserved": 11737,
+  "event_checks": [
+    {
+      "event": "Fire 1",
+      "joined_hour_slots": 96,
+      "available_BAM_records": 96,
+      "paired_finite_measurements": 96,
+      "missing_BAM_records": 0,
+      "all_original_EPA_values_preserved": true,
+      "all_sensor_fields_preserved": true,
+      "exact_GMT_join_and_NYC_date_window_verified": true
+    },
+    {
+      "event": "Fire 2",
+      "joined_hour_slots": 72,
+      "available_BAM_records": 72,
+      "paired_finite_measurements": 72,
+      "missing_BAM_records": 0,
+      "all_original_EPA_values_preserved": true,
+      "all_sensor_fields_preserved": true,
+      "exact_GMT_join_and_NYC_date_window_verified": true
+    }
+  ],
+  "all_source_archive_and_output_hashes_verified": true,
+  "national_archive_CRC_and_record_counts_verified": true,
+  "all_exported_measurements_match_station_source_records": true,
+  "method_145_and_other_methods_excluded_from_final_measurement_files": true,
+  "no_averaging_interpolation_or_qualifier_removal": true,
+  "missing_measurements_blank_and_flagged": true
+}

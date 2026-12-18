@@ -1,0 +1,178 @@
+{
+  "created_utc": "2026-11-06T08:59:23.278930+00:00",
+  "station": "36-081-0124",
+  "window": "EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC",
+  "timezone": "America/New_York",
+  "date_basis": "NYC civil calendar dates, including daylight saving time",
+  "first_local_date_inclusive": "2023-06-28",
+  "last_local_date_inclusive": "2023-06-30",
+  "start_nyc_inclusive": "2023-06-28T00:00:00-04:00",
+  "end_nyc_exclusive": "2023-07-01T00:00:00-04:00",
+  "start_utc_inclusive": "2023-06-28T04:00:00+00:00",
+  "end_utc_exclusive": "2023-07-01T04:00:00+00:00",
+  "expected_hour_slots": 72,
+  "measurement_transformations": "None. Original EPA fields preserved; three NYC timestamp fields added. No averaging, unit conversion, interpolation, deduplication, or qualifier removal.",
+  "pm25_selection": "Main PM25 file retains EPA-preferred POC 24 / method 736 only. all_POCs contains original POC 4 / method 236 and corrected POC 24 / method 736 separately.",
+  "parent_manifest_relative_to_workspace": "02_Prepared_Datasets/Queens_College/Metadata/provenance_and_validation.json",
+  "parent_manifest_sha256": "eb2f0cacb7bc601baeffffde2abc2e19f54968b263abfedf3aa7663ad9a165d7",
+  "outputs": [
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "sha256": "c8c454f17edd31040c8601a92581dd650a19e26e9f4f91bde10af2f9c15a82d2",
+      "rows": 72,
+      "pollutant": "PM25",
+      "parameter_code": "88101",
+      "unique_gmt_hours": 72,
+      "expected_hour_slots": 72,
+      "missing_hours": 0,
+      "missing_datetimes_utc": [],
+      "missing_datetimes_nyc": [],
+      "first_observed_nyc": "2023-06-28T00:00:00-04:00",
+      "last_observed_nyc": "2023-06-30T23:00:00-04:00",
+      "poc_method_counts": [
+        {
+          "poc": "24",
+          "method_code": "736",
+          "rows": 72
+        }
+      ],
+      "units": [
+        "Micrograms/cubic meter (LC)"
+      ],
+      "qualifier_counts": {
+        "IF": 72
+      },
+      "source_csv_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "source_csv_sha256": "0d30f7f04360948b1749e32abd36379f0c0f33370729f29e8590af527aa00315",
+      "source_download_urls": [
+        "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip"
+      ],
+      "original_source_fields_unchanged_verified": true,
+      "station_parameter_local_dates_and_unique_poc_method_gmt_keys_verified": true,
+      "output_readback_verified": true
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv",
+      "sha256": "08ef2aa6e12c5c00268eee59e2bf39d125a08fbe3ab7556629c980251192404a",
+      "rows": 72,
+      "pollutant": "O3",
+      "parameter_code": "44201",
+      "unique_gmt_hours": 72,
+      "expected_hour_slots": 72,
+      "missing_hours": 0,
+      "missing_datetimes_utc": [],
+      "missing_datetimes_nyc": [],
+      "first_observed_nyc": "2023-06-28T00:00:00-04:00",
+      "last_observed_nyc": "2023-06-30T23:00:00-04:00",
+      "poc_method_counts": [
+        {
+          "poc": "1",
+          "method_code": "087",
+          "rows": 72
+        }
+      ],
+      "units": [
+        "Parts per million"
+      ],
+      "qualifier_counts": {
+        "": 72
+      },
+      "source_csv_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/O3_44201_Queens_2023-05-02_to_2024-08-31.csv",
+      "source_csv_sha256": "19cc543a155d8b3397ebb854f3354a7d1ee050b3741f19a7e1428cbe4256ec23",
+      "source_download_urls": [
+        "https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2023.zip"
+      ],
+      "original_source_fields_unchanged_verified": true,
+      "station_parameter_local_dates_and_unique_poc_method_gmt_keys_verified": true,
+      "output_readback_verified": true
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv",
+      "sha256": "203c6619c9478ab1b118417723fe4d2bd4ccce84331fccdac74c38a8f81d4f13",
+      "rows": 70,
+      "pollutant": "NO2",
+      "parameter_code": "42602",
+      "unique_gmt_hours": 70,
+      "expected_hour_slots": 72,
+      "missing_hours": 2,
+      "missing_datetimes_utc": [
+        "2023-06-28T15:00:00+00:00",
+        "2023-06-28T16:00:00+00:00"
+      ],
+      "missing_datetimes_nyc": [
+        "2023-06-28T11:00:00-04:00",
+        "2023-06-28T12:00:00-04:00"
+      ],
+      "first_observed_nyc": "2023-06-28T00:00:00-04:00",
+      "last_observed_nyc": "2023-06-30T23:00:00-04:00",
+      "poc_method_counts": [
+        {
+          "poc": "1",
+          "method_code": "574",
+          "rows": 70
+        }
+      ],
+      "units": [
+        "Parts per billion"
+      ],
+      "qualifier_counts": {
+        "": 70
+      },
+      "source_csv_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv",
+      "source_csv_sha256": "2bc727d00ebc0b1691a772d6bdb5c0d28140814e78c54ad4fc590ae10c2edf3e",
+      "source_download_urls": [
+        "https://aqs.epa.gov/aqsweb/airdata/hourly_42602_2023.zip"
+      ],
+      "original_source_fields_unchanged_verified": true,
+      "station_parameter_local_dates_and_unique_poc_method_gmt_keys_verified": true,
+      "output_readback_verified": true
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "sha256": "9e8dae72947e46eb5d07b0dfd9059d6f0cb28cb0f008b5dfad8f2ac707d0a6b4",
+      "rows": 144,
+      "pollutant": "PM25_all_POCs",
+      "parameter_code": "88101",
+      "unique_gmt_hours": 72,
+      "expected_hour_slots": 72,
+      "missing_hours": 0,
+      "missing_datetimes_utc": [],
+      "missing_datetimes_nyc": [],
+      "first_observed_nyc": "2023-06-28T00:00:00-04:00",
+      "last_observed_nyc": "2023-06-30T23:00:00-04:00",
+      "poc_method_counts": [
+        {
+          "poc": "24",
+          "method_code": "736",
+          "rows": 72
+        },
+        {
+          "poc": "4",
+          "method_code": "236",
+          "rows": 72
+        }
+      ],
+      "units": [
+        "Micrograms/cubic meter (LC)"
+      ],
+      "qualifier_counts": {
+        "IF": 144
+      },
+      "source_csv_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/PM25_88101_Queens_all_POCs_2023-05-02_to_2024-08-31.csv",
+      "source_csv_sha256": "95a195eebbaff75e551fab6314f9261c80792c235c3b7780445106674d65f59c",
+      "source_download_urls": [
+        "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip"
+      ],
+      "original_source_fields_unchanged_verified": true,
+      "station_parameter_local_dates_and_unique_poc_method_gmt_keys_verified": true,
+      "output_readback_verified": true
+    }
+  ],
+  "data_category": "EPA reference-station readings; main PM2.5 uses EPA-published corrected values.",
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata/provenance_and_validation.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

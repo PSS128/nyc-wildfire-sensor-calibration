@@ -1,0 +1,7 @@
+# Legacy environment (Python 3.10): Hojeily et al. frozen RF models and the saved full-release RF
+# were pickled with scikit-learn 1.0.2. Create it at 04_Code/Environments/hojeily_py310.
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.9.3
+scikit-learn==1.0.2
+joblib==1.3.2

@@ -1,0 +1,39 @@
+﻿column,definition,units
+Date_AQS_LST,Calendar date of the midnight-to-midnight fixed UTC-5 day,date
+Teledyne_Queens_daily_ug_m3,Mean hourly T640 value if at least 18 hours are available; otherwise blank,ug/m3
+BAM_Elizabeth_daily_ug_m3,Mean hourly method183 value if at least 18 hours are available; otherwise blank,ug/m3
+FRM_Queens_reported_ug_m3,Original supplied MF_Val on its reported date; not recalculated; units interpreted from dataset description,ug/m3 assumed from dataset description
+Teledyne_Queens_hours,Number of distinct observed Teledyne hours in the day,hours
+BAM_Elizabeth_hours,Number of distinct observed BAM hours in the day,hours
+FRM_value_supplied,Whether the supplied FRM text includes this date; false does not establish whether it was scheduled,boolean
+All_three_values_available,Both continuous daily means meet coverage and a supplied FRM value is present; timing alignment remains assumed,boolean
+Teledyne_Queens_mean_available_hours_ug_m3,"Mean of all observed hours, even when fewer than 18; not the plotted daily value if coverage is insufficient",ug/m3
+Teledyne_Queens_methods,Unique AQS method codes contributing observed hours on this day; semicolon-separated at processing transitions,method identifier
+Teledyne_Queens_POCs,Unique POCs contributing observed hours on this day; each UTC hour has only one selected measurement,POC identifier
+Teledyne_Queens_qualifiers,"Unique nonblank source qualifiers on the day, retained without excluding wildfire observations",qualifier identifier
+BAM_Elizabeth_mean_available_hours_ug_m3,"Mean of all observed hours, even when fewer than 18; not the plotted daily value if coverage is insufficient",ug/m3
+BAM_Elizabeth_methods,Unique AQS method codes contributing observed hours on this day; semicolon-separated at processing transitions,method identifier
+BAM_Elizabeth_POCs,Unique POCs contributing observed hours on this day; each UTC hour has only one selected measurement,POC identifier
+BAM_Elizabeth_qualifiers,"Unique nonblank source qualifiers on the day, retained without excluding wildfire observations",qualifier identifier
+FRM_source_date,Original MM/DD/YYYY date string supplied with the FRM value,date string
+FRM_POC,"Original supplied FRM POC, without interpreting it as a method code",POC identifier
+FRM_AuxID,Original supplied auxiliary identifier; meaning not documented in source,source identifier
+Teledyne_Queens_coverage_fraction,Observed distinct hourly values divided by 24,fraction
+Teledyne_Queens_status,Explains missing or coverage-qualified analysis daily means,text
+BAM_Elizabeth_coverage_fraction,Observed distinct hourly values divided by 24,fraction
+BAM_Elizabeth_status,Explains missing or coverage-qualified analysis daily means,text
+Period_start_UTC,"Beginning of daily interval, inclusive",UTC datetime
+Period_end_UTC_exclusive,"End of daily interval, exclusive",UTC datetime
+Period_start_NYC,"Same interval start in NYC civil time, including DST",NYC datetime
+Period_end_NYC_exclusive,"Same interval end in NYC civil time, exclusive",NYC datetime
+F1_NYC_overlap_hours,Hours of the assumed daily interval overlapping June6-9 NYC event,hours
+F2_NYC_overlap_hours,Hours of the assumed daily interval overlapping June28-30 NYC event,hours
+Both_continuous_monitors_have_24_hours,Whether both hourly reference streams have all 24 observations on this date,boolean
+FRM_timing_basis,The FRM date convention and exact sample-time limitation,text
+Teledyne_minus_FRM_ug_m3,"First named daily concentration minus second; blank if either value is unavailable; descriptive, not a calibration-error estimate",ug/m3
+BAM_minus_FRM_ug_m3,"First named daily concentration minus second; blank if either value is unavailable; descriptive, not a calibration-error estimate",ug/m3
+Teledyne_minus_BAM_ug_m3,"First named daily concentration minus second; blank if either value is unavailable; descriptive, not a calibration-error estimate",ug/m3
+PM25_units,Concentration-unit label; FRM unit interpretation is documented in README,text
+Teledyne_site,AQS state-county-site identifier for this instrument's station,station identifier
+BAM_site,AQS state-county-site identifier for this instrument's station,station identifier
+FRM_site,AQS state-county-site identifier for this instrument's station,station identifier

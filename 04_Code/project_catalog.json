@@ -1,0 +1,1529 @@
+{
+  "schema_version": 1,
+  "description": "Workspace-relative old-to-current artifact paths; no scientific values changed.",
+  "directories": {
+    "236_method_code": "04_Code/2_Published_Corrections/Queens_236_Sensitivity",
+    "BAM Measurements": "04_Code/1_Data_Preparation/Elizabeth_BAM",
+    "BAM Measurements/Comparison_Analysis": "06_Archive/Code/Correction_Comparisons/Queens_Elizabeth_Comparison",
+    "Hojeily calibration": "04_Code/2_Published_Corrections/Hojeily_Hybrid",
+    "Hojeily normal data reference": "06_Archive/Code/Correction_Comparisons/Normal_Conditions",
+    "PurpleAir atmospheric calibration": "04_Code/2_Published_Corrections/Holder_and_Barkjohn",
+    "Reference_Station_Readings_Queens": "04_Code/1_Data_Preparation/Queens_Reference",
+    "Hojeily_Data": "01_Source_Data/Hojeily_Original_Files",
+    "Raw_Reference_Station_Readings": "01_Source_Data/EPA_National_Archives",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation",
+    "Hojeily calibration/sources": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models",
+    "Hojeily calibration/analysis": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid",
+    "Hojeily normal data reference/analysis": "06_Archive/Results/Normal_Conditions/Metrics/Hojeily_Hybrid",
+    "PurpleAir atmospheric calibration/sources": "01_Source_Data/Published_Papers_and_Models/Holder",
+    "PurpleAir atmospheric calibration/sources/Barkjohn": "01_Source_Data/Published_Papers_and_Models/Barkjohn",
+    "PurpleAir atmospheric calibration/analysis": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke",
+    "PurpleAir atmospheric calibration/ambient_analysis": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire",
+    "PurpleAir atmospheric calibration/barkjohn_analysis": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison",
+    "236_method_code/analysis": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics",
+    "236_method_code/reference_data": "02_Prepared_Datasets/Queens_College/PM25_Original_236/Wildfire_2023",
+    "BAM Measurements/metadata": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata",
+    "BAM Measurements/sources": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection",
+    "BAM Measurements/Hojeily_raw_period": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range",
+    "Reference_Station_Readings_Queens/metadata": "02_Prepared_Datasets/Queens_College/Metadata",
+    "Reference_Station_Readings_Queens/EPA_preferred": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636",
+    "Reference_Station_Readings_Queens/EPA_preferred/June_2023": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/June_2023",
+    "Reference_Station_Readings_Queens/June_2023 (EPA)": "02_Prepared_Datasets/Queens_College/June_2023",
+    "Reference_Station_Readings_Queens/June_2023": "02_Prepared_Datasets/Queens_College/June_2023",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only": "06_Archive/Superseded_Results/previous_atmospheric_only",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics": "06_Archive/Superseded_Results/previous_before_full_metrics",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/metadata": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/all_POCs": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F1_2023-06-06_to_2023-06-09_NYC",
+    "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/all_POCs": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC",
+    "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC"
+  },
+  "files": {
+    "236_method_code/analyze_method_236.py": "04_Code/2_Published_Corrections/Queens_236_Sensitivity/analyze_method_236.py",
+    "236_method_code/make_one_page_report.py": "04_Code/2_Published_Corrections/Queens_236_Sensitivity/make_one_page_report.py",
+    "236_method_code/PurpleAir_atmospheric_wildfire_method_236_one_page.pdf": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Reports/PurpleAir_atmospheric_wildfire_method_236_one_page.pdf",
+    "236_method_code/README.md": "03_Results/Wildfire_2023/Queens_236_Sensitivity/README.md",
+    "236_method_code/validate_results.py": "06_Archive/Code/Queens_236_Sensitivity/validate_results.py",
+    "236_method_code/analysis/final_validation.json": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/final_validation.json",
+    "236_method_code/analysis/Fire_1_PM25_method_236_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Method_236/F1_2023-06-06_to_2023-06-09_NYC_PM25_method_236_vs_EPA.csv",
+    "236_method_code/analysis/Fire_2_PM25_method_236_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Method_236/F2_2023-06-28_to_2023-06-30_NYC_PM25_method_236_vs_EPA.csv",
+    "236_method_code/analysis/Holder_2020_published_coefficients.csv": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/Holder_2020_published_coefficients.csv",
+    "236_method_code/analysis/method_236_vs_736_comparison.csv": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/method_236_vs_736_comparison.csv",
+    "236_method_code/analysis/provenance_and_results.json": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/provenance_and_results.json",
+    "236_method_code/analysis/report_preview.png": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Figures/Method_236_report_preview.png",
+    "236_method_code/analysis/wildfire_error_metrics.csv": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/wildfire_error_metrics.csv",
+    "236_method_code/reference_data/Fire_1_PM25_88101_Queens_POC4_method236.csv": "02_Prepared_Datasets/Queens_College/PM25_Original_236/Wildfire_2023/Fire_1_PM25_88101_Queens_POC4_method236.csv",
+    "236_method_code/reference_data/Fire_2_PM25_88101_Queens_POC4_method236.csv": "02_Prepared_Datasets/Queens_College/PM25_Original_236/Wildfire_2023/Fire_2_PM25_88101_Queens_POC4_method236.csv",
+    "BAM Measurements/build_dataset.py": "04_Code/1_Data_Preparation/Elizabeth_BAM/build_dataset.py",
+    "BAM Measurements/extract_epa_station.py": "04_Code/1_Data_Preparation/Elizabeth_BAM/extract_epa_station.py",
+    "BAM Measurements/PM25_88101_Elizabeth_Lab_method183_2023-05-02_to_2024-08-31.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-02_to_2024-08-31_UTC.csv",
+    "BAM Measurements/PM25_Elizabeth_Lab_method183_GMT_measurements.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_GMT_observed_readings.csv",
+    "BAM Measurements/README.md": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/README.md",
+    "BAM Measurements/validate_dataset.py": "04_Code/1_Data_Preparation/Elizabeth_BAM/validate_dataset.py",
+    "BAM Measurements/Comparison_Analysis/F1_hourly_comparison.csv": "06_Archive/Prepared_Datasets/Matched_Wildfire_Hours/F1_2023-06-06_to_2023-06-09_NYC_hourly_predictions_and_references.csv",
+    "BAM Measurements/Comparison_Analysis/F1_reference_timeseries.png": "06_Archive/Results/Reference_Comparison/Figures/F1_reference_timeseries.png",
+    "BAM Measurements/Comparison_Analysis/F2_hourly_comparison.csv": "06_Archive/Prepared_Datasets/Matched_Wildfire_Hours/F2_2023-06-28_to_2023-06-30_NYC_hourly_predictions_and_references.csv",
+    "BAM Measurements/Comparison_Analysis/F2_reference_timeseries.png": "06_Archive/Results/Reference_Comparison/Figures/F2_reference_timeseries.png",
+    "BAM Measurements/Comparison_Analysis/Holder_ambient_Barkjohn_vs_BAM_one_page.pdf": "03_Results/Wildfire_2023/Elizabeth_183_Cross_Site/Reports/Holder_ambient_Barkjohn_vs_BAM_one_page.pdf",
+    "BAM Measurements/Comparison_Analysis/Holder_smoke_Barkjohn_vs_BAM_one_page.pdf": "03_Results/Wildfire_2023/Elizabeth_183_Cross_Site/Reports/Holder_smoke_Barkjohn_vs_BAM_one_page.pdf",
+    "BAM Measurements/Comparison_Analysis/method_comparison_metrics.csv": "06_Archive/Results/Reference_Comparison/Metrics/method_comparison_metrics.csv",
+    "BAM Measurements/Comparison_Analysis/README.md": "06_Archive/Results/Reference_Comparison/README.md",
+    "BAM Measurements/Comparison_Analysis/reference_agreement.csv": "06_Archive/Results/Reference_Comparison/Metrics/reference_agreement.csv",
+    "BAM Measurements/Comparison_Analysis/run_comparison.py": "06_Archive/Code/Correction_Comparisons/Queens_Elizabeth_Comparison/run_comparison.py",
+    "BAM Measurements/Comparison_Analysis/validation_and_provenance.json": "06_Archive/Results/Reference_Comparison/Metrics/validation_and_provenance.json",
+    "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/AQA2020_sensor_joined_Elizabeth_BAM_GMT.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Elizabeth_BAM/F1_2023-06-06_to_2023-06-09_NYC_AQA2020_joined_BAM.csv",
+    "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/PM25_Elizabeth_Lab_method183.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC/PM25_Elizabeth_Lab_method183.csv",
+    "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/README.md": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC/README.md",
+    "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/AQA2020_sensor_joined_Elizabeth_BAM_GMT.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Elizabeth_BAM/F2_2023-06-28_to_2023-06-30_NYC_AQA2020_joined_BAM.csv",
+    "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/PM25_Elizabeth_Lab_method183.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC/PM25_Elizabeth_Lab_method183.csv",
+    "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/README.md": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC/README.md",
+    "BAM Measurements/Hojeily_raw_period/PM25_Elizabeth_BAM_aligned_to_Hojeily_hours.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_aligned_hourly_grid_2023-05-01_to_2024-09-01_UTC.csv",
+    "BAM Measurements/Hojeily_raw_period/PM25_Elizabeth_Lab_method183_Hojeily_raw_period.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-01_to_2024-09-01_UTC.csv",
+    "BAM Measurements/metadata/extraction_audit.json": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/extraction_audit.json",
+    "BAM Measurements/metadata/final_validation.json": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/final_validation.json",
+    "BAM Measurements/metadata/monthly_data_availability.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/monthly_data_availability.csv",
+    "BAM Measurements/metadata/observed_instruments_2023_2024.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/observed_instruments_2023_2024.csv",
+    "BAM Measurements/metadata/provenance_and_validation.json": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/provenance_and_validation.json",
+    "BAM Measurements/metadata/station_monitor_descriptions.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/station_monitor_descriptions.csv",
+    "BAM Measurements/metadata/wildfire_missing_BAM_hours.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/wildfire_missing_BAM_hours.csv",
+    "BAM Measurements/sources/Elizabeth_Lab_all_hourly_methods_2023_2024.csv": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/Elizabeth_Lab_all_hourly_methods_2023_2024.csv",
+    "BAM Measurements/sources/instrument_documentation.md": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/instrument_documentation.md",
+    "Hojeily calibration/apply_hojeily.py": "04_Code/2_Published_Corrections/Hojeily_Hybrid/apply_hojeily.py",
+    "Hojeily calibration/Hojeily_calibration_wildfire_one_page.pdf": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/Hojeily_calibration_wildfire_one_page.pdf",
+    "Hojeily calibration/make_one_page_report.py": "06_Archive/Code/Hojeily_Hybrid/make_one_page_report.py",
+    "Hojeily calibration/analysis/archived_calibration_reproduction_checks.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/archived_calibration_reproduction_checks.csv",
+    "Hojeily calibration/analysis/final_validation.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/final_validation.json",
+    "Hojeily calibration/analysis/Fire_1_NO2_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_NO2_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/Fire_1_O3_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_O3_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/Fire_1_PM25_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_PM25_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/Fire_2_NO2_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_NO2_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/Fire_2_O3_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_O3_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/Fire_2_PM25_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_PM25_calibrated_vs_EPA.csv",
+    "Hojeily calibration/analysis/PM25_original_reference_sensitivity.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_original_reference_sensitivity.csv",
+    "Hojeily calibration/analysis/PM25_uncalibrated_baseline.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_uncalibrated_baseline.csv",
+    "Hojeily calibration/analysis/provenance_and_results.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/provenance_and_results.json",
+    "Hojeily calibration/analysis/report_preview.png": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Hojeily_Hybrid_report_preview.png",
+    "Hojeily calibration/analysis/wildfire_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/wildfire_error_metrics.csv",
+    "Hojeily calibration/sources/NO2_NCM_MLR.txt": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_MLR.txt",
+    "Hojeily calibration/sources/NO2_NCM_RF.joblib": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_RF.joblib",
+    "Hojeily calibration/sources/O3NO2_NCM_MLR.txt": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3NO2_NCM_MLR.txt",
+    "Hojeily calibration/sources/O3_NCM_MLR.txt": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_MLR.txt",
+    "Hojeily calibration/sources/O3_NCM_RF.joblib": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_RF.joblib",
+    "Hojeily calibration/sources/pm25_NCM_MLR.txt": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_MLR.txt",
+    "Hojeily calibration/sources/pm25_NCM_RF.joblib": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_RF.joblib",
+    "Hojeily calibration/sources/requirements.txt": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/requirements.txt",
+    "Hojeily calibration/sources/supporting_functions.py": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/supporting_functions.py",
+    "Hojeily normal data reference/analyze_normal_data.py": "06_Archive/Code/Correction_Comparisons/Normal_Conditions/analyze_normal_data.py",
+    "Hojeily normal data reference/Hojeily_normal_data_reference_one_page.pdf": "06_Archive/Results/Normal_Conditions/Reports/Hojeily_normal_data_reference_one_page.pdf",
+    "Hojeily normal data reference/make_one_page_report.py": "06_Archive/Code/Correction_Comparisons/Normal_Conditions/make_one_page_report.py",
+    "Hojeily normal data reference/analysis/final_validation.json": "06_Archive/Results/Normal_Conditions/Metrics/Hojeily_Hybrid/final_validation.json",
+    "Hojeily normal data reference/analysis/NO2_normal_train_test_vs_EPA.csv": "02_Prepared_Datasets/Queens_College/Normal_Conditions/NO2_normal_train_test_vs_EPA.csv",
+    "Hojeily normal data reference/analysis/normal_data_availability.csv": "06_Archive/Results/Normal_Conditions/Metrics/Hojeily_Hybrid/normal_data_availability.csv",
+    "Hojeily normal data reference/analysis/normal_error_metrics.csv": "06_Archive/Results/Normal_Conditions/Metrics/Hojeily_Hybrid/normal_error_metrics.csv",
+    "Hojeily normal data reference/analysis/normal_hour_selection.csv": "02_Prepared_Datasets/Queens_College/Normal_Conditions/normal_hour_selection.csv",
+    "Hojeily normal data reference/analysis/O3_normal_train_test_vs_EPA.csv": "02_Prepared_Datasets/Queens_College/Normal_Conditions/O3_normal_train_test_vs_EPA.csv",
+    "Hojeily normal data reference/analysis/PM25_normal_train_test_vs_EPA.csv": "02_Prepared_Datasets/Queens_College/Normal_Conditions/PM25_normal_train_test_vs_EPA.csv",
+    "Hojeily normal data reference/analysis/provenance_and_results.json": "06_Archive/Results/Normal_Conditions/Metrics/Hojeily_Hybrid/provenance_and_results.json",
+    "Hojeily normal data reference/analysis/report_preview.png": "06_Archive/Results/Normal_Conditions/Figures/Hojeily_Hybrid_report_preview.png",
+    "Hojeily_Data/aqa2020_keystone_data.csv": "01_Source_Data/Hojeily_Original_Files/aqa2020_keystone_data.csv",
+    "Hojeily_Data/keystone_package_raw.csv": "01_Source_Data/Hojeily_Original_Files/keystone_package_raw.csv",
+    "Hojeily_Data/keystone_wildfire2023_dataset.csv": "01_Source_Data/Hojeily_Original_Files/keystone_wildfire2023_dataset.csv",
+    "Hojeily_Data/queens_college_frm_data_only.txt": "01_Source_Data/Hojeily_Original_Files/queens_college_frm_data_only.txt",
+    "PurpleAir atmospheric calibration/analyze_ambient_calibrations.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/analyze_ambient_calibrations.py",
+    "PurpleAir atmospheric calibration/analyze_barkjohn.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/analyze_barkjohn.py",
+    "PurpleAir atmospheric calibration/analyze_purpleair.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/analyze_purpleair.py",
+    "PurpleAir atmospheric calibration/make_ambient_one_page_report.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/make_ambient_one_page_report.py",
+    "PurpleAir atmospheric calibration/make_barkjohn_reports.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/make_barkjohn_reports.py",
+    "PurpleAir atmospheric calibration/make_one_page_report.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/make_one_page_report.py",
+    "PurpleAir atmospheric calibration/PurpleAir_ambient_calibrations_F1_F2_one_page.pdf": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_ambient_calibrations_F1_F2_one_page.pdf",
+    "PurpleAir atmospheric calibration/PurpleAir_ambient_calibrations_F1_F2_with_Barkjohn_one_page.pdf": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_ambient_calibrations_F1_F2_with_Barkjohn_one_page.pdf",
+    "PurpleAir atmospheric calibration/PurpleAir_atmospheric_wildfire_one_page.pdf": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_atmospheric_wildfire_one_page.pdf",
+    "PurpleAir atmospheric calibration/PurpleAir_atmospheric_wildfire_with_Barkjohn_one_page.pdf": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_atmospheric_wildfire_with_Barkjohn_one_page.pdf",
+    "PurpleAir atmospheric calibration/README.md": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/README.md",
+    "PurpleAir atmospheric calibration/validate_ambient_calibrations.py": "06_Archive/Code/Published_Corrections/validate_ambient_calibrations.py",
+    "PurpleAir atmospheric calibration/validate_barkjohn.py": "06_Archive/Code/Published_Corrections/validate_barkjohn.py",
+    "PurpleAir atmospheric calibration/validate_results.py": "04_Code/2_Published_Corrections/Holder_and_Barkjohn/validate_results.py",
+    "PurpleAir atmospheric calibration/ambient_analysis/ambient_vs_smoke_error_comparison.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/ambient_vs_smoke_error_comparison.csv",
+    "PurpleAir atmospheric calibration/ambient_analysis/final_validation.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/final_validation.json",
+    "PurpleAir atmospheric calibration/ambient_analysis/Fire_1_PM25_ambient_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Holder_Ambient_Applied_to_Wildfire/F1_2023-06-06_to_2023-06-09_NYC_PM25_ambient_calibrated_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/ambient_analysis/Fire_2_PM25_ambient_calibrated_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Holder_Ambient_Applied_to_Wildfire/F2_2023-06-28_to_2023-06-30_NYC_PM25_ambient_calibrated_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/ambient_analysis/Holder_2020_ambient_coefficients.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/Holder_2020_ambient_coefficients.csv",
+    "PurpleAir atmospheric calibration/ambient_analysis/original_EPA_reference_sensitivity.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/original_EPA_reference_sensitivity.csv",
+    "PurpleAir atmospheric calibration/ambient_analysis/provenance_and_results.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/provenance_and_results.json",
+    "PurpleAir atmospheric calibration/ambient_analysis/README.md": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/README.md",
+    "PurpleAir atmospheric calibration/ambient_analysis/report_preview.png": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Holder_Ambient_Applied_to_Wildfire_report_preview.png",
+    "PurpleAir atmospheric calibration/ambient_analysis/wildfire_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/wildfire_error_metrics.csv",
+    "PurpleAir atmospheric calibration/analysis/final_validation.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/final_validation.json",
+    "PurpleAir atmospheric calibration/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Holder_Smoke/F1_2023-06-06_to_2023-06-09_NYC_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Holder_Smoke/F2_2023-06-28_to_2023-06-30_NYC_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/analysis/Holder_2020_published_coefficients.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/Holder_2020_published_coefficients.csv",
+    "PurpleAir atmospheric calibration/analysis/original_EPA_reference_sensitivity.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/original_EPA_reference_sensitivity.csv",
+    "PurpleAir atmospheric calibration/analysis/provenance_and_results.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/provenance_and_results.json",
+    "PurpleAir atmospheric calibration/analysis/report_preview.png": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Holder_Smoke_report_preview.png",
+    "PurpleAir atmospheric calibration/analysis/wildfire_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/wildfire_error_metrics.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/ambient_report_preview.png": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Barkjohn_Comparison_ambient_report_preview.png",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/ambient_with_barkjohn_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/ambient_with_barkjohn_error_metrics.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/barkjohn_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/barkjohn_error_metrics.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/Barkjohn_published_equations.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/Barkjohn_published_equations.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/final_validation.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/final_validation.json",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/Fire_1_PM25_Barkjohn_and_Holder_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Barkjohn_Comparison/F1_2023-06-06_to_2023-06-09_NYC_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/Fire_2_PM25_Barkjohn_and_Holder_vs_EPA.csv": "02_Prepared_Datasets/NYC_Wildfire_Hours/Per_Correction/Barkjohn_Comparison/F2_2023-06-28_to_2023-06-30_NYC_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/provenance_and_results.json": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/provenance_and_results.json",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/README.md": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/README.md",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/smoke_report_preview.png": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Barkjohn_Comparison_smoke_report_preview.png",
+    "PurpleAir atmospheric calibration/barkjohn_analysis/smoke_with_barkjohn_error_metrics.csv": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/smoke_with_barkjohn_error_metrics.csv",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analyze_purpleair.py": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analyze_purpleair.py",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/make_one_page_report.py": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/make_one_page_report.py",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/PurpleAir_atmospheric_wildfire_one_page.pdf": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/final_validation.json": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/final_validation.json",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/original_EPA_reference_sensitivity.csv": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/original_EPA_reference_sensitivity.csv",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/provenance_and_results.json": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/provenance_and_results.json",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/report_preview.png": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/report_preview.png",
+    "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/wildfire_error_metrics.csv": "06_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/wildfire_error_metrics.csv",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analyze_purpleair.py": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analyze_purpleair.py",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/make_one_page_report.py": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/make_one_page_report.py",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/PurpleAir_atmospheric_wildfire_one_page.pdf": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/README.md": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/README.md",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/validate_results.py": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/validate_results.py",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/final_validation.json": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/final_validation.json",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Holder_2020_published_coefficients.csv": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Holder_2020_published_coefficients.csv",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/original_EPA_reference_sensitivity.csv": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/original_EPA_reference_sensitivity.csv",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/provenance_and_results.json": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/provenance_and_results.json",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/report_preview.png": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/report_preview.png",
+    "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/wildfire_error_metrics.csv": "06_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/wildfire_error_metrics.csv",
+    "PurpleAir atmospheric calibration/sources/Holder_2020_supplement.pdf": "01_Source_Data/Published_Papers_and_Models/Holder/Holder_2020_supplement.pdf",
+    "PurpleAir atmospheric calibration/sources/Holder_2020_Table_S3.png": "01_Source_Data/Published_Papers_and_Models/Holder/Holder_2020_Table_S3.png",
+    "PurpleAir atmospheric calibration/sources/Barkjohn/Barkjohn_2021_US_wide.pdf": "01_Source_Data/Published_Papers_and_Models/Barkjohn/Barkjohn_2021_US_wide.pdf",
+    "PurpleAir atmospheric calibration/sources/Barkjohn/Barkjohn_2022_extreme_smoke.pdf": "01_Source_Data/Published_Papers_and_Models/Barkjohn/Barkjohn_2022_extreme_smoke.pdf",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/aqs_monitors.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/aqs_monitors.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2023.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2023.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2023.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2023.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2024.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2024.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2024.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2024.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2023.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2023.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2023.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2023.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2024.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2024.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2024.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2024.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2023.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2023.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2024.zip": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2024.zip.headers.txt": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/aqs_qualifiers.csv": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/aqs_qualifiers.csv",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/ea5c00205_si_001.pdf": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/ea5c00205_si_001.pdf",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/ea5c00205_si_001.pdf.headers.txt": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/ea5c00205_si_001.pdf.headers.txt",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/EPA_PM25_advisory.pdf": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/EPA_PM25_advisory.pdf",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/figshare_article_30951270.json": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/figshare_article_30951270.json",
+    "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/figshare_record.json": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/figshare_record.json",
+    "Reference_Station_Readings_Queens/build_dataset.py": "04_Code/1_Data_Preparation/Queens_Reference/build_dataset.py",
+    "Reference_Station_Readings_Queens/build_wildfire_windows.py": "04_Code/1_Data_Preparation/Queens_Reference/build_wildfire_windows.py",
+    "Reference_Station_Readings_Queens/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv",
+    "Reference_Station_Readings_Queens/O3_44201_Queens_2023-05-02_to_2024-08-31.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/O3_44201_Queens_2023-05-02_to_2024-08-31.csv",
+    "Reference_Station_Readings_Queens/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/PM25_88101_Queens_all_POCs_2023-05-02_to_2024-08-31.csv",
+    "Reference_Station_Readings_Queens/README.md": "02_Prepared_Datasets/Queens_College/README.md",
+    "Reference_Station_Readings_Queens/EPA_preferred/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+    "Reference_Station_Readings_Queens/EPA_preferred/June_2023/PM25_88101_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/June_2023/PM25_88101_Queens_2023-06.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/NO2_42602_Queens.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/NO2_42602_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/O3_44201_Queens.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/O3_44201_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/README.md": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/README.md",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/all_POCs/PM25_88101_Queens.csv": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/metadata/availability_summary.csv": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata/availability_summary.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/metadata/provenance_and_validation.json": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata/provenance_and_validation.json",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/README.md": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/README.md",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/all_POCs/PM25_88101_Queens.csv": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata/availability_summary.csv": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata/availability_summary.csv",
+    "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata/provenance_and_validation.json": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata/provenance_and_validation.json",
+    "Reference_Station_Readings_Queens/June_2023 (EPA)/NO2_42602_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/NO2_42602_Queens_2023-06.csv",
+    "Reference_Station_Readings_Queens/June_2023 (EPA)/O3_44201_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/O3_44201_Queens_2023-06.csv",
+    "Reference_Station_Readings_Queens/June_2023 (EPA)/PM25_88101_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/June_2023/PM25_88101_Queens_all_POCs_2023-06.csv",
+    "Reference_Station_Readings_Queens/metadata/instrument_poc_summary.csv": "02_Prepared_Datasets/Queens_College/Metadata/instrument_poc_summary.csv",
+    "Reference_Station_Readings_Queens/metadata/monthly_row_counts.csv": "02_Prepared_Datasets/Queens_College/Metadata/monthly_row_counts.csv",
+    "Reference_Station_Readings_Queens/metadata/observed_qualifier_definitions.csv": "02_Prepared_Datasets/Queens_College/Metadata/observed_qualifier_definitions.csv",
+    "Reference_Station_Readings_Queens/metadata/provenance_and_validation.json": "02_Prepared_Datasets/Queens_College/Metadata/provenance_and_validation.json",
+    "Reference_Station_Readings_Queens/metadata/station_monitor_descriptions.csv": "02_Prepared_Datasets/Queens_College/Metadata/station_monitor_descriptions.csv",
+    "Reference_Station_Readings_Queens/metadata/study_instrument_check.md": "02_Prepared_Datasets/Queens_College/Metadata/study_instrument_check.md",
+    "Reference_Station_Readings_Queens/June_2023/NO2_42602_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/NO2_42602_Queens_2023-06.csv",
+    "Reference_Station_Readings_Queens/June_2023/O3_44201_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/O3_44201_Queens_2023-06.csv",
+    "Reference_Station_Readings_Queens/June_2023/PM25_88101_Queens_2023-06.csv": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/June_2023/PM25_88101_Queens_all_POCs_2023-06.csv"
+  },
+  "inventory": [
+    {
+      "old": "236_method_code/analyze_method_236.py",
+      "new": "04_Code/Correction_Comparisons/Queens_236_Sensitivity/analyze_method_236.py",
+      "sha256_before": "65095d31b9df503be1c7ec4251de27d16ba1c1aee49d32e43aa83f620705f958",
+      "bytes_before": 10966
+    },
+    {
+      "old": "236_method_code/make_one_page_report.py",
+      "new": "04_Code/Correction_Comparisons/Queens_236_Sensitivity/make_one_page_report.py",
+      "sha256_before": "fab230780caf6822e476b0bbeafd7ee6ff78539dc26d948c20f1accaa2ab6dc9",
+      "bytes_before": 6716
+    },
+    {
+      "old": "236_method_code/PurpleAir_atmospheric_wildfire_method_236_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Reports/PurpleAir_atmospheric_wildfire_method_236_one_page.pdf",
+      "sha256_before": "6266825b4f2657f208d4ccc11c6044f6ec1026e2a368902ec46de34263eaa333",
+      "bytes_before": 61703
+    },
+    {
+      "old": "236_method_code/README.md",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/README.md",
+      "sha256_before": "4fc6359bac77b711d282f01ef77110c9a3008a48b6916fa3367b2e9f79f6c5f1",
+      "bytes_before": 2942
+    },
+    {
+      "old": "236_method_code/validate_results.py",
+      "new": "04_Code/Correction_Comparisons/Queens_236_Sensitivity/validate_results.py",
+      "sha256_before": "bd810bd56a3023ab88848f29821d3c7b6fa46bfa9c129e97b1f1045d79c4283f",
+      "bytes_before": 9503
+    },
+    {
+      "old": "236_method_code/analysis/final_validation.json",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/final_validation.json",
+      "sha256_before": "f2e0a4199b175f8fbb5044a0c93096f73a0a6b99b5feab53f7d15211743ebbd3",
+      "bytes_before": 1137
+    },
+    {
+      "old": "236_method_code/analysis/Fire_1_PM25_method_236_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Method_236/F1_2023-06-06_to_2023-06-09_NYC_PM25_method_236_vs_EPA.csv",
+      "sha256_before": "ffbbf9c5530cf237a22892ec59f13693891d7d57aaaa1fbe48391fab3d6a49d3",
+      "bytes_before": 89551
+    },
+    {
+      "old": "236_method_code/analysis/Fire_2_PM25_method_236_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Method_236/F2_2023-06-28_to_2023-06-30_NYC_PM25_method_236_vs_EPA.csv",
+      "sha256_before": "c5c40d550025e6a5163841b7c56f733461aefb6072ab4b12e7349c679984f666",
+      "bytes_before": 66551
+    },
+    {
+      "old": "236_method_code/analysis/Holder_2020_published_coefficients.csv",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/Holder_2020_published_coefficients.csv",
+      "sha256_before": "0798513270a0eb82b8ffbd492689c7c33f3fac1410076264adbb9bf0c7ffb5b3",
+      "bytes_before": 1593
+    },
+    {
+      "old": "236_method_code/analysis/method_236_vs_736_comparison.csv",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/method_236_vs_736_comparison.csv",
+      "sha256_before": "af87f4ff5600407f86c78d06a2964368406ebcd6787b331bee8d287aef7e9f54",
+      "bytes_before": 12324
+    },
+    {
+      "old": "236_method_code/analysis/provenance_and_results.json",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/provenance_and_results.json",
+      "sha256_before": "af801c17ba5e9acb64a929a8be25ea069ed8fe575342a12ca3b6e3f518afeff5",
+      "bytes_before": 67349
+    },
+    {
+      "old": "236_method_code/analysis/report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Figures/Method_236_report_preview.png",
+      "sha256_before": "f48b9b5daf58f2c885ab2ec3ba7196672c154330633c2f12169f4d1c7c45f6ce",
+      "bytes_before": 215739
+    },
+    {
+      "old": "236_method_code/analysis/wildfire_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_236_Sensitivity/Metrics/wildfire_error_metrics.csv",
+      "sha256_before": "313bccba26e92e6c6bffbae27cff7176af95566f39ffddf6c9a33ad7e83c5c7d",
+      "bytes_before": 9538
+    },
+    {
+      "old": "236_method_code/reference_data/Fire_1_PM25_88101_Queens_POC4_method236.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Original_236/Wildfire_2023/Fire_1_PM25_88101_Queens_POC4_method236.csv",
+      "sha256_before": "f6eb842c2607b4038d16e7bd36afc6dfd15613360e77655a705f6a7bbcadee35",
+      "bytes_before": 34179
+    },
+    {
+      "old": "236_method_code/reference_data/Fire_2_PM25_88101_Queens_POC4_method236.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Original_236/Wildfire_2023/Fire_2_PM25_88101_Queens_POC4_method236.csv",
+      "sha256_before": "b73683478ee9f47617a697ceffe7c1fab75c5c7b23b37e724b81ec338050b244",
+      "bytes_before": 25701
+    },
+    {
+      "old": "BAM Measurements/build_dataset.py",
+      "new": "04_Code/Data_Preparation/Elizabeth_BAM/build_dataset.py",
+      "sha256_before": "b678357f45c074d0e2894af1f15534df22757a78e6eacd04ddabfe6344ed96a0",
+      "bytes_before": 15111
+    },
+    {
+      "old": "BAM Measurements/extract_epa_station.py",
+      "new": "04_Code/Data_Preparation/Elizabeth_BAM/extract_epa_station.py",
+      "sha256_before": "5c773d7dc4d950203768ec8480276f62b9e35f31a3943c5e4190506468fb1442",
+      "bytes_before": 5189
+    },
+    {
+      "old": "BAM Measurements/PM25_88101_Elizabeth_Lab_method183_2023-05-02_to_2024-08-31.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-02_to_2024-08-31_UTC.csv",
+      "sha256_before": "97e833a55f0252a145cfb91192656139b51b583d320f5299ac45d9beecc25321",
+      "bytes_before": 3691384
+    },
+    {
+      "old": "BAM Measurements/PM25_Elizabeth_Lab_method183_GMT_measurements.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_GMT_observed_readings.csv",
+      "sha256_before": "0aff422c11bc0e5dd0eed929b91ccc951f99dcacb02d7ed9cb630fa82d9b422f",
+      "bytes_before": 265513
+    },
+    {
+      "old": "BAM Measurements/README.md",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/README.md",
+      "sha256_before": "bfcc1850f51e3661a3130cb2ac6929d020799dbbbb8f5213fb292f8dc7fe29af",
+      "bytes_before": 6278
+    },
+    {
+      "old": "BAM Measurements/validate_dataset.py",
+      "new": "04_Code/Data_Preparation/Elizabeth_BAM/validate_dataset.py",
+      "sha256_before": "8d3d7b55edc21f848ef44c714762577b05954e8259c9a067ae6254ad6db1e7ed",
+      "bytes_before": 8429
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/F1_hourly_comparison.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/F1_2023-06-06_to_2023-06-09_NYC_hourly_predictions_and_references.csv",
+      "sha256_before": "841e851337b582810697964c7bb1433f944960fa872108ff7ed3687bed8f3dbf",
+      "bytes_before": 103074
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/F1_reference_timeseries.png",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/Figures/F1_reference_timeseries.png",
+      "sha256_before": "d729ee8a9d5ca87b1a16cdbbe656b2af7d4aba2d6bcf43c8209682cb7cc04bad",
+      "bytes_before": 352284
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/F2_hourly_comparison.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/F2_2023-06-28_to_2023-06-30_NYC_hourly_predictions_and_references.csv",
+      "sha256_before": "01cb10e1a897bf1a9d138685771901476b567b2a05a79dd8c44dc02041c3a9cd",
+      "bytes_before": 77500
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/F2_reference_timeseries.png",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/Figures/F2_reference_timeseries.png",
+      "sha256_before": "4bb2a23c3b622a2afdbfd7af29865afb08b999548b400f99718baac09b286c07",
+      "bytes_before": 386507
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/Holder_ambient_Barkjohn_vs_BAM_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Elizabeth_183_Cross_Site/Reports/Holder_ambient_Barkjohn_vs_BAM_one_page.pdf",
+      "sha256_before": "e6e768fae76afc03cc7492c66c76bcd41d8e091b355c9dd21e27cebf3b80d3af",
+      "bytes_before": 70181
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/Holder_smoke_Barkjohn_vs_BAM_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Elizabeth_183_Cross_Site/Reports/Holder_smoke_Barkjohn_vs_BAM_one_page.pdf",
+      "sha256_before": "233f894283396c00b6102a234996bb7f32917a810aee5a24f4284b1b0e007498",
+      "bytes_before": 70181
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/method_comparison_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/Metrics/method_comparison_metrics.csv",
+      "sha256_before": "c60d1cdf0f8c9e49fe639566708ea64b6d78dfad5cfa4cfaac7be5ec84512586",
+      "bytes_before": 63151
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/README.md",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/README.md",
+      "sha256_before": "b52f63cf0a563f55662187bd6fe8c68a6b0fe1927c2564a24688fb31a0b19564",
+      "bytes_before": 5737
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/reference_agreement.csv",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/Metrics/reference_agreement.csv",
+      "sha256_before": "d4e01a691bbeeca177b8799bd4ff276d6f3cb725875e1a290e1ecb36862624ee",
+      "bytes_before": 3159
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/run_comparison.py",
+      "new": "04_Code/Correction_Comparisons/Queens_Elizabeth_Comparison/run_comparison.py",
+      "sha256_before": "a12957bcbb7e9ed33eb80d3a5a3c4d32b7596f00b39368b6b637781e85e6b00a",
+      "bytes_before": 39339
+    },
+    {
+      "old": "BAM Measurements/Comparison_Analysis/validation_and_provenance.json",
+      "new": "03_Results/Wildfire_2023/Reference_Comparison/Metrics/validation_and_provenance.json",
+      "sha256_before": "734f44aed3d112874dcc85ddb53609a396f43243c6631a3e057549117d0156d0",
+      "bytes_before": 34041
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/AQA2020_sensor_joined_Elizabeth_BAM_GMT.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Elizabeth_BAM/F1_2023-06-06_to_2023-06-09_NYC_AQA2020_joined_BAM.csv",
+      "sha256_before": "7960b10b3564a560c8449ae66c8597c49a9ae8b10dd3cf870a4557e810152bed",
+      "bytes_before": 81886
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "sha256_before": "7ffd3e517f2825b5c894ddf33e4768790e038106667df37273e8a020a52c011b",
+      "bytes_before": 38268
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/README.md",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC/README.md",
+      "sha256_before": "f40df3220371ecf2cef545a629f210f79a3833c62e631d48c90e34a3d04b9a08",
+      "bytes_before": 1133
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/AQA2020_sensor_joined_Elizabeth_BAM_GMT.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Elizabeth_BAM/F2_2023-06-28_to_2023-06-30_NYC_AQA2020_joined_BAM.csv",
+      "sha256_before": "1bcc3299aa75aa1d748e59341d8fdd2441f0a7d789102b4e00f7692cdf956dda",
+      "bytes_before": 61526
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "sha256_before": "1e67ede69a1cec9e031e5ba521b20358f1f91374104cf5dac5e1f09bfe7c232f",
+      "bytes_before": 28746
+    },
+    {
+      "old": "BAM Measurements/EPA_BAM_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/README.md",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC/README.md",
+      "sha256_before": "7c6adeca92af461f49bc9e7876777fcf2ef8d34a1e1747598ccb9418ab2c5293",
+      "bytes_before": 1210
+    },
+    {
+      "old": "BAM Measurements/Hojeily_raw_period/PM25_Elizabeth_BAM_aligned_to_Hojeily_hours.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_aligned_hourly_grid_2023-05-01_to_2024-09-01_UTC.csv",
+      "sha256_before": "4c03097e13ee49c4fcfa90e35ef0f95623c2c132a44a23d6e1615a069e524a43",
+      "bytes_before": 2888986
+    },
+    {
+      "old": "BAM Measurements/Hojeily_raw_period/PM25_Elizabeth_Lab_method183_Hojeily_raw_period.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-01_to_2024-09-01_UTC.csv",
+      "sha256_before": "8b2c6140f548d5a2608cb660914733b9c7df0da3b065de83545e1b2b6223c5a6",
+      "bytes_before": 3700778
+    },
+    {
+      "old": "BAM Measurements/metadata/extraction_audit.json",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/extraction_audit.json",
+      "sha256_before": "73e6772270e4cc0491361bf547aaa82fb06f3837814c68b1dbd507f3ca822476",
+      "bytes_before": 2836
+    },
+    {
+      "old": "BAM Measurements/metadata/final_validation.json",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/final_validation.json",
+      "sha256_before": "22648539208fa8d3a53537aa633fa0c90681ef17e7f8cc94ea296fad5cf02f86",
+      "bytes_before": 1293
+    },
+    {
+      "old": "BAM Measurements/metadata/monthly_data_availability.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/monthly_data_availability.csv",
+      "sha256_before": "838144519e2c8bf6eeced0e757408f448ed3b5639739b2a76bac5a06bb5b20a9",
+      "bytes_before": 1398
+    },
+    {
+      "old": "BAM Measurements/metadata/observed_instruments_2023_2024.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/observed_instruments_2023_2024.csv",
+      "sha256_before": "8ed1e723b0ed17fb25a40949a0199876e6d9a092f78f26ec0ecb07bc0fee8a8d",
+      "bytes_before": 674
+    },
+    {
+      "old": "BAM Measurements/metadata/provenance_and_validation.json",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/provenance_and_validation.json",
+      "sha256_before": "cb356054bb88899794c5510ee2263c4604c773d00e03bf15964f6b0b57d18000",
+      "bytes_before": 13420
+    },
+    {
+      "old": "BAM Measurements/metadata/station_monitor_descriptions.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/station_monitor_descriptions.csv",
+      "sha256_before": "39b2ead9606b144efbd8bbb8bb83733de04f1325eb04c43e6d22161db9b207a3",
+      "bytes_before": 2269
+    },
+    {
+      "old": "BAM Measurements/metadata/wildfire_missing_BAM_hours.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/wildfire_missing_BAM_hours.csv",
+      "sha256_before": "789334f8ec154527f7770a225e09292d2f17bf77802fa2cfae8daa4d0753836c",
+      "bytes_before": 49
+    },
+    {
+      "old": "BAM Measurements/sources/Elizabeth_Lab_all_hourly_methods_2023_2024.csv",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/Elizabeth_Lab_all_hourly_methods_2023_2024.csv",
+      "sha256_before": "ec7d0d707cac686baecd23111ba30958571c71d0e87a95586a1b3c8f6a099d6b",
+      "bytes_before": 5190162
+    },
+    {
+      "old": "BAM Measurements/sources/instrument_documentation.md",
+      "new": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/instrument_documentation.md",
+      "sha256_before": "57789a34c6714377be3f388056c119438ce8c136050ab5fe7646d98fcadae36d",
+      "bytes_before": 1265
+    },
+    {
+      "old": "Hojeily calibration/apply_hojeily.py",
+      "new": "04_Code/Correction_Comparisons/Hojeily_Hybrid/apply_hojeily.py",
+      "sha256_before": "0f01c59031ad7b2804d9a3aef5a15dc023bb2880a57ffa9868a7cf51f3732621",
+      "bytes_before": 17560
+    },
+    {
+      "old": "Hojeily calibration/Hojeily_calibration_wildfire_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/Hojeily_calibration_wildfire_one_page.pdf",
+      "sha256_before": "bc668c1efc727cf4643d3a6ed2f8453dc24d0d1eb3d212bda5fa993ce82d1927",
+      "bytes_before": 24178
+    },
+    {
+      "old": "Hojeily calibration/make_one_page_report.py",
+      "new": "04_Code/Correction_Comparisons/Hojeily_Hybrid/make_one_page_report.py",
+      "sha256_before": "2166c80f7346da6a4e317380835d4cedf2f79be55e3dda480da9f99f1d149b1e",
+      "bytes_before": 8269
+    },
+    {
+      "old": "Hojeily calibration/analysis/archived_calibration_reproduction_checks.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/archived_calibration_reproduction_checks.csv",
+      "sha256_before": "0abc23879ebff541c87c7d2ee61479589e5ea71260943f699bf10091a4578a2a",
+      "bytes_before": 895
+    },
+    {
+      "old": "Hojeily calibration/analysis/final_validation.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/final_validation.json",
+      "sha256_before": "f7e405fb8c0d954863893823710f8c879aaaa9e2b7be62d82341f17792b51cf9",
+      "bytes_before": 1295
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_1_NO2_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_NO2_calibrated_vs_EPA.csv",
+      "sha256_before": "4317a4e7156127dd8a6bfd68e6ea3f28e91459acac6ee9cc6145ce3b962b2b7e",
+      "bytes_before": 18690
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_1_O3_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_O3_calibrated_vs_EPA.csv",
+      "sha256_before": "af47bc94dc7bfeccce4bedda0902ff742296f9ecd350e3d2ecd652e66b16b315",
+      "bytes_before": 17260
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_1_PM25_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_PM25_calibrated_vs_EPA.csv",
+      "sha256_before": "fb754e54c9a5169a8ddff29740cede61cbef1f496a45abd129d8f09ac50477ac",
+      "bytes_before": 19352
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_2_NO2_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_NO2_calibrated_vs_EPA.csv",
+      "sha256_before": "0e50382c5e4eb44fcc9ca5aa14a6055fb865a6123a5af4816288c0ce1cf59351",
+      "bytes_before": 14596
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_2_O3_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_O3_calibrated_vs_EPA.csv",
+      "sha256_before": "d4e4695994eb086052224b455a8ea0b382b2f25f69d87d270719275588a2fdf2",
+      "bytes_before": 12929
+    },
+    {
+      "old": "Hojeily calibration/analysis/Fire_2_PM25_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_PM25_calibrated_vs_EPA.csv",
+      "sha256_before": "79b7cc4dc230f1db6b427ccb6f037ef490caad218f9c7590baf51e50cac109bd",
+      "bytes_before": 14941
+    },
+    {
+      "old": "Hojeily calibration/analysis/PM25_original_reference_sensitivity.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_original_reference_sensitivity.csv",
+      "sha256_before": "b9a3bc2bd662ef7baacafecda84a9448aad95561d543d4cc2ae341078a567ead",
+      "bytes_before": 655
+    },
+    {
+      "old": "Hojeily calibration/analysis/PM25_uncalibrated_baseline.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_uncalibrated_baseline.csv",
+      "sha256_before": "e38424518357fa8665ed93b93896cf4013e5bffb23553c5731f918e3a8c00ea3",
+      "bytes_before": 613
+    },
+    {
+      "old": "Hojeily calibration/analysis/provenance_and_results.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/provenance_and_results.json",
+      "sha256_before": "8b46e66d1d4d157d47573cc7da6a3400414171461517dd05339ff7a9be101412",
+      "bytes_before": 22161
+    },
+    {
+      "old": "Hojeily calibration/analysis/report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Hojeily_Hybrid_report_preview.png",
+      "sha256_before": "907396f07b6a34c8655f27e0c12a3fec2fd0037f02235930de9c577e8e2366b4",
+      "bytes_before": 206480
+    },
+    {
+      "old": "Hojeily calibration/analysis/wildfire_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/wildfire_error_metrics.csv",
+      "sha256_before": "77567a6953c6d3f10c2e5f9db063d9e069148fbcabf988bbf42b9bf921310a1f",
+      "bytes_before": 1842
+    },
+    {
+      "old": "Hojeily calibration/sources/NO2_NCM_MLR.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_MLR.txt",
+      "sha256_before": "0ffe08fef71709b6bde0414cbd305472ad0b0586432438628ba9f2d3b198e314",
+      "bytes_before": 195
+    },
+    {
+      "old": "Hojeily calibration/sources/NO2_NCM_RF.joblib",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_RF.joblib",
+      "sha256_before": "71bb1cf309fc2700366845b6996ba5f7a150f3f8312a26f145296cbd1d421493",
+      "bytes_before": 19011202
+    },
+    {
+      "old": "Hojeily calibration/sources/O3NO2_NCM_MLR.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3NO2_NCM_MLR.txt",
+      "sha256_before": "2bb0e675caf9a960cc915ac229d3f0848440a43ffe43c2e91b47356e8b05b368",
+      "bytes_before": 162
+    },
+    {
+      "old": "Hojeily calibration/sources/O3_NCM_MLR.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_MLR.txt",
+      "sha256_before": "6d2c58ac3c5eaf56191fc668f580a9753e70935b09077e6e40277ec1621d1ad9",
+      "bytes_before": 154
+    },
+    {
+      "old": "Hojeily calibration/sources/O3_NCM_RF.joblib",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_RF.joblib",
+      "sha256_before": "9e998e92abd793b90220387f2d26b6808ebcdea4bc6d6814a175f61c4c5e3ddc",
+      "bytes_before": 18095821
+    },
+    {
+      "old": "Hojeily calibration/sources/pm25_NCM_MLR.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_MLR.txt",
+      "sha256_before": "f1cf5e4385b442f96bc1be4d0d2c8bcea1be2950a2802bb45f178dcec3ea5881",
+      "bytes_before": 126
+    },
+    {
+      "old": "Hojeily calibration/sources/pm25_NCM_RF.joblib",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_RF.joblib",
+      "sha256_before": "e6c068a62dd478b9f9b3734bea8c987286564c77999af40220758aeaca7cb2e3",
+      "bytes_before": 19582530
+    },
+    {
+      "old": "Hojeily calibration/sources/requirements.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/requirements.txt",
+      "sha256_before": "7e76744d0721cf984787e742cff46e3bf07db31ac7e45103dcc6f169ba355269",
+      "bytes_before": 75
+    },
+    {
+      "old": "Hojeily calibration/sources/supporting_functions.py",
+      "new": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/supporting_functions.py",
+      "sha256_before": "5a4f225d9192699bb233b7320ac54b294eebf0c35681b320aeb699fa856eca8e",
+      "bytes_before": 12001
+    },
+    {
+      "old": "Hojeily normal data reference/analyze_normal_data.py",
+      "new": "04_Code/Correction_Comparisons/Normal_Conditions/analyze_normal_data.py",
+      "sha256_before": "577ffbffac19c173bb085df6e5dc8ec67493e9ee163366b039141103d959813e",
+      "bytes_before": 12617
+    },
+    {
+      "old": "Hojeily normal data reference/Hojeily_normal_data_reference_one_page.pdf",
+      "new": "03_Results/Normal_Conditions/Reports/Hojeily_normal_data_reference_one_page.pdf",
+      "sha256_before": "b50bfe237fdd3c7b5b589bfcebf0bac56d03d00779755eba8c08fb7fcff9db03",
+      "bytes_before": 28237
+    },
+    {
+      "old": "Hojeily normal data reference/make_one_page_report.py",
+      "new": "04_Code/Correction_Comparisons/Normal_Conditions/make_one_page_report.py",
+      "sha256_before": "e2b525d5384e7500d3747c7ee966c32df9cd80cd7a7d2be5eea2488472f54511",
+      "bytes_before": 8257
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/final_validation.json",
+      "new": "03_Results/Normal_Conditions/Metrics/Hojeily_Hybrid/final_validation.json",
+      "sha256_before": "9a25c4e88ce56a784510fa43a1777f8064d31bb23cb4041771a15a85543de160",
+      "bytes_before": 3497
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/NO2_normal_train_test_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Normal_Conditions/NO2_normal_train_test_vs_EPA.csv",
+      "sha256_before": "65ef785f632d063b833454ea9f4dd64c7879b582c9e88ced4b132ba9f57789df",
+      "bytes_before": 2006246
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/normal_data_availability.csv",
+      "new": "03_Results/Normal_Conditions/Metrics/Hojeily_Hybrid/normal_data_availability.csv",
+      "sha256_before": "31b8c50cc0da2e50018eb9f2bbf3fcfe1b3f685eafe7b003fb5603334225bfc1",
+      "bytes_before": 280
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/normal_error_metrics.csv",
+      "new": "03_Results/Normal_Conditions/Metrics/Hojeily_Hybrid/normal_error_metrics.csv",
+      "sha256_before": "5a4a21ec902db76c78726d05b60549761d0132fa941c6a7dcd5cf9013b330a1f",
+      "bytes_before": 4736
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/normal_hour_selection.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Normal_Conditions/normal_hour_selection.csv",
+      "sha256_before": "15c070885a54d12b5f0cb8eb7d3235bf270f5980cc1e2e0939e5e0e7a2852d49",
+      "bytes_before": 503377
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/O3_normal_train_test_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Normal_Conditions/O3_normal_train_test_vs_EPA.csv",
+      "sha256_before": "e0745484739bc19727fa9c09c4a90b659e4be7263183252d8b0a5ba6e14fcfc6",
+      "bytes_before": 1779417
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/PM25_normal_train_test_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Normal_Conditions/PM25_normal_train_test_vs_EPA.csv",
+      "sha256_before": "4da9e4f56290551211e8b6d5d691a5ba36b1a9a0c2211ac3d1cca7a54d040163",
+      "bytes_before": 2726775
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/provenance_and_results.json",
+      "new": "03_Results/Normal_Conditions/Metrics/Hojeily_Hybrid/provenance_and_results.json",
+      "sha256_before": "9f50a632e2d5840b34235e33cfa7f9fb842ea0867971a47c7cca25a9522ccb68",
+      "bytes_before": 28593
+    },
+    {
+      "old": "Hojeily normal data reference/analysis/report_preview.png",
+      "new": "03_Results/Normal_Conditions/Figures/Hojeily_Hybrid_report_preview.png",
+      "sha256_before": "9ee8442cb252dacbe6bc5443619f638a06e114c2e53e51451f4a38114fa6be55",
+      "bytes_before": 210578
+    },
+    {
+      "old": "Hojeily_Data/aqa2020_keystone_data.csv",
+      "new": "01_Source_Data/Hojeily_Original_Files/aqa2020_keystone_data.csv",
+      "sha256_before": "3597a6133bb2407708617a43058032e744dad90940fab18a1080f0e1f824f86a",
+      "bytes_before": 3225996
+    },
+    {
+      "old": "Hojeily_Data/keystone_package_raw.csv",
+      "new": "01_Source_Data/Hojeily_Original_Files/keystone_package_raw.csv",
+      "sha256_before": "44e21eb1663a88d264cd28c7dd92064e34562c06bb879958aed189430cfa3227",
+      "bytes_before": 5490538
+    },
+    {
+      "old": "Hojeily_Data/keystone_wildfire2023_dataset.csv",
+      "new": "01_Source_Data/Hojeily_Original_Files/keystone_wildfire2023_dataset.csv",
+      "sha256_before": "3c3d1d5d0d5a2d4fff53363bc62418435f2d28593b3863a9d373bd33304b2f63",
+      "bytes_before": 175716
+    },
+    {
+      "old": "Hojeily_Data/queens_college_frm_data_only.txt",
+      "new": "01_Source_Data/Hojeily_Original_Files/queens_college_frm_data_only.txt",
+      "sha256_before": "83ac6c6ae75da30dc1e218b548e8ce81e4e5cb2c5db43d31f3707e5019b7b63e",
+      "bytes_before": 8890
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analyze_ambient_calibrations.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/analyze_ambient_calibrations.py",
+      "sha256_before": "e2edfd5c3ab22d56a0b7955e30457ef70568fb4e8f3bc1f9131264449d800679",
+      "bytes_before": 10856
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analyze_barkjohn.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/analyze_barkjohn.py",
+      "sha256_before": "6d658b27e3dbbe93e8713c053ead23fa78d7fc4b4668dabc0c31b92b25c9e805",
+      "bytes_before": 10971
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analyze_purpleair.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/analyze_purpleair.py",
+      "sha256_before": "95bf1c890adc7c5fe953ddc07b5cfea8e18073e90994f07db774fd3df95cec0e",
+      "bytes_before": 18209
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/make_ambient_one_page_report.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/make_ambient_one_page_report.py",
+      "sha256_before": "01ea1679257eca12c94f1d2b373a9979fbde211690437eaaf43532041d9b966a",
+      "bytes_before": 6761
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/make_barkjohn_reports.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/make_barkjohn_reports.py",
+      "sha256_before": "cfbeea858305bf7585db61f12cd1f24a6c9c4d985b56253be84175bc99b889da",
+      "bytes_before": 7238
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/make_one_page_report.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/make_one_page_report.py",
+      "sha256_before": "ade9fd4df97eaf023cf4a84a0b4d9106c3ac9048c0c029e67c606f47ec967c46",
+      "bytes_before": 6685
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/PurpleAir_ambient_calibrations_F1_F2_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_ambient_calibrations_F1_F2_one_page.pdf",
+      "sha256_before": "9f1392fdf29618bf36fb56aa3eadc24135a8a58f5a46dd46f6209ae387c5d3b9",
+      "bytes_before": 61671
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/PurpleAir_ambient_calibrations_F1_F2_with_Barkjohn_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_ambient_calibrations_F1_F2_with_Barkjohn_one_page.pdf",
+      "sha256_before": "468c272a10a0d255a142c9cd622d9eb55aa6ea24eaf0e0cd755e97a5c2b33300",
+      "bytes_before": 70611
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "sha256_before": "6ab7326b4850dad520eda0e484a80c0c652b23f4294d8df4ef972253cd526778",
+      "bytes_before": 61657
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/PurpleAir_atmospheric_wildfire_with_Barkjohn_one_page.pdf",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Reports/PurpleAir_atmospheric_wildfire_with_Barkjohn_one_page.pdf",
+      "sha256_before": "8693545db008af6174b330d8e43bf777ec15acd1e9267bd0c299e0d71c6c9f6a",
+      "bytes_before": 70642
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/README.md",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/README.md",
+      "sha256_before": "37beae628390009a7d4580dcbcd05068d8614a3550bacfa3d1b37b8f705da4e3",
+      "bytes_before": 3131
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/validate_ambient_calibrations.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/validate_ambient_calibrations.py",
+      "sha256_before": "dfa280181c2a9d5bac919c2607d4ee5927d1d1bdaddad611e021e9add540887f",
+      "bytes_before": 8906
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/validate_barkjohn.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/validate_barkjohn.py",
+      "sha256_before": "fc3a4b481e3e6c1a441741d75a528ff769ef9ffd7faecdb5dc2a1e5ade7943dd",
+      "bytes_before": 9101
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/validate_results.py",
+      "new": "04_Code/Correction_Comparisons/Published_Corrections/validate_results.py",
+      "sha256_before": "76f91f0aa4ff986b81e284dac7f4eb573a24e177d405a62f3fb04d1f6970053d",
+      "bytes_before": 9908
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/ambient_vs_smoke_error_comparison.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/ambient_vs_smoke_error_comparison.csv",
+      "sha256_before": "ee0248ae72055d13af55f8a7c685458e81efc944ea199093a0f44c1a6f40a7a1",
+      "bytes_before": 2868
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/final_validation.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/final_validation.json",
+      "sha256_before": "a98521a64ecca8b5bd81302d631c9da46c69e04e8b4ba0f06ba84a7fba339bef",
+      "bytes_before": 1115
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/Fire_1_PM25_ambient_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Holder_Ambient_Applied_to_Wildfire/F1_2023-06-06_to_2023-06-09_NYC_PM25_ambient_calibrated_vs_EPA.csv",
+      "sha256_before": "060b533c8d9cdbdb42c56c1621e379acf8df1fc5c56576c51c77cce397c5039c",
+      "bytes_before": 65714
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/Fire_2_PM25_ambient_calibrated_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Holder_Ambient_Applied_to_Wildfire/F2_2023-06-28_to_2023-06-30_NYC_PM25_ambient_calibrated_vs_EPA.csv",
+      "sha256_before": "53517175c29a025903c16760de7b8f6c1022e832a530f3f4e81eb82d71c92e7a",
+      "bytes_before": 49440
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/Holder_2020_ambient_coefficients.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/Holder_2020_ambient_coefficients.csv",
+      "sha256_before": "48481bd25628da7aa6ad6e438e98f18288f813e908f14f7e5152822a5bcf0361",
+      "bytes_before": 2468
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/original_EPA_reference_sensitivity.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/original_EPA_reference_sensitivity.csv",
+      "sha256_before": "dddf51364c4de84b865bc5202f84a818c9d5affc66785b67d0f11fd1f114ccc8",
+      "bytes_before": 8529
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/provenance_and_results.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/provenance_and_results.json",
+      "sha256_before": "eb112e635aca9f6011ffca73ba03b25b2ff1694f1c5d2fad0a5779a7b5699aa8",
+      "bytes_before": 59279
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/README.md",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/README.md",
+      "sha256_before": "fbb83a6d3717e207c6377905af9da6e64e5fa5f132cebcef5d5487071d266aa1",
+      "bytes_before": 2137
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Holder_Ambient_Applied_to_Wildfire_report_preview.png",
+      "sha256_before": "02bfb44b2f0e405b3bd3b914042e3b6a659bd1d30333f992e011caa74039c272",
+      "bytes_before": 214352
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/ambient_analysis/wildfire_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Ambient_Applied_to_Wildfire/wildfire_error_metrics.csv",
+      "sha256_before": "3f0d83465645f9e944f8225668aa254ed5d5b7af5bec5ed8bf1a99b1b44c2e27",
+      "bytes_before": 9346
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/final_validation.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/final_validation.json",
+      "sha256_before": "30603b82c690a3c7948614a7d63be01c18ae2b4103be31bab94240d5e788bf50",
+      "bytes_before": 1135
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Holder_Smoke/F1_2023-06-06_to_2023-06-09_NYC_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "d1dd6bf5a1a752d661cc3340ead84ecf93cfe7681cff676fa60a46215cb3fbe0",
+      "bytes_before": 75440
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Holder_Smoke/F2_2023-06-28_to_2023-06-30_NYC_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "605cfa34d93ddd91cb5f20bc9c592c17d5bd1076b285790b58668305c7bd7cc7",
+      "bytes_before": 56743
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/Holder_2020_published_coefficients.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/Holder_2020_published_coefficients.csv",
+      "sha256_before": "0798513270a0eb82b8ffbd492689c7c33f3fac1410076264adbb9bf0c7ffb5b3",
+      "bytes_before": 1593
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/original_EPA_reference_sensitivity.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/original_EPA_reference_sensitivity.csv",
+      "sha256_before": "c9c463ee58b3b7176ad5621590fca99752de1980124b57cbb5f42f6fca86fe51",
+      "bytes_before": 8469
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/provenance_and_results.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/provenance_and_results.json",
+      "sha256_before": "c4c66b2a4b9eb03f6fe8fe1e38b6aa17f238c7bad24ee557ee9f433ff7e0e2a6",
+      "bytes_before": 51035
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Holder_Smoke_report_preview.png",
+      "sha256_before": "76da8553ab8a5045c1280eeb4dd22b1af1834c1c097c792a6cf2229036180eed",
+      "bytes_before": 212519
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/analysis/wildfire_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Holder_Smoke/wildfire_error_metrics.csv",
+      "sha256_before": "8fb6166aab0d2c50f1fc21391a215b82552f67e0d0c09ddcf18447cbad6b9aa9",
+      "bytes_before": 9279
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/ambient_report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Barkjohn_Comparison_ambient_report_preview.png",
+      "sha256_before": "876c1e7b0992bda23d4e763619f71cd1a1b4e3c0527165983e9fd908f961aad0",
+      "bytes_before": 224503
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/ambient_with_barkjohn_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/ambient_with_barkjohn_error_metrics.csv",
+      "sha256_before": "c7c47206be4670b6d407add1b75dc60cce73dfd1d5c08a392236e27cff0b4259",
+      "bytes_before": 11159
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/barkjohn_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/barkjohn_error_metrics.csv",
+      "sha256_before": "202527c0dec0fae91c7fb117fdbc03200d3d6448349ff4c442b3b9e657e8c0de",
+      "bytes_before": 2138
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/Barkjohn_published_equations.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/Barkjohn_published_equations.csv",
+      "sha256_before": "b9f65e8d18bef4e3fc2412ea68005642a8b41c9e25e78ee1fc05c8ae1b762690",
+      "bytes_before": 506
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/final_validation.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/final_validation.json",
+      "sha256_before": "ace77023d1dccca011475f587b4be07bfcc39da99b6a1614b33a24e31b9c9e81",
+      "bytes_before": 1462
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/Fire_1_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Barkjohn_Comparison/F1_2023-06-06_to_2023-06-09_NYC_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+      "sha256_before": "4d957c5a3aaa4e21f8f6f5f859f0b43f2f8c202b8319c26ddaed4526efc904d8",
+      "bytes_before": 70462
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/Fire_2_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+      "new": "02_Prepared_Datasets/Matched_Wildfire_Hours/Barkjohn_Comparison/F2_2023-06-28_to_2023-06-30_NYC_PM25_Barkjohn_and_Holder_vs_EPA.csv",
+      "sha256_before": "029f0e5b522810388654f55efab7998515d8c3a461d066b68adfce82cc5b758e",
+      "bytes_before": 52977
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/provenance_and_results.json",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/provenance_and_results.json",
+      "sha256_before": "03ef1b531751da21edf014860b1a694b9104693ab2b9f9eec77227df660b7a6d",
+      "bytes_before": 76994
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/README.md",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/README.md",
+      "sha256_before": "f79c99db1866a4b89070e1c01a415945588432fea6378b5a0903379fc18b950e",
+      "bytes_before": 2812
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/smoke_report_preview.png",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Figures/Barkjohn_Comparison_smoke_report_preview.png",
+      "sha256_before": "4dfd4d0a2f3723589c825f4ca9bc8eada59970cd360aa516ca2f4f10f2e88c33",
+      "bytes_before": 227682
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/barkjohn_analysis/smoke_with_barkjohn_error_metrics.csv",
+      "new": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Barkjohn_Comparison/smoke_with_barkjohn_error_metrics.csv",
+      "sha256_before": "cc1d1a46794cd244a9cfb0de6168bfdf5b5c8364234f380c0ae9f496d5d8eb89",
+      "bytes_before": 11092
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analyze_purpleair.py",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analyze_purpleair.py",
+      "sha256_before": "c8f7e17adf0f800082dbc5f594c1cc3fbd8f77c1809323f705fa4a7426873fc6",
+      "bytes_before": 11958
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/make_one_page_report.py",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/make_one_page_report.py",
+      "sha256_before": "439a1e4efe64a7fba295096fba052abd22f784e393c1a376bc99f36000039e99",
+      "bytes_before": 8045
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "sha256_before": "fa6df68f32644bae564355fcc933232d9f774c45c03825d479addb019c0ddc6e",
+      "bytes_before": 20978
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/final_validation.json",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/final_validation.json",
+      "sha256_before": "a640774a88bfd77300dead41bd358afa975412258ea3c43e552681794e0dd8f7",
+      "bytes_before": 670
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "0cabbd88c49f8cf6bda2cc50bb682e91f28540f68714652237fa2a3408e0a5de",
+      "bytes_before": 27709
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "717bdc8196f7373dac66aacbeb4dd93d528c14e52264303317473d23d4358688",
+      "bytes_before": 20829
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/original_EPA_reference_sensitivity.csv",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/original_EPA_reference_sensitivity.csv",
+      "sha256_before": "48fdf5d5fff52901ba1a53670548f0fcdb5e145855e9b524ee161ae8384ce295",
+      "bytes_before": 740
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/provenance_and_results.json",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/provenance_and_results.json",
+      "sha256_before": "ebc556e0259461ade75fe907bec947dd62fb3a89bb9f796b742c973ec3ad4f8b",
+      "bytes_before": 11372
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/report_preview.png",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/report_preview.png",
+      "sha256_before": "29db2055c17b46eeea0c57f91b39801c28a1c7a1e04c6ce409c1f85adf8579cd",
+      "bytes_before": 219525
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_atmospheric_only/20261107T064712Z/analysis/wildfire_error_metrics.csv",
+      "new": "05_Archive/Superseded_Results/previous_atmospheric_only/20261107T064712Z/analysis/wildfire_error_metrics.csv",
+      "sha256_before": "f17fc8dcf01e44946b7caaef03a7c1d2398fc0876b4e8c40f2e604d31448a797",
+      "bytes_before": 2118
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analyze_purpleair.py",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analyze_purpleair.py",
+      "sha256_before": "294d24661407932e1131d605e963ed0ede4fe13d8ea240efd6c20df0ac4fd5a7",
+      "bytes_before": 17655
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/make_one_page_report.py",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/make_one_page_report.py",
+      "sha256_before": "8ff97de6eff9eabd8cdb743f1ef7229ff38ce2262984930c2afff7be28e7927b",
+      "bytes_before": 8032
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/PurpleAir_atmospheric_wildfire_one_page.pdf",
+      "sha256_before": "0ebdaf29e057e932ef447bf6a90fead5ebb041ee63d7ca447d11101df869b198",
+      "bytes_before": 33746
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/README.md",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/README.md",
+      "sha256_before": "1375ff67b73221534a7deb70369eb92080c4ab3450fff136af0ef576beb880eb",
+      "bytes_before": 2557
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/validate_results.py",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/validate_results.py",
+      "sha256_before": "e2d647bec0aad7a7568d9f6bc5c26becbd9959a8522b9ab3aee52eda9316dfb7",
+      "bytes_before": 8319
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/final_validation.json",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/final_validation.json",
+      "sha256_before": "1bac1f743180900c53448185b5a0a861df3a4ba0ddebeb5f21fe2775142e3674",
+      "bytes_before": 965
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Fire_1_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "d1dd6bf5a1a752d661cc3340ead84ecf93cfe7681cff676fa60a46215cb3fbe0",
+      "bytes_before": 75440
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Fire_2_PM25_atmospheric_corrected_vs_EPA.csv",
+      "sha256_before": "605cfa34d93ddd91cb5f20bc9c592c17d5bd1076b285790b58668305c7bd7cc7",
+      "bytes_before": 56743
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/Holder_2020_published_coefficients.csv",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/Holder_2020_published_coefficients.csv",
+      "sha256_before": "0798513270a0eb82b8ffbd492689c7c33f3fac1410076264adbb9bf0c7ffb5b3",
+      "bytes_before": 1593
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/original_EPA_reference_sensitivity.csv",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/original_EPA_reference_sensitivity.csv",
+      "sha256_before": "7e449d64aa4cf28c31bb3d8e2af775f0d6a55b89291cd5b3863cdf7bb6a4c64f",
+      "bytes_before": 6930
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/provenance_and_results.json",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/provenance_and_results.json",
+      "sha256_before": "28f49fac03d7e1e178c6c88129397549776dfdf69f4b356200cb8aa984af34e2",
+      "bytes_before": 43843
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/report_preview.png",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/report_preview.png",
+      "sha256_before": "ab59acec9bf95668973ee4fa4962ed82db8a8b3581b153f02102a44e23b6998c",
+      "bytes_before": 199066
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/previous_before_full_metrics/20261107T065702Z/analysis/wildfire_error_metrics.csv",
+      "new": "05_Archive/Superseded_Results/previous_before_full_metrics/20261107T065702Z/analysis/wildfire_error_metrics.csv",
+      "sha256_before": "cf2e386e0aca4632e3d28b7dc42442cf13b8781d738af3102ff22d5555c00a84",
+      "bytes_before": 7845
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/sources/Holder_2020_supplement.pdf",
+      "new": "01_Source_Data/Published_Papers_and_Models/Holder/Holder_2020_supplement.pdf",
+      "sha256_before": "cfdbe281430f0fc36fd8af62b495c98e0fc4c4f671d2dc4112f06c23e0d37b3e",
+      "bytes_before": 3784446
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/sources/Holder_2020_Table_S3.png",
+      "new": "01_Source_Data/Published_Papers_and_Models/Holder/Holder_2020_Table_S3.png",
+      "sha256_before": "0389f4ce514229afaa60b0ae3cc58e68f03c356c5b9afc71a458b3bdcbf0a50f",
+      "bytes_before": 60850
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/sources/Barkjohn/Barkjohn_2021_US_wide.pdf",
+      "new": "01_Source_Data/Published_Papers_and_Models/Barkjohn/Barkjohn_2021_US_wide.pdf",
+      "sha256_before": "3ce00c345765507a864e74379b04a1b83c8eea9163b81d8bbc0f18907dd321f6",
+      "bytes_before": 5704395
+    },
+    {
+      "old": "PurpleAir atmospheric calibration/sources/Barkjohn/Barkjohn_2022_extreme_smoke.pdf",
+      "new": "01_Source_Data/Published_Papers_and_Models/Barkjohn/Barkjohn_2022_extreme_smoke.pdf",
+      "sha256_before": "f4aa443b31a84185cc8a38d375335314f357494d9031a70a8a614a506ea1c95b",
+      "bytes_before": 1199450
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/aqs_monitors.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip",
+      "sha256_before": "e8325216d4ec5df462a23c201e6ffa1176b2fce363c9f6b0e3f18ce6ad958525",
+      "bytes_before": 6919360
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/aqs_monitors.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip.headers.txt",
+      "sha256_before": "febe27d3f74f75525b5738c0017dbf238d5936ce81ceb72efbc96743f6fc7c7e",
+      "bytes_before": 401
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2023.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2023.zip",
+      "sha256_before": "e78fa842157fca0b99bc7dcc505887c0d704014d81450c4c38f7db65f8881103",
+      "bytes_before": 29359161
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2023.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2023.zip.headers.txt",
+      "sha256_before": "018986a409551053f4887435995b8585470d1bd04f7020b0d523165b618ec5a7",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2024.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2024.zip",
+      "sha256_before": "638bb4a4500b07fa8b139615ce6534aad66aa3fc75ba0cc58ba1f10d95eae5f0",
+      "bytes_before": 29055294
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_42602_2024.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2024.zip.headers.txt",
+      "sha256_before": "b9fe759a8ba938d00ae6ae5c5d0b040a0e7ee0f41a9dbd6bb7db5fbdf493891d",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2023.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2023.zip",
+      "sha256_before": "5172eb4c705fbfc8004ae08d0db1016f168b91ab32f419788a4156b9108361c9",
+      "bytes_before": 68819777
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2023.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2023.zip.headers.txt",
+      "sha256_before": "de0762582874aef55b393e84bddfdb580c78fbeaae3949595edfab975992b7c3",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2024.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2024.zip",
+      "sha256_before": "14052565e3a062bea04e01d761b9daefd4077fa9ed50485d46ea1b776d48d7c9",
+      "bytes_before": 68510135
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_44201_2024.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2024.zip.headers.txt",
+      "sha256_before": "9d4498d0203c11307a75346b03da3bcc40ca87327ef9007aebf0ed770239ff82",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2023.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip",
+      "sha256_before": "32ec38a1dce00d2ea055d43f84b9abf5e09c5a11738c844d2afd294fe896b99f",
+      "bytes_before": 76998372
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2023.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip.headers.txt",
+      "sha256_before": "ab1630619f97f37a615357bfb257fa1c798f8518b28a0fa8419eed83862631fa",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2024.zip",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip",
+      "sha256_before": "d5cae2dc878c6b97c2d80e7583bc6c930562012ff129df9db604262fda465c38",
+      "bytes_before": 66347589
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/hourly_88101_2024.zip.headers.txt",
+      "new": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip.headers.txt",
+      "sha256_before": "abbd720b2c7f37e13632afde4d652f5e14762980e64a8b8c19ec794045584c1b",
+      "bytes_before": 403
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/aqs_qualifiers.csv",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/aqs_qualifiers.csv",
+      "sha256_before": "d2c79a35451b10566b2ce17dfc4a1f94e660787706f9a82e724335ae6dcc6de7",
+      "bytes_before": 12798
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/ea5c00205_si_001.pdf",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/ea5c00205_si_001.pdf",
+      "sha256_before": "4f88ceb9117577e8c3b7480fe6b62829c0058f226fcedca2cfc554c55c5ba897",
+      "bytes_before": 10692349
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/ea5c00205_si_001.pdf.headers.txt",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/ea5c00205_si_001.pdf.headers.txt",
+      "sha256_before": "734bb6e94661efaf501b18f38e304e4999212ff3199379267e3d0ba2132dbfc9",
+      "bytes_before": 2104
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/EPA_PM25_advisory.pdf",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/EPA_PM25_advisory.pdf",
+      "sha256_before": "ab628fb37d4db0cca7851de2bcd71cd200260b38966f573fca3856e445b64f41",
+      "bytes_before": 165093
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/figshare_article_30951270.json",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/figshare_article_30951270.json",
+      "sha256_before": "753fd17860a55821ca2d375ceb4c2185a11f4830b48c07522234377b85016988",
+      "bytes_before": 7161
+    },
+    {
+      "old": "Raw_Reference_Station_Readings/EPA_hourly_2023_2024/source_documentation/figshare_record.json",
+      "new": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/figshare_record.json",
+      "sha256_before": "48610cd4a4b108282640428d4da5dd340bfc3e68b88755f33c4e03cc02f12d52",
+      "bytes_before": 1310
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/build_dataset.py",
+      "new": "04_Code/Data_Preparation/Queens_Reference/build_dataset.py",
+      "sha256_before": "7693bacc42fd49a946cde508414110c573c9668a788369a9cf43ad8bb03ccbb2",
+      "bytes_before": 17672
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/build_wildfire_windows.py",
+      "new": "04_Code/Data_Preparation/Queens_Reference/build_wildfire_windows.py",
+      "sha256_before": "477c134f11c7c8cd94a87f201f8c5f75bd88027409eb992dfd6cde832415c55f",
+      "bytes_before": 11184
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv",
+      "sha256_before": "2bc727d00ebc0b1691a772d6bdb5c0d28140814e78c54ad4fc590ae10c2edf3e",
+      "bytes_before": 3375585
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/O3_44201_Queens_2023-05-02_to_2024-08-31.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/O3_44201_Queens_2023-05-02_to_2024-08-31.csv",
+      "sha256_before": "19cc543a155d8b3397ebb854f3354a7d1ee050b3741f19a7e1428cbe4256ec23",
+      "bytes_before": 2999276
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/PM25_88101_Queens_all_POCs_2023-05-02_to_2024-08-31.csv",
+      "sha256_before": "95a195eebbaff75e551fab6314f9261c80792c235c3b7780445106674d65f59c",
+      "bytes_before": 4358377
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/README.md",
+      "new": "02_Prepared_Datasets/Queens_College/README.md",
+      "sha256_before": "373c06bbca8c558cab278c6985db0ac420436519f594cf8328449c09962044f4",
+      "bytes_before": 7576
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_preferred/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "sha256_before": "0d30f7f04360948b1749e32abd36379f0c0f33370729f29e8590af527aa00315",
+      "bytes_before": 3831083
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_preferred/June_2023/PM25_88101_Queens_2023-06.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/June_2023/PM25_88101_Queens_2023-06.csv",
+      "sha256_before": "9953bc95446fb05e3a0cfaa09192fd8a196abb3926966bf4b31a654f09efb259",
+      "bytes_before": 226470
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/NO2_42602_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/NO2_42602_Queens.csv",
+      "sha256_before": "35a6d83c9f23bd23d0afbdf8d7e0bc4e23ae9cff44e24bcd9a1f33eccc3c4330",
+      "bytes_before": 27854
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/O3_44201_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/O3_44201_Queens.csv",
+      "sha256_before": "21a8c5320cac0f0eff66df80cfa6fea52940fb421f933eeabc0a53c5907edd39",
+      "bytes_before": 30415
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+      "sha256_before": "1b841edcd412172a4117517ac1eb6b4d43b24f0ff5a54731a06f88150dda372b",
+      "bytes_before": 35431
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/README.md",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/README.md",
+      "sha256_before": "dad3d7bd3646b0bb9b085b704c6ca186ecfb3bbd27addfdbaeca8c623679740f",
+      "bytes_before": 2991
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/all_POCs/PM25_88101_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+      "sha256_before": "96cf76010322de5cf5b4686402920f6e5e811cd47d724d5f9889fccc2d142bc3",
+      "bytes_before": 69238
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/metadata/availability_summary.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata/availability_summary.csv",
+      "sha256_before": "e88913b05b9ea5bba7f39c39a6cd8c790d94bfbefc58868c06688c5f4d8f92bf",
+      "bytes_before": 295
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_1_2023-06-06_to_2023-06-09_NYC/metadata/provenance_and_validation.json",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata/provenance_and_validation.json",
+      "sha256_before": "a8b677ae13f1679e3a066e2654b4460f2eb8f5d390de0f25772b2b349b90fd74",
+      "bytes_before": 7753
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv",
+      "sha256_before": "203c6619c9478ab1b118417723fe4d2bd4ccce84331fccdac74c38a8f81d4f13",
+      "bytes_before": 25040
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv",
+      "sha256_before": "08ef2aa6e12c5c00268eee59e2bf39d125a08fbe3ab7556629c980251192404a",
+      "bytes_before": 22900
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "sha256_before": "c8c454f17edd31040c8601a92581dd650a19e26e9f4f91bde10af2f9c15a82d2",
+      "bytes_before": 26634
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/README.md",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/README.md",
+      "sha256_before": "353fbea70dbeb17706854c1a84e3d1c8c4999fe55a514c58c715b78c0b79b0fd",
+      "bytes_before": 2990
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/all_POCs/PM25_88101_Queens.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "sha256_before": "9e8dae72947e46eb5d07b0dfd9059d6f0cb28cb0f008b5dfad8f2ac707d0a6b4",
+      "bytes_before": 51963
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata/availability_summary.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata/availability_summary.csv",
+      "sha256_before": "0b5ed123afe1c2618cfcad6f49f28418d82c0f9f0420a1ff9dff968b0d49f410",
+      "bytes_before": 294
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/EPA_Reference_Fire_2_2023-06-28_to_2023-06-30_NYC/metadata/provenance_and_validation.json",
+      "new": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata/provenance_and_validation.json",
+      "sha256_before": "3f55728c9bd475117107888731250b885a30d1b3f2931275ecdb4da91c7971cc",
+      "bytes_before": 6536
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/June_2023 (EPA)/NO2_42602_Queens_2023-06.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/NO2_42602_Queens_2023-06.csv",
+      "sha256_before": "5058b3dba3f947d87ccc136e47506479d8083e728a0e141df22620098cd12157",
+      "bytes_before": 183146
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/June_2023 (EPA)/O3_44201_Queens_2023-06.csv",
+      "new": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/O3_44201_Queens_2023-06.csv",
+      "sha256_before": "11d237858a2c21851b5824d4e26123bfd3e906e39d3df3141099294faec69a56",
+      "bytes_before": 188216
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/June_2023 (EPA)/PM25_88101_Queens_2023-06.csv",
+      "new": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/June_2023/PM25_88101_Queens_all_POCs_2023-06.csv",
+      "sha256_before": "765006192b5632a4fc0fe1796d72710de5447dc3411b36aaeca53253f21c932c",
+      "bytes_before": 443295
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/instrument_poc_summary.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/instrument_poc_summary.csv",
+      "sha256_before": "6b6ea50a6f61c95f39616c2b3520a4313b64869671cf087a7809fc61d9e4e587",
+      "bytes_before": 2670
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/monthly_row_counts.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/monthly_row_counts.csv",
+      "sha256_before": "0d9c119cc9dca00960d80d8732f71c4340cde78bd624ac07f75d86ca894f5a25",
+      "bytes_before": 2776
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/observed_qualifier_definitions.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/observed_qualifier_definitions.csv",
+      "sha256_before": "f10bb2f80511b567e8108f3dbfe48b9a0a3da4cf06726170c844c7d29084cc14",
+      "bytes_before": 296
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/provenance_and_validation.json",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/provenance_and_validation.json",
+      "sha256_before": "0f7c1ade4b5e706f7fb9943172617c113f91b2dd3149130d5213d8792ce9105e",
+      "bytes_before": 12122
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/station_monitor_descriptions.csv",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/station_monitor_descriptions.csv",
+      "sha256_before": "c2608606fbc1257935d2ae29dcbdba93f136c7932a22e74abd7aafe0aa61fcc2",
+      "bytes_before": 3443
+    },
+    {
+      "old": "Reference_Station_Readings_Queens/metadata/study_instrument_check.md",
+      "new": "02_Prepared_Datasets/Queens_College/Metadata/study_instrument_check.md",
+      "sha256_before": "ff78626a86f89d1c0be8b33cd196d7ca86e6594af28eab11cd0e3675d0cda931",
+      "bytes_before": 4190
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-12-01T03:37:03.056102-05:00",
+  "source": {
+    "file": "02_Prepared_Datasets/Barkjohn_All_Smoke_Table2/Barkjohn_all_smoke_Table2_hourly_raw_CF1_RH_reference.csv",
+    "sha256": "cbab98b1e348dbb410f43a8b411e4dc637840811442a9c95a5578912ae0d2c47",
+    "n": 18082,
+    "sites": 15
+  },
+  "settings": {
+    "n_estimators": 500,
+    "min_samples_split": 10,
+    "criterion": "absolute_error",
+    "n_jobs": 1,
+    "random_state": 0,
+    "max_features": 1.0,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "bootstrap": true
+  },
+  "training_on_Hojeily": false,
+  "target_tuning": false,
+  "input_features": [
+    "pilot_MLR",
+    "RH",
+    "PA"
+  ],
+  "pilot_MLR_inputs": [
+    "PA",
+    "RH"
+  ],
+  "cutoff": null,
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 14163,
+      "n_test": 3608,
+      "n_embargoed": 311
+    },
+    {
+      "fold": 2,
+      "n_train": 13670,
+      "n_test": 3777,
+      "n_embargoed": 635
+    },
+    {
+      "fold": 3,
+      "n_train": 13806,
+      "n_test": 3625,
+      "n_embargoed": 651
+    },
+    {
+      "fold": 4,
+      "n_train": 13825,
+      "n_test": 3621,
+      "n_embargoed": 636
+    },
+    {
+      "fold": 5,
+      "n_train": 14315,
+      "n_test": 3451,
+      "n_embargoed": 316
+    }
+  ],
+  "split_file_sha256": "7b61f7bb10f01025b83a13fc300b8bc32fd711c5a819a18d5afbaa19cc2db25e",
+  "final_model": {
+    "file": "03_Results/Barkjohn_Smoke_2018_2020/All_Smoke_Table2_RF_NN/RF/RF_All_smoke_Full_data_refit.joblib",
+    "sha256": "66a6b91c4d649ac30b4e4f39e09deb10a4203a51c5d20393a540f1427b7e4c60"
+  },
+  "checks": {
+    "all_source_rows_predicted_out_of_fold": true,
+    "all_final_predictions_RF": true,
+    "no_source_rows_removed": true
+  },
+  "versions": {
+    "sklearn": "1.7.2",
+    "numpy": "2.2.6",
+    "python": "3.12.10"
+  },
+  "training_threads_by_fit": {
+    "All_smoke_Full_data_refit": 8,
+    "All_smoke_CV_fold_1": 8,
+    "All_smoke_CV_fold_2": 16,
+    "All_smoke_CV_fold_3": 16,
+    "All_smoke_CV_fold_4": 16,
+    "All_smoke_CV_fold_5": 16
+  },
+  "parallelism_note": "Tree construction used up to 16 threads; statistical parameters unchanged. Saved models use n_jobs=1 for portable inference.",
+  "script": {
+    "file": "04_Code/Correction_Comparisons/Neural_Network/train_all_smoke_rf_parallel.py",
+    "sha256": "1a9a35ead4f897677bcd5399128be9b08c2d0158a2ec1537365f6fdb365243f9"
+  }
+}

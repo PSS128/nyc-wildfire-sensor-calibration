@@ -1,0 +1,374 @@
+{
+  "created_utc": "2026-11-13T00:41:36.436126+00:00",
+  "station": "34-039-0004",
+  "site_name": "Elizabeth Lab",
+  "site_address": "NJ Turnpike Interchange 13 Toll Plaza, Elizabeth, NJ",
+  "parameter_code": "88101",
+  "method_code": "183",
+  "selected_POC": "3",
+  "observed_method_names": [
+    "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+  ],
+  "study_start_inclusive_UTC": "2023-05-02T00:00:00+00:00",
+  "study_stop_exclusive_UTC": "2024-09-01T00:00:00+00:00",
+  "raw_Hojeily_first_UTC": "2023-05-01T00:00:00+00:00",
+  "raw_Hojeily_last_UTC_inclusive": "2024-09-01T00:00:00+00:00",
+  "raw_Hojeily_hours": 11737,
+  "period_summaries": [
+    {
+      "period": "Study period: 2023-05-02 to 2024-08-31 GMT",
+      "expected_hours": 11712,
+      "BAM_records": 9410,
+      "BAM_finite_measurements": 9410,
+      "hours_without_method183_record": 2302,
+      "hours_with_other_hourly_method_but_no_183": 1416,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 11712,
+      "paired_BAM_sensor_hours": 9410,
+      "negative_BAM_measurements": 53,
+      "minimum_BAM": -1.9,
+      "maximum_BAM": 283.1,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 9266,
+        "RF": 144
+      }
+    },
+    {
+      "period": "Exact raw Hojeily timestamps",
+      "expected_hours": 11737,
+      "BAM_records": 9434,
+      "BAM_finite_measurements": 9434,
+      "hours_without_method183_record": 2303,
+      "hours_with_other_hourly_method_but_no_183": 1417,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 11737,
+      "paired_BAM_sensor_hours": 9434,
+      "negative_BAM_measurements": 53,
+      "minimum_BAM": -1.9,
+      "maximum_BAM": 283.1,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 9290,
+        "RF": 144
+      }
+    },
+    {
+      "period": "Fire 1",
+      "expected_hours": 96,
+      "BAM_records": 96,
+      "BAM_finite_measurements": 96,
+      "hours_without_method183_record": 0,
+      "hours_with_other_hourly_method_but_no_183": 0,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 96,
+      "paired_BAM_sensor_hours": 96,
+      "negative_BAM_measurements": 0,
+      "minimum_BAM": 3.3,
+      "maximum_BAM": 283.1,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 24,
+        "RF": 72
+      }
+    },
+    {
+      "period": "Fire 2",
+      "expected_hours": 72,
+      "BAM_records": 72,
+      "BAM_finite_measurements": 72,
+      "hours_without_method183_record": 0,
+      "hours_with_other_hourly_method_but_no_183": 0,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 72,
+      "paired_BAM_sensor_hours": 72,
+      "negative_BAM_measurements": 0,
+      "minimum_BAM": 7.2,
+      "maximum_BAM": 80.9,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 25,
+        "RF": 47
+      }
+    }
+  ],
+  "wildfire_events": [
+    {
+      "period": "Fire 1",
+      "expected_hours": 96,
+      "BAM_records": 96,
+      "BAM_finite_measurements": 96,
+      "hours_without_method183_record": 0,
+      "hours_with_other_hourly_method_but_no_183": 0,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 96,
+      "paired_BAM_sensor_hours": 96,
+      "negative_BAM_measurements": 0,
+      "minimum_BAM": 3.3,
+      "maximum_BAM": 283.1,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 24,
+        "RF": 72
+      },
+      "start_NYC_inclusive": "2023-06-06T00:00:00-04:00",
+      "end_NYC_exclusive": "2023-06-10T00:00:00-04:00",
+      "start_UTC_inclusive": "2023-06-06T04:00:00+00:00",
+      "end_UTC_exclusive": "2023-06-10T04:00:00+00:00",
+      "folder": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC"
+    },
+    {
+      "period": "Fire 2",
+      "expected_hours": 72,
+      "BAM_records": 72,
+      "BAM_finite_measurements": 72,
+      "hours_without_method183_record": 0,
+      "hours_with_other_hourly_method_but_no_183": 0,
+      "blank_BAM_measurements": 0,
+      "sensor_rows": 72,
+      "paired_BAM_sensor_hours": 72,
+      "negative_BAM_measurements": 0,
+      "minimum_BAM": 7.2,
+      "maximum_BAM": 80.9,
+      "POCs": [
+        "3"
+      ],
+      "method_names": [
+        "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation"
+      ],
+      "qualifier_counts": {
+        "": 25,
+        "RF": 47
+      },
+      "start_NYC_inclusive": "2023-06-28T00:00:00-04:00",
+      "end_NYC_exclusive": "2023-07-01T00:00:00-04:00",
+      "start_UTC_inclusive": "2023-06-28T04:00:00+00:00",
+      "end_UTC_exclusive": "2023-07-01T04:00:00+00:00",
+      "folder": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC"
+    }
+  ],
+  "archive_sources": [
+    {
+      "file": "hourly_88101_2023.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip",
+      "sha256": "32ec38a1dce00d2ea055d43f84b9abf5e09c5a11738c844d2afd294fe896b99f",
+      "bytes": 76998372,
+      "csv_member": "hourly_88101_2023.csv",
+      "csv_crc32": "1844b204",
+      "national_rows_scanned": 9350315,
+      "station_rows": 8408,
+      "full_member_read_CRC_verified": true,
+      "download_source": "Previously downloaded EPA archive reused without alteration"
+    },
+    {
+      "file": "hourly_88101_2024.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2024.zip",
+      "sha256": "d5cae2dc878c6b97c2d80e7583bc6c930562012ff129df9db604262fda465c38",
+      "bytes": 66347589,
+      "csv_member": "hourly_88101_2024.csv",
+      "csv_crc32": "d5731e5e",
+      "national_rows_scanned": 8139551,
+      "station_rows": 7991,
+      "full_member_read_CRC_verified": true,
+      "download_source": "Previously downloaded EPA archive reused without alteration"
+    }
+  ],
+  "other_observed_instruments": [
+    {
+      "Source File": "hourly_88101_2023.zip",
+      "POC": "3",
+      "Method Code": "183",
+      "Method Name": "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 8408,
+      "First GMT": "2023-01-01 05:00",
+      "Last GMT": "2024-01-01 04:00",
+      "Unique GMT Hours": 8408
+    },
+    {
+      "Source File": "hourly_88101_2024.zip",
+      "POC": "3",
+      "Method Code": "183",
+      "Method Name": "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 3775,
+      "First GMT": "2024-01-01 05:00",
+      "Last GMT": "2024-07-01 04:00",
+      "Unique GMT Hours": 3775
+    },
+    {
+      "Source File": "hourly_88101_2024.zip",
+      "POC": "3",
+      "Method Code": "209",
+      "Method Name": "Met One BAM-1022 Mass Monitor w/ VSCC or TE-PM2.5C - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 4216,
+      "First GMT": "2024-07-01 05:00",
+      "Last GMT": "2025-01-01 04:00",
+      "Unique GMT Hours": 4216
+    }
+  ],
+  "sources": [
+    {
+      "file_relative_to_workspace": "01_Source_Data/Hojeily_Original_Files/keystone_package_raw.csv",
+      "sha256": "44e21eb1663a88d264cd28c7dd92064e34562c06bb879958aed189430cfa3227"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip",
+      "sha256": "e8325216d4ec5df462a23c201e6ffa1176b2fce363c9f6b0e3f18ce6ad958525"
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/extraction_audit.json",
+      "sha256": "e354db06c11126b9011c89cdddc6f0abfc407a0f3025fdf1dd9959720586b2e9"
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/Elizabeth_Lab_all_hourly_methods_2023_2024.csv",
+      "sha256": "ec7d0d707cac686baecd23111ba30958571c71d0e87a95586a1b3c8f6a099d6b"
+    },
+    {
+      "file_relative_to_workspace": "04_Code/Data_Preparation/Elizabeth_BAM/build_dataset.py",
+      "sha256": "06fca63d243f2a146e1ed94872c553958fb00c060910794942879a1f3afc346e"
+    },
+    {
+      "file_relative_to_workspace": "04_Code/Data_Preparation/Elizabeth_BAM/extract_epa_station.py",
+      "sha256": "8fe6b76f4b4979c127f81913f638507b32f2902d851532e3e87fea303493658b"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-02_to_2024-08-31_UTC.csv",
+      "rows": 9410,
+      "sha256": "97e833a55f0252a145cfb91192656139b51b583d320f5299ac45d9beecc25321"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_GMT_observed_readings.csv",
+      "rows": 9410,
+      "sha256": "0aff422c11bc0e5dd0eed929b91ccc951f99dcacb02d7ed9cb630fa82d9b422f"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-01_to_2024-09-01_UTC.csv",
+      "rows": 9434,
+      "sha256": "8b2c6140f548d5a2608cb660914733b9c7df0da3b065de83545e1b2b6223c5a6"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Exact_Hojeily_Timestamp_Range/PM25_Elizabeth_Lab_method183_aligned_hourly_grid_2023-05-01_to_2024-09-01_UTC.csv",
+      "rows": 11737,
+      "sha256": "4c03097e13ee49c4fcfa90e35ef0f95623c2c132a44a23d6e1615a069e524a43"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F1_2023-06-06_to_2023-06-09_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "rows": 96,
+      "sha256": "7ffd3e517f2825b5c894ddf33e4768790e038106667df37273e8a020a52c011b"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Elizabeth_BAM/F1_2023-06-06_to_2023-06-09_NYC_AQA2020_joined_BAM.csv",
+      "rows": 96,
+      "sha256": "7960b10b3564a560c8449ae66c8597c49a9ae8b10dd3cf870a4557e810152bed"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Wildfire_2023/F2_2023-06-28_to_2023-06-30_NYC/PM25_Elizabeth_Lab_method183.csv",
+      "rows": 72,
+      "sha256": "1e67ede69a1cec9e031e5ba521b20358f1f91374104cf5dac5e1f09bfe7c232f"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Elizabeth_BAM/F2_2023-06-28_to_2023-06-30_NYC_AQA2020_joined_BAM.csv",
+      "rows": 72,
+      "sha256": "1bcc3299aa75aa1d748e59341d8fdd2441f0a7d789102b4e00f7692cdf956dda"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/monthly_data_availability.csv",
+      "rows": 16,
+      "sha256": "838144519e2c8bf6eeced0e757408f448ed3b5639739b2a76bac5a06bb5b20a9"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/wildfire_missing_BAM_hours.csv",
+      "rows": 0,
+      "sha256": "789334f8ec154527f7770a225e09292d2f17bf77802fa2cfae8daa4d0753836c"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Metadata/station_monitor_descriptions.csv",
+      "rows": 3,
+      "sha256": "39b2ead9606b144efbd8bbb8bb83733de04f1325eb04c43e6d22161db9b207a3"
+    }
+  ],
+  "method_transition": {
+    "last_observed_method183_UTC": "2024-07-01T04:00:00+00:00",
+    "first_observed_method209_UTC": "2024-07-01T05:00:00+00:00",
+    "handling": "Method 209 is documented in the audit and availability flags but is not substituted into the requested method-183 series"
+  },
+  "measurement_handling": "Original EPA strings, units and qualifiers preserved. No averaging, calibration, interpolation, zero flooring or qualifier removal; daily method 145 and other methods are excluded from final measurement files.",
+  "join_handling": "Exact UTC/GMT timestamp equality; event windows use America/New_York civil dates (EDT). Full event grids retained; missing method-183 records and values remain blank and flagged.",
+  "sensor_fields": [
+    "CO_aux",
+    "CO_we",
+    "NO_aux",
+    "NO_we",
+    "NO2_aux",
+    "NO2_we",
+    "O3NO2_aux",
+    "O3NO2_we",
+    "pm25_env",
+    "pm25_std",
+    "T_ambient",
+    "RH_ambient",
+    "T_board",
+    "pres_board",
+    "T_manifold",
+    "RH_manifold",
+    "Tdew_manifold",
+    "O3_sensor",
+    "NO_sensor",
+    "NO2_sensor",
+    "CO_sensor",
+    "O3NO2_sensor",
+    "pm25_sensor"
+  ],
+  "sensor_datetime_handling": "First of the duplicate raw Datetime columns is explicitly UTC; the second naive duplicate is not used as a join key",
+  "spatial_context": {
+    "Elizabeth_Lab_latitude": 40.64144,
+    "Elizabeth_Lab_longitude": -74.208365,
+    "Queens_sensor_reference_site_latitude": 40.73614,
+    "Queens_sensor_reference_site_longitude": -73.82153,
+    "approx_distance_km": 34.273676562456075,
+    "interpretation": "Cross-site comparison, not a collocated sensor calibration; local pollution and smoke gradients can contribute to differences"
+  },
+  "citations": {
+    "EPA_hourly": "https://aqs.epa.gov/aqsweb/airdata/download_files.html",
+    "NJDEP_2022_network_plan": "https://www.state.nj.us/dep/airmon/pdf/nj-network-plan-2022.pdf",
+    "EPA_method_codes": "https://aqs.epa.gov/aqsweb/documents/codetables/methods_criteria.html",
+    "Hojeily_raw": "https://zenodo.org/records/16989885"
+  },
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/BAM Measurements/metadata/provenance_and_validation.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

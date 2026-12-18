@@ -1,0 +1,5 @@
+"Pollutant","CSV","Expected Hours","Available Hours","Missing Hours","Rows"
+"PM25","02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv","72","72","0","72"
+"O3","02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv","72","72","0","72"
+"NO2","02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv","72","70","2","70"
+"PM25_all_POCs","02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv","72","72","0","144"

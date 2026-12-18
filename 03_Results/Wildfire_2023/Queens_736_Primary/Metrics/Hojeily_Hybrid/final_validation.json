@@ -1,0 +1,52 @@
+{
+  "report_pages": 1,
+  "pdf_sha256": "bc668c1efc727cf4643d3a6ed2f8453dc24d0d1eb3d212bda5fa993ce82d1927",
+  "pdf_size_bytes": 24178,
+  "all_report_metrics_independently_verified": [
+    {
+      "event": "Fire 1",
+      "pollutant": "PM25",
+      "paired_hours": 96,
+      "all_error_and_fit_metrics_verified_independently": true
+    },
+    {
+      "event": "Fire 1",
+      "pollutant": "O3",
+      "paired_hours": 96,
+      "all_error_and_fit_metrics_verified_independently": true
+    },
+    {
+      "event": "Fire 1",
+      "pollutant": "NO2",
+      "paired_hours": 78,
+      "all_error_and_fit_metrics_verified_independently": true
+    },
+    {
+      "event": "Fire 2",
+      "pollutant": "PM25",
+      "paired_hours": 72,
+      "all_error_and_fit_metrics_verified_independently": true
+    },
+    {
+      "event": "Fire 2",
+      "pollutant": "O3",
+      "paired_hours": 72,
+      "all_error_and_fit_metrics_verified_independently": true
+    },
+    {
+      "event": "Fire 2",
+      "pollutant": "NO2",
+      "paired_hours": 70,
+      "all_error_and_fit_metrics_verified_independently": true
+    }
+  ],
+  "all_data_output_hashes_verified": true,
+  "all_original_input_files_unchanged_verified": true,
+  "pdf_text_and_visual_checks_passed": true,
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/Hojeily calibration/analysis/final_validation.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

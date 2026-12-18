@@ -1,0 +1,56 @@
+{
+  "run_name": "baseline",
+  "training_sets": [
+    "3_sites",
+    "15_sites",
+    "full_release"
+  ],
+  "retrain": {
+    "3_sites": true,
+    "15_sites": false,
+    "full_release": false
+  },
+  "fold_scheme": "date_blocks",
+  "validation_folds": {
+    "3_sites": "all",
+    "15_sites": "all",
+    "full_release": [
+      5
+    ]
+  },
+  "n_folds": 5,
+  "embargo_days": 1,
+  "regions": null,
+  "rf_settings": {
+    "n_estimators": 500,
+    "criterion": "absolute_error",
+    "min_samples_split": 10,
+    "min_samples_leaf": 1,
+    "max_depth": null,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 0
+  },
+  "rf_rows_per_tree": {
+    "3_sites": null,
+    "15_sites": null,
+    "full_release": 6000
+  },
+  "nn_settings": {
+    "hidden_layers": [
+      64,
+      32,
+      16
+    ],
+    "epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "seed": 42
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "torch": "2.9.1+cpu",
+    "sklearn": "1.7.2"
+  }
+}

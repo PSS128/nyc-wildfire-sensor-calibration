@@ -1,0 +1,577 @@
+{
+  "created_utc": "2026-11-06T17:52:19.612771+00:00",
+  "sensor_package": "AQA2020",
+  "method": "Frozen archived v1.3 MLR/RF hybrid network calibration models; identity transfer for the keystone; no training or fitting on wildfire hours",
+  "models": {
+    "pm25": {
+      "linear_coefficients": {
+        "pm25": "pm25",
+        "model_type": "net",
+        "coef_const": "6.371076984417229",
+        "coef_pm25_sensor": "0.4184658902654752",
+        "coef_RH_ambient": "-0.05391448491491004"
+      },
+      "rf_features": [
+        "pm25_MLR",
+        "RH_ambient",
+        "pm25_sensor",
+        "T_ambient"
+      ],
+      "rf_tree_count": 500,
+      "threshold": 40.0,
+      "threshold_basis": "MLR-predicted concentration; RF below threshold, MLR at or above"
+    },
+    "O3NO2": {
+      "linear_coefficients": {
+        "O3NO2": "O3NO2",
+        "model_type": "net",
+        "coef_const": "38.55688827678104",
+        "coef_O3NO2_sensor": "1087.655343109319",
+        "coef_T_ambient": "0.21844401108902875",
+        "coef_RH_ambient": "-0.1947671877164318"
+      }
+    },
+    "NO2": {
+      "linear_coefficients": {
+        "NO2": "NO2",
+        "model_type": "net",
+        "coef_const": "-17.337241130776718",
+        "coef_T_ambient": "0.3436732221022565",
+        "coef_NO2_sensor": "2104.137490092976",
+        "coef_O3NO2_sensor": "-803.5905053411897",
+        "coef_RH_ambient": "-0.10199330380455554"
+      },
+      "rf_features": [
+        "NO2_MLR",
+        "NO2_sensor",
+        "T_ambient",
+        "RH_ambient",
+        "O3NO2_sensor",
+        "O3_sensor",
+        "NO_sensor",
+        "CO_sensor"
+      ],
+      "rf_tree_count": 500,
+      "threshold": 50.0,
+      "threshold_basis": "MLR-predicted concentration; RF below threshold, MLR at or above"
+    },
+    "O3": {
+      "linear_coefficients": {
+        "O3": "O3",
+        "model_type": "net",
+        "coef_const": "2.3072571747244837",
+        "coef_T_ambient": "0.09151247621230602",
+        "coef_O3_est": "0.9112874131999082",
+        "coef_RH_ambient": "-0.021773956436469157"
+      },
+      "rf_features": [
+        "T_ambient",
+        "O3_est",
+        "O3_MLR",
+        "RH_ambient"
+      ],
+      "rf_tree_count": 500,
+      "threshold": 75.0,
+      "threshold_basis": "MLR-predicted concentration; RF below threshold, MLR at or above"
+    }
+  },
+  "versions": {
+    "python": "3.10.0",
+    "numpy": "1.23.5",
+    "pandas": "1.5.3",
+    "scipy": "1.9.3",
+    "sklearn": "1.0.2",
+    "joblib": "1.3.2"
+  },
+  "reproduction_against_published_nonwildfire_calibrated_data": [
+    {
+      "column": "pm25_MLR",
+      "compared_hours": 10529,
+      "max_absolute_difference": 1.5870934279333255,
+      "mean_absolute_difference": 0.0004605547420896595,
+      "median_absolute_difference": 2.6645352591003757e-15,
+      "hours_matching_at_1e_minus_8": 9946,
+      "fraction_matching_at_1e_minus_8": 0.9446291195745085,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "pm25_Hybrid",
+      "compared_hours": 10529,
+      "max_absolute_difference": 2.0608999999999718,
+      "mean_absolute_difference": 0.0015750361054127106,
+      "median_absolute_difference": 0.0,
+      "hours_matching_at_1e_minus_8": 10303,
+      "fraction_matching_at_1e_minus_8": 0.9785354734542692,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "NO2_MLR",
+      "compared_hours": 10529,
+      "max_absolute_difference": 1.0102885335524974,
+      "mean_absolute_difference": 0.010523115165243055,
+      "median_absolute_difference": 1.0835776720341528e-13,
+      "hours_matching_at_1e_minus_8": 8883,
+      "fraction_matching_at_1e_minus_8": 0.843669864184633,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "NO2_Hybrid",
+      "compared_hours": 10529,
+      "max_absolute_difference": 2.316999999999986,
+      "mean_absolute_difference": 0.018600902269921758,
+      "median_absolute_difference": 0.0,
+      "hours_matching_at_1e_minus_8": 8647,
+      "fraction_matching_at_1e_minus_8": 0.821255579827144,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "O3NO2_MLR",
+      "compared_hours": 10529,
+      "max_absolute_difference": 0.23883017475309742,
+      "mean_absolute_difference": 0.0022172408458980475,
+      "median_absolute_difference": 8.526512829121202e-14,
+      "hours_matching_at_1e_minus_8": 9298,
+      "fraction_matching_at_1e_minus_8": 0.88308481337259,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "O3_MLR",
+      "compared_hours": 10529,
+      "max_absolute_difference": 2.1543224631195654,
+      "mean_absolute_difference": 0.01813401215091272,
+      "median_absolute_difference": 8.526512829121202e-14,
+      "hours_matching_at_1e_minus_8": 8290,
+      "fraction_matching_at_1e_minus_8": 0.7873492259473834,
+      "all_hours_match_at_1e_minus_8": false
+    },
+    {
+      "column": "O3_Hybrid",
+      "compared_hours": 10529,
+      "max_absolute_difference": 7.969000000000001,
+      "mean_absolute_difference": 0.06026526735682402,
+      "median_absolute_difference": 0.0,
+      "hours_matching_at_1e_minus_8": 8640,
+      "fraction_matching_at_1e_minus_8": 0.8205907493589135,
+      "all_hours_match_at_1e_minus_8": false
+    }
+  ],
+  "metrics_match_authors_model_eval_function": true,
+  "analytical_bias_control_test_passed": true,
+  "metric_definitions": {
+    "e": "calibrated sensor minus EPA reference, paired finite hours only",
+    "MAE": "mean(abs(e))",
+    "RMSE": "sqrt(mean(e^2))",
+    "MBE": "mean(e)",
+    "NMAE": "MAE / paired reference mean",
+    "NRMSE": "RMSE / paired reference mean",
+    "NMBE": "MBE / paired reference mean",
+    "percent_bias": "100*NMBE",
+    "Pearson_r_squared": "corr(calibrated, reference)^2",
+    "coefficient_of_determination_R_squared": "1 - sum(e^2)/sum((reference - mean(reference))^2)"
+  },
+  "results": [
+    {
+      "event": "Fire 1",
+      "local_dates": "2023-06-06 to 2023-06-09",
+      "pollutant": "PM25",
+      "units": "ug/m3",
+      "expected_hours": 96,
+      "reference_hours": 96,
+      "calibrated_hours": 96,
+      "RF_hours": 26,
+      "MLR_hours": 70,
+      "n": 96,
+      "reference_mean": 105.55833333333332,
+      "calibrated_mean": 74.78269799227093,
+      "MAE": 31.051058257729068,
+      "RMSE": 44.88939482756162,
+      "MBE": -30.7756353410624,
+      "NMAE": 0.2941601792790312,
+      "NRMSE": 0.425256760030583,
+      "NMBE": -0.2915509782053753,
+      "percent_bias": -29.155097820537527,
+      "Pearson_r_squared": 0.9939781484100677,
+      "coefficient_of_determination_R_squared": 0.749729907273605
+    },
+    {
+      "event": "Fire 1",
+      "local_dates": "2023-06-06 to 2023-06-09",
+      "pollutant": "O3",
+      "units": "ppb",
+      "expected_hours": 96,
+      "reference_hours": 96,
+      "calibrated_hours": 96,
+      "RF_hours": 96,
+      "MLR_hours": 0,
+      "n": 96,
+      "reference_mean": 32.604166666666664,
+      "calibrated_mean": 28.872312500000003,
+      "MAE": 6.231583333333333,
+      "RMSE": 8.085427597690797,
+      "MBE": -3.731854166666666,
+      "NMAE": 0.19112843450479233,
+      "NRMSE": 0.24798755571192224,
+      "NMBE": -0.11445942492012778,
+      "percent_bias": -11.445942492012778,
+      "Pearson_r_squared": 0.768561472966538,
+      "coefficient_of_determination_R_squared": 0.6604851754151462
+    },
+    {
+      "event": "Fire 1",
+      "local_dates": "2023-06-06 to 2023-06-09",
+      "pollutant": "NO2",
+      "units": "ppb",
+      "expected_hours": 96,
+      "reference_hours": 78,
+      "calibrated_hours": 96,
+      "RF_hours": 96,
+      "MLR_hours": 0,
+      "n": 78,
+      "reference_mean": 12.478205128205131,
+      "calibrated_mean": 15.37426538461537,
+      "MAE": 3.9319371794871674,
+      "RMSE": 4.720858424207418,
+      "MBE": 2.8960602564102444,
+      "NMAE": 0.3151043871365447,
+      "NRMSE": 0.3783283233208451,
+      "NMBE": 0.23208948936607318,
+      "percent_bias": 23.208948936607317,
+      "Pearson_r_squared": 0.7142005713315089,
+      "coefficient_of_determination_R_squared": 0.5417409899078067
+    },
+    {
+      "event": "Fire 2",
+      "local_dates": "2023-06-28 to 2023-06-30",
+      "pollutant": "PM25",
+      "units": "ug/m3",
+      "expected_hours": 72,
+      "reference_hours": 72,
+      "calibrated_hours": 72,
+      "RF_hours": 45,
+      "MLR_hours": 27,
+      "n": 72,
+      "reference_mean": 38.91527777777778,
+      "calibrated_mean": 31.524568567113004,
+      "MAE": 8.41209393288699,
+      "RMSE": 11.571415959888643,
+      "MBE": -7.390709210664771,
+      "NMAE": 0.2161643039251448,
+      "NRMSE": 0.2973489236275321,
+      "NMBE": -0.18991793538950835,
+      "percent_bias": -18.991793538950834,
+      "Pearson_r_squared": 0.967499300315473,
+      "coefficient_of_determination_R_squared": 0.7779088786319397
+    },
+    {
+      "event": "Fire 2",
+      "local_dates": "2023-06-28 to 2023-06-30",
+      "pollutant": "O3",
+      "units": "ppb",
+      "expected_hours": 72,
+      "reference_hours": 72,
+      "calibrated_hours": 72,
+      "RF_hours": 72,
+      "MLR_hours": 0,
+      "n": 72,
+      "reference_mean": 42.56944444444444,
+      "calibrated_mean": 35.658430555555555,
+      "MAE": 8.553125000000001,
+      "RMSE": 11.483619825284476,
+      "MBE": -6.911013888888889,
+      "NMAE": 0.20092169657422515,
+      "NRMSE": 0.26976203178482294,
+      "NMBE": -0.16234681892332792,
+      "percent_bias": -16.23468189233279,
+      "Pearson_r_squared": 0.8746558301185983,
+      "coefficient_of_determination_R_squared": 0.7303479672220252
+    },
+    {
+      "event": "Fire 2",
+      "local_dates": "2023-06-28 to 2023-06-30",
+      "pollutant": "NO2",
+      "units": "ppb",
+      "expected_hours": 72,
+      "reference_hours": 70,
+      "calibrated_hours": 72,
+      "RF_hours": 72,
+      "MLR_hours": 0,
+      "n": 70,
+      "reference_mean": 13.251428571428571,
+      "calibrated_mean": 16.280051428571408,
+      "MAE": 7.264257142857136,
+      "RMSE": 8.392187341058849,
+      "MBE": 3.0286228571428384,
+      "NMAE": 0.5481867184131086,
+      "NRMSE": 0.6333043487215604,
+      "NMBE": 0.22855066839154667,
+      "percent_bias": 22.855066839154667,
+      "Pearson_r_squared": 0.31134427383667435,
+      "coefficient_of_determination_R_squared": 0.20813312010655227
+    }
+  ],
+  "PM25_uncalibrated_baselines": [
+    {
+      "event": "Fire 1",
+      "pollutant": "PM25",
+      "units": "ug/m3",
+      "n": 96,
+      "reference_mean": 105.55833333333332,
+      "calibrated_mean": 168.87061749784039,
+      "MAE": 63.312284164507076,
+      "RMSE": 80.21144201141685,
+      "MBE": 63.312284164507076,
+      "NMAE": 0.5997848030110405,
+      "NRMSE": 0.7598778749009255,
+      "NMBE": 0.5997848030110405,
+      "percent_bias": 59.97848030110406,
+      "Pearson_r_squared": 0.9928371168110619,
+      "coefficient_of_determination_R_squared": 0.2009129336504516
+    },
+    {
+      "event": "Fire 2",
+      "pollutant": "PM25",
+      "units": "ug/m3",
+      "n": 72,
+      "reference_mean": 38.91527777777778,
+      "calibrated_mean": 66.83924397215712,
+      "MAE": 27.923966194379336,
+      "RMSE": 32.670170495889316,
+      "MBE": 27.923966194379336,
+      "NMAE": 0.7175579306882158,
+      "NRMSE": 0.8395204238923697,
+      "NMBE": 0.7175579306882158,
+      "percent_bias": 71.75579306882159,
+      "Pearson_r_squared": 0.9528999854587343,
+      "coefficient_of_determination_R_squared": -0.7703575511515726
+    }
+  ],
+  "PM25_reference_version_sensitivity": [
+    {
+      "event": "Fire 1",
+      "reference_version": "original POC 4 / method 236",
+      "n": 96,
+      "reference_mean": 107.29791666666665,
+      "calibrated_mean": 74.78269799227093,
+      "MAE": 32.522656174395735,
+      "RMSE": 46.13874706532071,
+      "MBE": -32.51521867439573,
+      "NMAE": 0.30310612903539513,
+      "NRMSE": 0.4300059917160931,
+      "NMBE": -0.30303681268489124,
+      "percent_bias": -30.303681268489125,
+      "Pearson_r_squared": 0.9940246473035979,
+      "coefficient_of_determination_R_squared": 0.7359564535849042
+    },
+    {
+      "event": "Fire 2",
+      "reference_version": "original POC 4 / method 236",
+      "n": 72,
+      "reference_mean": 39.99027777777778,
+      "calibrated_mean": 31.524568567113004,
+      "MAE": 9.194873099553657,
+      "RMSE": 12.276655926517416,
+      "MBE": -8.465709210664771,
+      "NMAE": 0.22992771269678858,
+      "NRMSE": 0.3069910140344021,
+      "NMBE": -0.21169418371404977,
+      "percent_bias": -21.169418371404976,
+      "Pearson_r_squared": 0.9668690865224444,
+      "coefficient_of_determination_R_squared": 0.74942210528184
+    }
+  ],
+  "sources": [
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/supporting_functions.py",
+      "bytes": 12001,
+      "sha256": "5a4f225d9192699bb233b7320ac54b294eebf0c35681b320aeb699fa856eca8e",
+      "url": "https://zenodo.org/records/16989885/files/supporting_functions.py?download=1",
+      "zenodo_md5_verified": "d150a6e13e721dd4f9dec109496fcafd"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_MLR.txt",
+      "bytes": 126,
+      "sha256": "f1cf5e4385b442f96bc1be4d0d2c8bcea1be2950a2802bb45f178dcec3ea5881",
+      "url": "https://zenodo.org/records/16989885/files/pm25_NCM_MLR.txt?download=1",
+      "zenodo_md5_verified": "f811a437503eb2fcf6d149a14fb23ed5"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/pm25_NCM_RF.joblib",
+      "bytes": 19582530,
+      "sha256": "e6c068a62dd478b9f9b3734bea8c987286564c77999af40220758aeaca7cb2e3",
+      "url": "https://zenodo.org/records/16989885/files/pm25_NCM_RF.joblib?download=1",
+      "zenodo_md5_verified": "410472271f1c1a9123073943173aeacc"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_MLR.txt",
+      "bytes": 195,
+      "sha256": "0ffe08fef71709b6bde0414cbd305472ad0b0586432438628ba9f2d3b198e314",
+      "url": "https://zenodo.org/records/16989885/files/NO2_NCM_MLR.txt?download=1",
+      "zenodo_md5_verified": "27ce4b7edbe415de2a554036d594839f"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/NO2_NCM_RF.joblib",
+      "bytes": 19011202,
+      "sha256": "71bb1cf309fc2700366845b6996ba5f7a150f3f8312a26f145296cbd1d421493",
+      "url": "https://zenodo.org/records/16989885/files/NO2_NCM_RF.joblib?download=1",
+      "zenodo_md5_verified": "a92e0d33857fb0bb001fec0c88f2acf3"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3NO2_NCM_MLR.txt",
+      "bytes": 162,
+      "sha256": "2bb0e675caf9a960cc915ac229d3f0848440a43ffe43c2e91b47356e8b05b368",
+      "url": "https://zenodo.org/records/16989885/files/O3NO2_NCM_MLR.txt?download=1",
+      "zenodo_md5_verified": "3e55f3c7de8c85e220fdc53c8a3ccf10"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_MLR.txt",
+      "bytes": 154,
+      "sha256": "6d2c58ac3c5eaf56191fc668f580a9753e70935b09077e6e40277ec1621d1ad9",
+      "url": "https://zenodo.org/records/16989885/files/O3_NCM_MLR.txt?download=1",
+      "zenodo_md5_verified": "b95c9a541eaa9bce4b445221ec84b311"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/Hojeily_Published_Models/O3_NCM_RF.joblib",
+      "bytes": 18095821,
+      "sha256": "9e998e92abd793b90220387f2d26b6808ebcdea4bc6d6814a175f61c4c5e3ddc",
+      "url": "https://zenodo.org/records/16989885/files/O3_NCM_RF.joblib?download=1",
+      "zenodo_md5_verified": "982560a77661c3f51b42f2bfe4d2f2c2"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Hojeily_Original_Files/keystone_package_raw.csv",
+      "bytes": 5490538,
+      "sha256": "44e21eb1663a88d264cd28c7dd92064e34562c06bb879958aed189430cfa3227",
+      "url": "https://zenodo.org/records/16989885/files/keystone_package_raw.csv?download=1"
+    },
+    {
+      "file_relative_to_workspace": "01_Source_Data/Hojeily_Original_Files/aqa2020_keystone_data.csv",
+      "bytes": 3225996,
+      "sha256": "3597a6133bb2407708617a43058032e744dad90940fab18a1080f0e1f824f86a",
+      "url": "https://zenodo.org/records/16989885/files/aqa2020_keystone_data.csv?download=1"
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/Event_Metadata/F1_2023-06-06_to_2023-06-09_NYC/Metadata/provenance_and_validation.json",
+      "bytes": 8790,
+      "sha256": "76aae16f298c3fb82bfa113b6e37cfdbf2839b5a979eed628271c527927ad11a",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+      "bytes": 69238,
+      "sha256": "96cf76010322de5cf5b4686402920f6e5e811cd47d724d5f9889fccc2d142bc3",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F1_2023-06-06_to_2023-06-09_NYC/PM25_88101_Queens.csv",
+      "bytes": 35431,
+      "sha256": "1b841edcd412172a4117517ac1eb6b4d43b24f0ff5a54731a06f88150dda372b",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/O3_44201_Queens.csv",
+      "bytes": 30415,
+      "sha256": "21a8c5320cac0f0eff66df80cfa6fea52940fb421f933eeabc0a53c5907edd39",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F1_2023-06-06_to_2023-06-09_NYC/NO2_42602_Queens.csv",
+      "bytes": 27854,
+      "sha256": "35a6d83c9f23bd23d0afbdf8d7e0bc4e23ae9cff44e24bcd9a1f33eccc3c4330",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/Event_Metadata/F2_2023-06-28_to_2023-06-30_NYC/Metadata/provenance_and_validation.json",
+      "bytes": 7573,
+      "sha256": "e3eb7d72972581f3a290881501aafd28beaed0aa051e2bd4c32e99c02ee3a9c6",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "bytes": 51963,
+      "sha256": "9e8dae72947e46eb5d07b0dfd9059d6f0cb28cb0f008b5dfad8f2ac707d0a6b4",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/F2_2023-06-28_to_2023-06-30_NYC/PM25_88101_Queens.csv",
+      "bytes": 26634,
+      "sha256": "c8c454f17edd31040c8601a92581dd650a19e26e9f4f91bde10af2f9c15a82d2",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/O3_44201_Queens.csv",
+      "bytes": 22900,
+      "sha256": "08ef2aa6e12c5c00268eee59e2bf39d125a08fbe3ab7556629c980251192404a",
+      "url": null
+    },
+    {
+      "file_relative_to_workspace": "02_Prepared_Datasets/Queens_College/O3_and_NO2/F2_2023-06-28_to_2023-06-30_NYC/NO2_42602_Queens.csv",
+      "bytes": 25040,
+      "sha256": "203c6619c9478ab1b118417723fe4d2bd4ccce84331fccdac74c38a8f81d4f13",
+      "url": null
+    }
+  ],
+  "outputs": [
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_PM25_calibrated_vs_EPA.csv",
+      "rows": 96,
+      "sha256": "fb754e54c9a5169a8ddff29740cede61cbef1f496a45abd129d8f09ac50477ac"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_O3_calibrated_vs_EPA.csv",
+      "rows": 96,
+      "sha256": "af47bc94dc7bfeccce4bedda0902ff742296f9ecd350e3d2ecd652e66b16b315"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F1_2023-06-06_to_2023-06-09_NYC_NO2_calibrated_vs_EPA.csv",
+      "rows": 96,
+      "sha256": "4317a4e7156127dd8a6bfd68e6ea3f28e91459acac6ee9cc6145ce3b962b2b7e"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_PM25_calibrated_vs_EPA.csv",
+      "rows": 72,
+      "sha256": "79b7cc4dc230f1db6b427ccb6f037ef490caad218f9c7590baf51e50cac109bd"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_O3_calibrated_vs_EPA.csv",
+      "rows": 72,
+      "sha256": "d4e4695994eb086052224b455a8ea0b382b2f25f69d87d270719275588a2fdf2"
+    },
+    {
+      "file": "02_Prepared_Datasets/Matched_Wildfire_Hours/Hojeily_Hybrid/F2_2023-06-28_to_2023-06-30_NYC_NO2_calibrated_vs_EPA.csv",
+      "rows": 72,
+      "sha256": "0e50382c5e4eb44fcc9ca5aa14a6055fb865a6123a5af4816288c0ce1cf59351"
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/wildfire_error_metrics.csv",
+      "sha256": "77567a6953c6d3f10c2e5f9db063d9e069148fbcabf988bbf42b9bf921310a1f"
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_uncalibrated_baseline.csv",
+      "sha256": "e38424518357fa8665ed93b93896cf4013e5bffb23553c5731f918e3a8c00ea3"
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/PM25_original_reference_sensitivity.csv",
+      "sha256": "b9a3bc2bd662ef7baacafecda84a9448aad95561d543d4cc2ae341078a567ead"
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Queens_736_Primary/Metrics/Hojeily_Hybrid/archived_calibration_reproduction_checks.csv",
+      "sha256": "0abc23879ebff541c87c7d2ee61479589e5ea71260943f699bf10091a4578a2a"
+    }
+  ],
+  "paper": "https://doi.org/10.1021/acsestair.5c00205",
+  "correction": "https://doi.org/10.1021/acsestair.6c00297",
+  "repository": "https://zenodo.org/records/16989885",
+  "limitations": [
+    "AQA2020 keystone evaluation; field-package raw data and transfer coefficients were not applied to another package",
+    "EPA-preferred current corrected PM2.5 reference; exact study historical extraction is unavailable",
+    "Archived full-precision gas MLR coefficients differ from the rounded supplemental equations; the archived coefficient/model files were used",
+    "Published raw release is not fully QC'd and differs from the processed archive at some hours (including ambient RH); most control predictions match to 1e-8 but exact full-series reproduction is not claimed",
+    "Both requested windows fall in the paper's excluded wildfire period; this is application of frozen models to smoke conditions",
+    "Missing EPA hours excluded pairwise; no interpolation, refitting, clipping, or removal of informational fire flags"
+  ],
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/Hojeily calibration/analysis/provenance_and_results.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

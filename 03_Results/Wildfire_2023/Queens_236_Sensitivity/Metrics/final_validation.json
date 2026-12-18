@@ -1,0 +1,31 @@
+{
+  "report_pages": 1,
+  "pdf_sha256": "6266825b4f2657f208d4ccc11c6044f6ec1026e2a368902ec46de34263eaa333",
+  "checks": [
+    {
+      "event": "Fire 1",
+      "paired_hours": 96,
+      "reference_method_code": "236",
+      "reference_POC": "4",
+      "unique_reference_per_hour_no_averaging": true,
+      "all_11_methods_independently_verified": true,
+      "every_prediction_and_hour_identical_to_736_report": true,
+      "matches_existing_236_sensitivity_analysis": true
+    },
+    {
+      "event": "Fire 2",
+      "paired_hours": 72,
+      "reference_method_code": "236",
+      "reference_POC": "4",
+      "unique_reference_per_hour_no_averaging": true,
+      "all_11_methods_independently_verified": true,
+      "every_prediction_and_hour_identical_to_736_report": true,
+      "matches_existing_236_sensitivity_analysis": true
+    }
+  ],
+  "all_22_PDF_rows_match_exported_metrics_in_correct_event": true,
+  "all_sources_and_output_hashes_verified": true,
+  "original_method_736_report_and_outputs_unchanged": true,
+  "ambient_proxy_and_cross_device_scope_disclosed": true,
+  "coefficient_fit": "none"
+}

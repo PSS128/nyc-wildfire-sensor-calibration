@@ -1,0 +1,160 @@
+{
+  "created_at": "2026-11-26T18:53:21.502199-05:00",
+  "script": {
+    "file": "04_Code/Data_Preparation/Reference_Instrument_Comparison/build_reference_comparison.py",
+    "sha256": "29cd6b8771af37c2181ab6c48f53a67d6baa1a4d6b2ef4547ce1d374254adfa4"
+  },
+  "sources": [
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "sha256": "0d30f7f04360948b1749e32abd36379f0c0f33370729f29e8590af527aa00315"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-02_to_2024-08-31_UTC.csv",
+      "sha256": "97e833a55f0252a145cfb91192656139b51b583d320f5299ac45d9beecc25321"
+    },
+    {
+      "file": "01_Source_Data/Hojeily_Original_Files/queens_college_frm_data_only.txt",
+      "sha256": "83ac6c6ae75da30dc1e218b548e8ce81e4e5cb2c5db43d31f3707e5019b7b63e"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/Metadata/station_monitor_descriptions.csv",
+      "sha256": "c2608606fbc1257935d2ae29dcbdba93f136c7932a22e74abd7aafe0aa61fcc2"
+    }
+  ],
+  "counts": {
+    "full_study_daily_rows": 488,
+    "June_daily_rows": 30,
+    "June_Teledyne_daily_values": 30,
+    "June_BAM_daily_values": 23,
+    "June_FRM_values": 10,
+    "June_all_three_matched_days": 8,
+    "wildfire_all_three_matched_days": 2,
+    "supplied_FRM_total_rows": 201,
+    "supplied_FRM_rows_in_study": 161
+  },
+  "hourly_streams": [
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "rows": 11602,
+      "station": "36-081-0124",
+      "latitude": 40.73614,
+      "longitude": -73.82153,
+      "observed_streams": [
+        [
+          "24",
+          "736"
+        ],
+        [
+          "4",
+          "636"
+        ]
+      ],
+      "first_utc": "2023-05-02 00:00:00+00:00",
+      "last_utc": "2024-08-31 23:00:00+00:00"
+    },
+    {
+      "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Study_Period/PM25_Elizabeth_Lab_method183_observed_readings_2023-05-02_to_2024-08-31_UTC.csv",
+      "rows": 9410,
+      "station": "34-039-0004",
+      "latitude": 40.64144,
+      "longitude": -74.208365,
+      "observed_streams": [
+        [
+          "3",
+          "183"
+        ]
+      ],
+      "first_utc": "2023-05-02 00:00:00+00:00",
+      "last_utc": "2024-07-01 04:00:00+00:00"
+    }
+  ],
+  "daily_minimum_hours": 18,
+  "time_basis": "AQS local-standard midnight-to-midnight (UTC-5), verified for hourly sources; assumed for FRM reported dates",
+  "FRM": {
+    "dataset": "EPAPM25MFRMD",
+    "station": "36-081-0124",
+    "POC": "1",
+    "AuxID": "7",
+    "exact_sample_times_available": false,
+    "historical_method_code_in_source": false,
+    "unit_field_in_source": false,
+    "units_assumption": "PM2.5 ug/m3 based on user description; values unchanged",
+    "interpolation": false
+  },
+  "comparison_scope": "Descriptive daily comparison; BAM is a different location; FRM time alignment assumed; no calibration/error ranking",
+  "versions": {
+    "python": "3.12.10",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.7",
+    "reportlab": "5.1.2"
+  },
+  "graph_counts": {
+    "Teledyne_points": 30,
+    "BAM_points": 23,
+    "FRM_points": 10
+  },
+  "checks": {
+    "hourly_UTC_unique": true,
+    "hourly_dates_verify_fixed_UTC_minus5": true,
+    "original_values_preserved": true,
+    "missing_FRM_not_filled": true,
+    "no_hourly_FRM_replication": true,
+    "at_least18_hours_for_graphed_continuous_means": true,
+    "daily_CSV_readback_verified": true,
+    "source_hashes_unchanged": true
+  },
+  "outputs": [
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/Data_dictionary.csv",
+      "sha256": "5933c88fdfbc6f07b2131c5a42ad18e59b001317f2e514bcfc3a456a8a39567a",
+      "bytes": 4339
+    },
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/PM25_Teledyne_BAM_FRM_daily_2023-05-02_to_2024-08-31.csv",
+      "sha256": "84a897baa910310429b2ef2e8d072168373f8032892271c535ff410b271f6924",
+      "bytes": 201866
+    },
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/PM25_Teledyne_BAM_FRM_June_2023_daily.csv",
+      "sha256": "647426b270bb687639dc6e15efd1e5825e6351cd25c1c3a587ddfbde3228bc5b",
+      "bytes": 13364
+    },
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/PM25_Teledyne_BAM_FRM_June_2023_matched_FRM_days.csv",
+      "sha256": "3408d45eac39d1442d85e32f1dc31b3e322c3a338203aa9f65c62721423ffaae",
+      "bytes": 4796
+    },
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/PM25_Teledyne_BAM_FRM_wildfire_matched_days.csv",
+      "sha256": "0a4de2179b80a9aceb9afaec8259af87b291d56c3d21c67afdd6aedff6cdd532",
+      "bytes": 1857
+    },
+    {
+      "file": "02_Prepared_Datasets/Teledyne_BAM_FRM/README.txt",
+      "sha256": "4e3f110e5b051a598ad83974aaa5321fafb2a79c361273b19699660b4e3ca1f2",
+      "bytes": 4919
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Reference_Comparison/Teledyne_BAM_FRM/README.txt",
+      "sha256": "45963f76fcd13bfe079fc5fd8af5617843994e185299ee3bc25b0339166259d9",
+      "bytes": 819
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Reference_Comparison/Teledyne_BAM_FRM/Teledyne_BAM_FRM_June_2023.pdf",
+      "sha256": "89150b598155581373d9c17a1ea30ce54ff6457c218cbe4f1c180670f4ccdfc2",
+      "bytes": 433553
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Reference_Comparison/Teledyne_BAM_FRM/Teledyne_BAM_FRM_June_2023.png",
+      "sha256": "8242881bb45b4a6aec902a59517f0cc5da68e0417020a9ebb1144736ebdcd96d",
+      "bytes": 383751
+    },
+    {
+      "file": "03_Results/Wildfire_2023/Reference_Comparison/Teledyne_BAM_FRM/Teledyne_BAM_FRM_June_2023.svg",
+      "sha256": "0e79843132e5402159e27dbcb8ba06a7834ba430ea84e5aaa9b22fa81cda972f",
+      "bytes": 24854
+    }
+  ]
+}

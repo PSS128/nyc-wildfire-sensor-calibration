@@ -1,0 +1,32 @@
+{
+  "report_pages": 1,
+  "pdf_sha256": "6ab7326b4850dad520eda0e484a80c0c652b23f4294d8df4ef972253cd526778",
+  "equation_and_metric_checks": [
+    {
+      "event": "Fire 1",
+      "paired_hours": 96,
+      "published_variants": 8,
+      "decimal_predictions_checked": 768,
+      "metric_sets_checked": 22,
+      "previous_results_unchanged": true,
+      "UTC_NYC_dates_and_reference_identity_checked": true
+    },
+    {
+      "event": "Fire 2",
+      "paired_hours": 72,
+      "published_variants": 8,
+      "decimal_predictions_checked": 576,
+      "metric_sets_checked": 22,
+      "previous_results_unchanged": true,
+      "UTC_NYC_dates_and_reference_identity_checked": true
+    }
+  ],
+  "published_coefficients_verified_against_primary_Table_6": true,
+  "input_and_output_hashes_verified": true,
+  "all_report_text_within_page_bounds": true,
+  "ambient_proxy_and_cross_device_scope_disclosed": true,
+  "coefficient_fitting": "none",
+  "diagnostic_slope_intercept_verified_by_independent_least_squares": true,
+  "all_22_PDF_rows_match_full_precision_metrics": true,
+  "page_orientation": "landscape"
+}

@@ -1,0 +1,295 @@
+{
+  "created_utc": "2026-11-06T08:18:35.324222+00:00",
+  "station": "36-081-0124",
+  "date_basis": "Date GMT (UTC)",
+  "period_start_inclusive": "2023-05-02T00:00:00Z",
+  "period_end_exclusive": "2024-09-01T00:00:00Z",
+  "expected_hour_slots_full_period": 11712,
+  "expected_hour_slots_june_2023": 720,
+  "measurement_transformations": "EPA strings and every qualifying row preserved in complete extracts. The separate EPA-preferred PM2.5 view selects corrected/aligned versions. No averaging, deduplication, imputation, unit conversion, or qualifier exclusion.",
+  "validation": [
+    {
+      "pollutant": "PM25",
+      "parameter_code": "88101",
+      "rows": 13356,
+      "unique_gmt_hours": 11602,
+      "pocs": [
+        "24",
+        "4"
+      ],
+      "method_codes": [
+        "236",
+        "636",
+        "736"
+      ],
+      "units": [
+        "Micrograms/cubic meter (LC)"
+      ],
+      "gmt_hours_with_multiple_pocs": 1754,
+      "poc_hours_with_multiple_methods": 0,
+      "duplicate_poc_method_gmt_keys": 0,
+      "extra_rows_at_duplicate_poc_method_gmt_keys": 0,
+      "exact_duplicate_source_rows": 0,
+      "all_rows_match_station_parameter_and_utc_period": true,
+      "all_times_on_hour": true
+    },
+    {
+      "pollutant": "O3",
+      "parameter_code": "44201",
+      "rows": 11391,
+      "unique_gmt_hours": 11391,
+      "pocs": [
+        "1"
+      ],
+      "method_codes": [
+        "087"
+      ],
+      "units": [
+        "Parts per million"
+      ],
+      "gmt_hours_with_multiple_pocs": 0,
+      "poc_hours_with_multiple_methods": 0,
+      "duplicate_poc_method_gmt_keys": 0,
+      "extra_rows_at_duplicate_poc_method_gmt_keys": 0,
+      "exact_duplicate_source_rows": 0,
+      "all_rows_match_station_parameter_and_utc_period": true,
+      "all_times_on_hour": true
+    },
+    {
+      "pollutant": "NO2",
+      "parameter_code": "42602",
+      "rows": 11145,
+      "unique_gmt_hours": 11145,
+      "pocs": [
+        "1"
+      ],
+      "method_codes": [
+        "574"
+      ],
+      "units": [
+        "Parts per billion"
+      ],
+      "gmt_hours_with_multiple_pocs": 0,
+      "poc_hours_with_multiple_methods": 0,
+      "duplicate_poc_method_gmt_keys": 0,
+      "extra_rows_at_duplicate_poc_method_gmt_keys": 0,
+      "exact_duplicate_source_rows": 0,
+      "all_rows_match_station_parameter_and_utc_period": true,
+      "all_times_on_hour": true
+    }
+  ],
+  "outputs": [
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/PM25_88101_Queens_all_POCs_2023-05-02_to_2024-08-31.csv",
+      "rows": 13356,
+      "sha256": "95a195eebbaff75e551fab6314f9261c80792c235c3b7780445106674d65f59c"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_All_POCs/June_2023/PM25_88101_Queens_all_POCs_2023-06.csv",
+      "rows": 1440,
+      "sha256": "765006192b5632a4fc0fe1796d72710de5447dc3411b36aaeca53253f21c932c"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/O3_44201_Queens_2023-05-02_to_2024-08-31.csv",
+      "rows": 11391,
+      "sha256": "19cc543a155d8b3397ebb854f3354a7d1ee050b3741f19a7e1428cbe4256ec23"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/O3_44201_Queens_2023-06.csv",
+      "rows": 712,
+      "sha256": "11d237858a2c21851b5824d4e26123bfd3e906e39d3df3141099294faec69a56"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/NO2_42602_Queens_2023-05-02_to_2024-08-31.csv",
+      "rows": 11145,
+      "sha256": "2bc727d00ebc0b1691a772d6bdb5c0d28140814e78c54ad4fc590ae10c2edf3e"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/O3_and_NO2/June_2023/NO2_42602_Queens_2023-06.csv",
+      "rows": 603,
+      "sha256": "5058b3dba3f947d87ccc136e47506479d8083e728a0e141df22620098cd12157"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/PM25_88101_Queens_2023-05-02_to_2024-08-31.csv",
+      "rows": 11602,
+      "sha256": "0d30f7f04360948b1749e32abd36379f0c0f33370729f29e8590af527aa00315"
+    },
+    {
+      "file": "02_Prepared_Datasets/Queens_College/PM25_Recommended_736_636/June_2023/PM25_88101_Queens_2023-06.csv",
+      "rows": 720,
+      "sha256": "9953bc95446fb05e3a0cfaa09192fd8a196abb3926966bf4b31a654f09efb259"
+    }
+  ],
+  "sources": [
+    {
+      "file": "hourly_88101_2023.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:12:50 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:56 GMT",
+      "http_etag": "\"496e6e4-65680039d9618\"",
+      "bytes": 76998372,
+      "sha256": "32ec38a1dce00d2ea055d43f84b9abf5e09c5a11738c844d2afd294fe896b99f",
+      "csv_member": "hourly_88101_2023.csv",
+      "csv_uncompressed_bytes": 2625915829,
+      "csv_crc32": "1844b204",
+      "national_rows_scanned": 9350315,
+      "station_rows_all_dates": 13377,
+      "retained_rows": 7585,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "hourly_88101_2024.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2024.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:05 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:56 GMT",
+      "http_etag": "\"3f46245-65680039e5198\"",
+      "bytes": 66347589,
+      "sha256": "d5cae2dc878c6b97c2d80e7583bc6c930562012ff129df9db604262fda465c38",
+      "csv_member": "hourly_88101_2024.csv",
+      "csv_uncompressed_bytes": 2365678973,
+      "csv_crc32": "d5731e5e",
+      "national_rows_scanned": 8139551,
+      "station_rows_all_dates": 8702,
+      "retained_rows": 5771,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "hourly_44201_2023.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2023.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2023.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:05 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:55 GMT",
+      "http_etag": "\"41a1b41-656800385763a\"",
+      "bytes": 68819777,
+      "sha256": "5172eb4c705fbfc8004ae08d0db1016f168b91ab32f419788a4156b9108361c9",
+      "csv_member": "hourly_44201_2023.csv",
+      "csv_uncompressed_bytes": 2058261765,
+      "csv_crc32": "e8237653",
+      "national_rows_scanned": 9025194,
+      "station_rows_all_dates": 8583,
+      "retained_rows": 5734,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "hourly_44201_2024.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_44201_2024.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2024.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:05 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:55 GMT",
+      "http_etag": "\"41561b7-656800386703b\"",
+      "bytes": 68510135,
+      "sha256": "14052565e3a062bea04e01d761b9daefd4077fa9ed50485d46ea1b776d48d7c9",
+      "csv_member": "hourly_44201_2024.csv",
+      "csv_uncompressed_bytes": 2054049428,
+      "csv_crc32": "f18a0c25",
+      "national_rows_scanned": 8995978,
+      "station_rows_all_dates": 8510,
+      "retained_rows": 5657,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "hourly_42602_2023.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2023.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_42602_2023.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:15 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:52 GMT",
+      "http_etag": "\"1bffc39-65680035d9ede\"",
+      "bytes": 29359161,
+      "sha256": "e78fa842157fca0b99bc7dcc505887c0d704014d81450c4c38f7db65f8881103",
+      "csv_member": "hourly_42602_2023.csv",
+      "csv_uncompressed_bytes": 918966044,
+      "csv_crc32": "8e9deb62",
+      "national_rows_scanned": 3590973,
+      "station_rows_all_dates": 8218,
+      "retained_rows": 5471,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "hourly_42602_2024.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_42602_2024.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_42602_2024.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:15 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:52 GMT",
+      "http_etag": "\"1bb593e-65680035e140f\"",
+      "bytes": 29055294,
+      "sha256": "638bb4a4500b07fa8b139615ce6534aad66aa3fc75ba0cc58ba1f10d95eae5f0",
+      "csv_member": "hourly_42602_2024.csv",
+      "csv_uncompressed_bytes": 913908131,
+      "csv_crc32": "3fff1552",
+      "national_rows_scanned": 3547016,
+      "station_rows_all_dates": 8500,
+      "retained_rows": 5674,
+      "crc_verified_by_reading_entire_csv": true
+    },
+    {
+      "file": "aqs_monitors.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/aqs_monitors.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/aqs_monitors.zip",
+      "download_response_date_utc": "Fri, 06 Nov 2026 08:13:15 GMT",
+      "http_last_modified": "Mon, 13 Jul 2026 15:47:40 GMT",
+      "http_etag": "\"6994c0-65680029fbcd4\"",
+      "bytes": 6919360,
+      "sha256": "e8325216d4ec5df462a23c201e6ffa1176b2fce363c9f6b0e3f18ce6ad958525",
+      "retained_monitor_description_rows": 5
+    }
+  ],
+  "epa_preferred_pm25": {
+    "policy": "Use POC 24 / method 736 (corrected T640), then POC 4 / method 636 (T640 with Network Data Alignment). Exclude original POC 4 / method 236, per EPA advisory.",
+    "policy_source": "https://aqs.epa.gov/aqsweb/airdata/Data_Advisory_PM25_88101_Pregen_Files.pdf",
+    "selection_is_epa_recommendation_not_claim_of_exact_study_data_version": true,
+    "rows_full_period": 11602,
+    "rows_june_2023": 720,
+    "missing_hour_slots_full_period": 110,
+    "missing_hour_slots_june_2023": 0,
+    "excluded_original_version_rows": 1754,
+    "unique_gmt_key_verified": true,
+    "all_available_hours_preserved": true,
+    "qualifiers_preserved": true
+  },
+  "supporting_documentation": [
+    {
+      "file": "ea5c00205_si_001.pdf",
+      "url": "https://ndownloader.figshare.com/files/60624567",
+      "bytes": 10692349,
+      "sha256": "4f88ceb9117577e8c3b7480fe6b62829c0058f226fcedca2cfc554c55c5ba897",
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/ea5c00205_si_001.pdf"
+    },
+    {
+      "file": "figshare_article_30951270.json",
+      "url": "https://api.figshare.com/v2/articles/30951270",
+      "bytes": 7161,
+      "sha256": "753fd17860a55821ca2d375ceb4c2185a11f4830b48c07522234377b85016988",
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/figshare_article_30951270.json"
+    },
+    {
+      "file": "EPA_PM25_advisory.pdf",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/Data_Advisory_PM25_88101_Pregen_Files.pdf",
+      "bytes": 165093,
+      "sha256": "ab628fb37d4db0cca7851de2bcd71cd200260b38966f573fca3856e445b64f41",
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/EPA_PM25_advisory.pdf"
+    },
+    {
+      "file": "aqs_qualifiers.csv",
+      "url": "https://aqs.epa.gov/aqsweb/documents/codetables/qualifiers.csv",
+      "bytes": 12798,
+      "sha256": "d2c79a35451b10566b2ce17dfc4a1f94e660787706f9a82e724335ae6dcc6de7",
+      "file_relative_to_workspace": "01_Source_Data/Published_Papers_and_Models/EPA_and_Study_Documentation/aqs_qualifiers.csv"
+    }
+  ],
+  "study_supplement_publisher_md5_verified": "88637b0b7343064c9cfb1fc38326ff8b",
+  "final_output_verification": {
+    "verified_utc": "2026-11-06T08:22:35.932223+00:00",
+    "measurement_files_verified": 8,
+    "all_output_hashes_counts_required_fields_station_dates_and_source_names_verified": true,
+    "analysis_series_have_unique_gmt_hours": true,
+    "local_documentation_links_verified": true
+  },
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/Reference_Station_Readings_Queens/metadata/provenance_and_validation.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

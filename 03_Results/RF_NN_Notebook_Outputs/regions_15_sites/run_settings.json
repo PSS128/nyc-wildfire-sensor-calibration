@@ -1,0 +1,87 @@
+{
+  "run_name": "regions_15_sites",
+  "training_sets": [
+    "15_sites"
+  ],
+  "retrain": {
+    "3_sites": true,
+    "15_sites": false,
+    "full_release": false
+  },
+  "validate": {
+    "3_sites": false,
+    "15_sites": true,
+    "full_release": false
+  },
+  "fold_scheme": "regions",
+  "validation_folds": {
+    "3_sites": "all",
+    "15_sites": "all",
+    "full_release": [
+      5
+    ]
+  },
+  "n_folds": 5,
+  "embargo_days": 1,
+  "regions": {
+    "15_sites": {
+      "Oregon": [
+        "Bend_S",
+        "Oakridge_S"
+      ],
+      "Klamath": [
+        "Forks of S._S",
+        "Hoopa_S",
+        "Happy Camp_S",
+        "Tulelake_S"
+      ],
+      "Sierra / Central Valley": [
+        "El Portal_S",
+        "Keeler_S",
+        "Pinehurst_S"
+      ],
+      "Central coast / northern valley": [
+        "Atascadero",
+        "Oroville_S"
+      ],
+      "Interior West / East": [
+        "Boise_S",
+        "Missoula_S",
+        "Oakley_S",
+        "RTP_S"
+      ]
+    }
+  },
+  "rf_settings": {
+    "n_estimators": 500,
+    "criterion": "absolute_error",
+    "min_samples_split": 10,
+    "min_samples_leaf": 1,
+    "max_depth": null,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 0
+  },
+  "rf_rows_per_tree": {
+    "3_sites": null,
+    "15_sites": null,
+    "full_release": 6000
+  },
+  "nn_settings": {
+    "hidden_layers": [
+      64,
+      32,
+      16
+    ],
+    "epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "seed": 42
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "torch": "2.9.1+cpu",
+    "sklearn": "1.7.2"
+  }
+}

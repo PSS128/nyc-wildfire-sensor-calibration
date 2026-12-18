@@ -1,0 +1,105 @@
+{
+  "created_at": "2026-12-01T02:53:14.025295-05:00",
+  "source": {
+    "file": "02_Prepared_Datasets/Barkjohn_All_Smoke_Table2/Barkjohn_all_smoke_Table2_hourly_raw_CF1_RH_reference.csv",
+    "sha256": "cbab98b1e348dbb410f43a8b411e4dc637840811442a9c95a5578912ae0d2c47",
+    "n": 18082,
+    "sites": 15
+  },
+  "settings": {
+    "hidden_layers": [
+      64,
+      32,
+      16
+    ],
+    "inputs": [
+      "PA_CF1_ug_m3",
+      "PurpleAir_internal_RH_percent"
+    ],
+    "output": "Reference_PM25_ug_m3",
+    "hidden_activation": "ReLU",
+    "output_activation": "linear",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-07,
+    "loss": "MSE_in_ug_m3_squared",
+    "epochs": 100,
+    "batch_size": 32,
+    "random_seed": 42,
+    "initialization": "Glorot_uniform_weights_zero_bias",
+    "weight_decay": 0.0,
+    "input_scaling": "StandardScaler_fit_on_each_training_partition_only",
+    "target_scaling": "none",
+    "dropout": "none",
+    "early_stopping": false,
+    "negative_predictions": "retained",
+    "dtype": "float32",
+    "device": "CPU",
+    "threads": 1,
+    "location_ID": "omitted_for_transfer_to_unseen_Queens_site",
+    "temperature": "not_used"
+  },
+  "training_on_Hojeily": false,
+  "target_tuning": false,
+  "scaling": "Each scaler uses only its source training partition",
+  "folds": [
+    {
+      "fold": 1,
+      "n_train": 14163,
+      "n_test": 3608,
+      "n_embargoed": 311
+    },
+    {
+      "fold": 2,
+      "n_train": 13670,
+      "n_test": 3777,
+      "n_embargoed": 635
+    },
+    {
+      "fold": 3,
+      "n_train": 13806,
+      "n_test": 3625,
+      "n_embargoed": 651
+    },
+    {
+      "fold": 4,
+      "n_train": 13825,
+      "n_test": 3621,
+      "n_embargoed": 636
+    },
+    {
+      "fold": 5,
+      "n_train": 14315,
+      "n_test": 3451,
+      "n_embargoed": 316
+    }
+  ],
+  "split_file_sha256": "7b61f7bb10f01025b83a13fc300b8bc32fd711c5a819a18d5afbaa19cc2db25e",
+  "final_model": {
+    "file": "03_Results/Barkjohn_Smoke_2018_2020/All_Smoke_Table2_RF_NN/NN/NN_All_smoke_Full_data_refit_portable.json",
+    "sha256": "3c6e7b973f98acc828c8fe8fbde77d6198a3e72384663872ea42c90b2789c5b1"
+  },
+  "checks": {
+    "all_source_rows_predicted_out_of_fold": true,
+    "no_source_rows_removed": true,
+    "portable_vs_native_max_abs_difference": 0.00025704949848659453,
+    "deterministic_CPU": true
+  },
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.2.6",
+    "python": "3.12.10"
+  },
+  "training_code": {
+    "file": "04_Code/Correction_Comparisons/Neural_Network/train_barkjohn_nn.py",
+    "sha256": "cbdd7e3203ce0b38b2004bec2bbba36a7d8618367aa991eec50de1ea231584e2"
+  },
+  "script": {
+    "file": "04_Code/Correction_Comparisons/Neural_Network/train_all_smoke_nn.py",
+    "sha256": "383083dc860c1e183a97365fdecc6b8a463baa7359e4d9631f16720cbf4e1069"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "run_name": "regions_full_release",
+  "training_sets": [
+    "full_release"
+  ],
+  "retrain": {
+    "3_sites": true,
+    "15_sites": false,
+    "full_release": false
+  },
+  "validate": {
+    "3_sites": false,
+    "15_sites": false,
+    "full_release": true
+  },
+  "fold_scheme": "regions",
+  "validation_folds": {
+    "3_sites": "all",
+    "15_sites": "all",
+    "full_release": [
+      1,
+      2,
+      3
+    ]
+  },
+  "n_folds": 5,
+  "embargo_days": 1,
+  "regions": {
+    "full_release": {
+      "Pacific NW and far-northern CA": [
+        "Bend_S",
+        "Oakridge_S",
+        "Boise_S",
+        "Forks of S._S",
+        "Hoopa_S",
+        "Happy Camp_S",
+        "Tulelake_S"
+      ],
+      "Rest of California": [
+        "Atascadero",
+        "Marysville",
+        "El Portal_S",
+        "Keeler_S",
+        "Oroville_S",
+        "Pinehurst_S"
+      ],
+      "Interior West": [
+        "Missoula",
+        "Missoula_S",
+        "Oakley_S",
+        "Denver",
+        "Phoenix"
+      ],
+      "Upper Midwest": [
+        "Appleton",
+        "Cedar Rapids"
+      ],
+      "Plains": [
+        "Topeka",
+        "Edmond"
+      ],
+      "East / Southeast": [
+        "RTP",
+        "RTP_S",
+        "Sarasota",
+        "Wilmington",
+        "Decatur"
+      ]
+    }
+  },
+  "rf_settings": {
+    "n_estimators": 500,
+    "criterion": "absolute_error",
+    "min_samples_split": 10,
+    "min_samples_leaf": 1,
+    "max_depth": null,
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 0
+  },
+  "rf_rows_per_tree": {
+    "3_sites": null,
+    "15_sites": null,
+    "full_release": 6000
+  },
+  "nn_settings": {
+    "hidden_layers": [
+      64,
+      32,
+      16
+    ],
+    "epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "seed": 42
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "torch": "2.9.1+cpu",
+    "sklearn": "1.7.2"
+  }
+}

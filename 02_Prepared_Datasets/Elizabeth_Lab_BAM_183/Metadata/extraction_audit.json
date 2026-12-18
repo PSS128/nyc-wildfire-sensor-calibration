@@ -1,0 +1,79 @@
+{
+  "created_utc": "2026-11-13T00:38:20.967204+00:00",
+  "station": "34-039-0004",
+  "parameter": "88101",
+  "archives": [
+    {
+      "file": "hourly_88101_2023.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2023.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2023.zip",
+      "sha256": "32ec38a1dce00d2ea055d43f84b9abf5e09c5a11738c844d2afd294fe896b99f",
+      "bytes": 76998372,
+      "csv_member": "hourly_88101_2023.csv",
+      "csv_crc32": "1844b204",
+      "national_rows_scanned": 9350315,
+      "station_rows": 8408,
+      "full_member_read_CRC_verified": true,
+      "download_source": "Previously downloaded EPA archive reused without alteration"
+    },
+    {
+      "file": "hourly_88101_2024.zip",
+      "file_relative_to_workspace": "01_Source_Data/EPA_National_Archives/Hourly_2023_2024/hourly_88101_2024.zip",
+      "url": "https://aqs.epa.gov/aqsweb/airdata/hourly_88101_2024.zip",
+      "sha256": "d5cae2dc878c6b97c2d80e7583bc6c930562012ff129df9db604262fda465c38",
+      "bytes": 66347589,
+      "csv_member": "hourly_88101_2024.csv",
+      "csv_crc32": "d5731e5e",
+      "national_rows_scanned": 8139551,
+      "station_rows": 7991,
+      "full_member_read_CRC_verified": true,
+      "download_source": "Previously downloaded EPA archive reused without alteration"
+    }
+  ],
+  "all_methods_station_extract": {
+    "file": "02_Prepared_Datasets/Elizabeth_Lab_BAM_183/Instrument_Selection/Elizabeth_Lab_all_hourly_methods_2023_2024.csv",
+    "rows": 16399,
+    "sha256": "ec7d0d707cac686baecd23111ba30958571c71d0e87a95586a1b3c8f6a099d6b"
+  },
+  "observed_instruments": [
+    {
+      "Source File": "hourly_88101_2023.zip",
+      "POC": "3",
+      "Method Code": "183",
+      "Method Name": "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 8408,
+      "First GMT": "2023-01-01 05:00",
+      "Last GMT": "2024-01-01 04:00",
+      "Unique GMT Hours": 8408
+    },
+    {
+      "Source File": "hourly_88101_2024.zip",
+      "POC": "3",
+      "Method Code": "183",
+      "Method Name": "Thermo Scientific 5014i or FH62C14-DHS w/VSCC - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 3775,
+      "First GMT": "2024-01-01 05:00",
+      "Last GMT": "2024-07-01 04:00",
+      "Unique GMT Hours": 3775
+    },
+    {
+      "Source File": "hourly_88101_2024.zip",
+      "POC": "3",
+      "Method Code": "209",
+      "Method Name": "Met One BAM-1022 Mass Monitor w/ VSCC or TE-PM2.5C - Beta Attenuation",
+      "Units of Measure": "Micrograms/cubic meter (LC)",
+      "Rows": 4216,
+      "First GMT": "2024-07-01 05:00",
+      "Last GMT": "2025-01-01 04:00",
+      "Unique GMT Hours": 4216
+    }
+  ],
+  "workspace_reorganization": {
+    "date": "2026-11-21",
+    "paths": "Workspace-relative; see 04_Code/project_catalog.json",
+    "original_record": "05_Archive/Superseded_Results/Before_Reorganization_2026-11-21/Original_Code_and_Metadata/BAM Measurements/metadata/extraction_audit.json",
+    "scientific_values": "Unchanged; source and output paths and code checksums updated."
+  }
+}

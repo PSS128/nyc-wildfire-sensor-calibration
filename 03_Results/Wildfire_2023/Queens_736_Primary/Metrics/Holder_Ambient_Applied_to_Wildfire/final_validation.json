@@ -1,0 +1,32 @@
+{
+  "report_pages": 1,
+  "pdf_sha256": "9f1392fdf29618bf36fb56aa3eadc24135a8a58f5a46dd46f6209ae387c5d3b9",
+  "checks": [
+    {
+      "event": "Fire 1",
+      "paired_hours": 96,
+      "ambient_variants": 8,
+      "decimal_predictions_checked": 768,
+      "metric_sets_checked": 22,
+      "same_hours_and_EPA_as_smoke_report": true,
+      "raw_and_Hojeily_baselines_unchanged": true
+    },
+    {
+      "event": "Fire 2",
+      "paired_hours": 72,
+      "ambient_variants": 8,
+      "decimal_predictions_checked": 576,
+      "metric_sets_checked": 22,
+      "same_hours_and_EPA_as_smoke_report": true,
+      "raw_and_Hojeily_baselines_unchanged": true
+    }
+  ],
+  "Table_S3_coefficients_verified_against_primary_supplement": true,
+  "all_22_PDF_rows_match_metrics_in_correct_event": true,
+  "ambient_vs_smoke_comparison_rows_checked": 16,
+  "all_source_and_output_hashes_checked": true,
+  "existing_smoke_report_and_data_unchanged": true,
+  "ambient_calibration_source_and_smoke_evaluation_distinguished": true,
+  "ambient_meteorology_proxy_disclosed": true,
+  "no_refitting": true
+}

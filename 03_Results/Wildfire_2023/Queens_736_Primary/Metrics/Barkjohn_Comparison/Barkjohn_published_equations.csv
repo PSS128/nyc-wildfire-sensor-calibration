@@ -1,0 +1,5 @@
+"model","condition","equation","source","url"
+"Barkjohn 2021","all CF1","L = 0.524*C - 0.0862*RH + 5.75","2021 Eq. 10","https://doi.org/10.5194/amt-14-4617-2021"
+"Barkjohn 2022","C < 570","L = 0.524*C - 0.0862*RH + 5.75","2022 Eq. 1","https://doi.org/10.3390/s22249669"
+"Barkjohn 2022","570 <= C < 611","w*Q + (1-w)*L; w = 0.0244*C - 13.9","2022 Eq. 2","https://doi.org/10.3390/s22249669"
+"Barkjohn 2022","C >= 611","Q = 0.000421*C*C + 0.392*C + 3.44","2022 Eq. 3","https://doi.org/10.3390/s22249669"

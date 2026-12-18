@@ -1,0 +1,14 @@
+# Main environment (Python 3.12) - versions used for the paper
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+scikit-learn==1.7.2
+torch==2.9.1          # CPU build
+joblib==1.5.2
+matplotlib==3.10.7
+openpyxl==3.1.5
+pymupdf==1.25.3       # imported as fitz (one-page PDF reports)
+pypdf==5.3.0
+reportlab             # reference-instrument plots
+ipython==9.8.0
+ipykernel==7.1.0      # to run RF_NN_Barkjohn_Calibration.ipynb
